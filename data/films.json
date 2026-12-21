@@ -33,13 +33,24 @@
   },
   {
     "name": "Toy Story",
+    "banner": "images/Toy-Story-Land-Characters-at-Walt-Disney-World.png",
     "characters": [
       {
         "name": "Jessie",
-        "handsigns": "Yes",
-        "cards": "Yes",
         "picture": "images/Fv3Kt7sXwAEKno3__1_.jpg",
         "signature": "images/Jessie.png",
+        "colour": "Red",
+        "handsigns": "Yes",
+        "cards": "Yes",
+        "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice"
+      },
+      {
+        "name": "Woody",
+        "picture": "images/Fvx5AX_XwAMQfoe__1_.jpg",
+        "signature": "images/Woody.png",
+        "colour": "Gold",
+        "handsigns": "Yes",
+        "cards": "Yes",
         "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice"
       }
     ]
