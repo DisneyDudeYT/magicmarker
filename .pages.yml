@@ -10,23 +10,78 @@ content:
     fields:
       - { name: name, label: Film name, type: string, required: true }
       - { name: banner, label: Banner picture, type: image }
+      - { name: bannercaption, label: Banner caption, type: string }
       - name: characters
         label: Characters
         type: object
         list: { collapsible: { collapsed: true, summary: "{fields.name}" } }
         fields:
           - { name: name, label: Name, type: string, required: true }
-          - { name: picture, label: Character picture, type: image }
-          - { name: signature, label: Signature picture, type: image }
           - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
+          - { name: picture, label: Character picture, type: image }
+          - { name: picturecaption, label: Character picture caption, type: string }
+          - { name: signature, label: Autograph picture, type: image }
+          - { name: signaturecaption, label: Autograph caption, type: string }
           - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: cards, label: Signed cards, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: help, label: Needs help to sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-          - { name: stamp, label: Stamp signature, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: stamp, label: Stamp autograph, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: photopass, label: On PhotoPass, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: merch, label: On merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: places, label: Appeared at, type: string }
           - { name: notes, label: Notes, type: text }
+          - name: autographs
+            label: Additional autographs
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{fields.caption}" } }
+            fields:
+              - { name: picture, label: Autograph picture, type: image }
+              - { name: caption, label: Caption, type: string }
+          - name: sources
+            label: Sources
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{fields.title}" } }
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: type, label: Kind of source, type: select, options: { values: [Signed card, Merchandise, PhotoPass, Book, Pin, Other] } }
+              - { name: picture, label: Picture, type: image }
+              - { name: caption, label: Caption, type: string }
+              - { name: link, label: Web link, type: string }
+          - name: versions
+            label: Other versions
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{fields.name}" } }
+            fields:
+              - { name: name, label: Version name, type: string, required: true }
+              - { name: picture, label: Character picture, type: image }
+              - { name: picturecaption, label: Character picture caption, type: string }
+              - { name: signature, label: Autograph picture, type: image }
+              - { name: signaturecaption, label: Autograph caption, type: string }
+              - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+              - { name: cards, label: Signed cards, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+              - { name: help, label: Needs help to sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+              - { name: stamp, label: Stamp autograph, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+              - { name: photopass, label: On PhotoPass, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+              - { name: merch, label: On merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+              - { name: places, label: Appeared at, type: string }
+              - { name: notes, label: Notes, type: text }
+              - name: autographs
+                label: Additional autographs
+                type: object
+                list: { collapsible: { collapsed: true, summary: "{fields.caption}" } }
+                fields:
+                  - { name: picture, label: Autograph picture, type: image }
+                  - { name: caption, label: Caption, type: string }
+              - name: sources
+                label: Sources
+                type: object
+                list: { collapsible: { collapsed: true, summary: "{fields.title}" } }
+                fields:
+                  - { name: title, label: Title, type: string }
+                  - { name: type, label: Kind of source, type: select, options: { values: [Signed card, Merchandise, PhotoPass, Book, Pin, Other] } }
+                  - { name: picture, label: Picture, type: image }
+                  - { name: caption, label: Caption, type: string }
+                  - { name: link, label: Web link, type: string }
   - name: home
     label: Homepage
     type: file
@@ -72,7 +127,7 @@ content:
           - { name: "no", label: "No", type: image }
           - { name: "unknown", label: "Unknown", type: image }
       - name: stamp
-        label: Stamp signature
+        label: Stamp autograph
         type: object
         fields:
           - { name: "yes", label: "Yes", type: image }
@@ -106,4 +161,4 @@ content:
       - { name: corners, label: Tile corners, type: select, options: { values: [Square, Soft, Round] } }
       - { name: tiles, label: Tile size, type: select, options: { values: [Small, Medium, Large] } }
       - { name: banner, label: Film banner height, type: select, options: { values: [Short, Medium, Tall] } }
-      - { name: signatures, label: Signatures on tiles, type: select, options: { values: [Show, Hide] } }
+      - { name: signatures, label: Autographs on tiles, type: select, options: { values: [Show, Hide] } }
