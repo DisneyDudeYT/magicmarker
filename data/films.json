@@ -58,6 +58,7 @@
     "characters": [
       {
         "name": "Flik",
+        "colour": "Blue",
         "picture": "images/Flik-meet-earth-week-2023-2.webp",
         "signature": "images/Flik.png",
         "handsigns": "Yes",
