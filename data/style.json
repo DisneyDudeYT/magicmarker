@@ -1,7 +1,12 @@
 {
+  "accent": "#000000",
   "background": "#ffffff",
   "panels": "#cccccc",
+  "text": "#000000",
   "heading": "Fredoka",
   "font": "Fredoka",
-  "corners": "Soft"
+  "corners": "Soft",
+  "tiles": "Large",
+  "banner": "Medium",
+  "signatures": "Show"
 }
