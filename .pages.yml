@@ -16,3 +16,12 @@ content:
       - { name: cards, label: Signed cards or merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
       - { name: places, label: Appeared at, type: string }
       - { name: notes, label: Notes, type: text }
+      - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
+  - name: films
+    label: Film banners
+    type: file
+    path: data/films.json
+    list: true
+    fields:
+      - { name: name, label: Film name, type: string, required: true }
+      - { name: banner, label: Banner picture, type: image }
