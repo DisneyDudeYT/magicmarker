@@ -14,5 +14,7 @@
   "favicon": "images/MMIcon_NEW.png",
   "sidebarposition": "Top",
   "sidebarwidth": "Normal",
+  "herocolour1": "#c9deff",
+  "herocolour2": "#617ead",
   "footer": "© 2026 MagicMarker - Independent fan project, not affiliated with The Walt Disney Company."
 }
