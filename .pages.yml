@@ -11,6 +11,9 @@ content:
       - { name: name, label: Film name, type: string, required: true }
       - { name: banner, label: Banner picture, type: image }
       - { name: bannercaption, label: Banner caption, type: string }
+      - { name: logo, label: Film logo, type: image }
+      - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
+      - { name: customcolour, label: "Custom tile colour (like #6f3fbd, overrides the choice above)", type: string }
       - name: characters
         label: Characters
         type: object
