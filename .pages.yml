@@ -30,6 +30,10 @@ content:
           - { name: merch, label: On merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: places, label: Appeared at, type: string }
           - { name: notes, label: Notes, type: text }
+          - { name: autographbulk, label: Additional autographs (bulk upload), type: image, options: { multiple: true } }
+          - { name: cardbulk, label: Signed cards (bulk upload), type: image, options: { multiple: true } }
+          - { name: merchbulk, label: Merchandise (bulk upload), type: image, options: { multiple: true } }
+          - { name: otherbulk, label: Other sources (bulk upload), type: image, options: { multiple: true } }
           - name: autographs
             label: Additional autographs
             type: object
@@ -65,6 +69,10 @@ content:
               - { name: merch, label: On merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
               - { name: places, label: Appeared at, type: string }
               - { name: notes, label: Notes, type: text }
+              - { name: autographbulk, label: Additional autographs (bulk upload), type: image, options: { multiple: true } }
+              - { name: cardbulk, label: Signed cards (bulk upload), type: image, options: { multiple: true } }
+              - { name: merchbulk, label: Merchandise (bulk upload), type: image, options: { multiple: true } }
+              - { name: otherbulk, label: Other sources (bulk upload), type: image, options: { multiple: true } }
               - name: autographs
                 label: Additional autographs
                 type: object
