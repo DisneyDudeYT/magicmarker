@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MagicMarker: character autographs</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1fb;--page:#fff;--ink:#1c2150;--pop:#c4246b;--line:#b9c2e8}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#14173a;--page:#1f2350;--ink:#eef0ff;--pop:#ff7ab4;--line:#454c8c}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,sans-serif}
+main{max-width:1000px;margin:auto;padding:24px}
+h1,h2{font-family:'Caveat Brush',cursive;font-weight:400;margin:0}h1{font-size:3.4rem;color:var(--pop)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 24px}
+input,select,button{font:inherit;color:inherit;background:var(--page);border:2px solid var(--line);border-radius:8px;padding:8px 12px}
+input{flex:1;min-width:180px}button{cursor:pointer}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}
+.card{text-align:left;padding:12px;border-radius:4px 16px 16px 4px;border-left:8px solid var(--pop)}
+.card img,dialog img{display:block;width:100%;height:170px;object-fit:contain}
+.blank{height:170px;display:grid;place-items:center;font:5rem 'Caveat Brush',cursive;color:var(--line)}
+.card h2{border-top:2px solid var(--line);font-size:1.8rem}
+dialog{background:var(--page);color:var(--ink);border:2px solid var(--line);border-radius:12px;width:min(440px,85vw)}
+dt{font-weight:700;margin-top:8px}dd{margin:0}
+</style></head><body><main>
+<h1>MagicMarker</h1><p>Find a character’s autograph before you pack your pen.</p>
+<div class="bar"><input id="q" type="search" placeholder="Search characters or places" aria-label="Search"><select id="s" aria-label="Film or series"></select><button id="r">Surprise me</button></div>
+<div id="grid"></div><p id="msg"></p><dialog id="d"></dialog>
+<p><small>An unofficial fan site, not affiliated with Disney.</small></p></main>
+<script>
+const $=i=>document.getElementById(i),e=t=>String(t||'').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+let all=[],shown=[];
+const img=(src,alt)=>src?`<img src="${e(encodeURI(src))}" alt="${e(alt)}">`:'';
+function draw(){const q=$('q').value.toLowerCase(),s=$('s').value;
+shown=all.filter(c=>(!s||c.series===s)&&`${c.name} ${c.series} ${c.places}`.toLowerCase().includes(q));
+$('grid').innerHTML=shown.map((c,i)=>`<button class="card" data-i="${i}">${img(c.picture||c.signature,c.name)||`<div class="blank">${e((c.name||'?')[0])}</div>`}<h2>${e(c.name)}</h2>${e(c.series)}</button>`).join('');
+$('msg').textContent=shown.length?'':'No characters match. Try a shorter search.'}
+function show(c){if(!c)return;$('d').innerHTML=`<h2>${e(c.name)}</h2><p>${e(c.series)}</p>${img(c.picture,c.name)}${img(c.signature,c.name+' signature')}<dl>${[['Hand signs',c.handsigns],['Signed cards or merchandise',c.cards],['Appeared at',c.places],['Notes',c.notes]].map(([k,v])=>`<dt>${k}</dt><dd>${e(v)||'Unknown'}</dd>`).join('')}</dl><form method="dialog"><button>Close</button></form>`;$('d').showModal()}
+$('grid').onclick=v=>{const b=v.target.closest('.card');if(b)show(shown[b.dataset.i])};
+$('r').onclick=()=>show(shown[Math.floor(Math.random()*shown.length)]);
+$('q').oninput=$('s').onchange=draw;
+fetch('data/characters.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{all=d.sort((a,b)=>(a.name||'').localeCompare(b.name||''));
+$('s').innerHTML='<option value="">All films and series</option>'+[...new Set(all.map(c=>c.series).filter(Boolean))].sort().map(x=>`<option>${e(x)}</option>`).join('');draw()}).catch(()=>$('msg').textContent='The character list didn’t load. Open the site from its web address, not by double-clicking the file.');
+</script></body></html>
