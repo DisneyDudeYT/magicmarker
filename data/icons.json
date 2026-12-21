@@ -1,1 +1,32 @@
-{}
+{
+  "handsigns": {
+    "yes": "images/signature.png",
+    "no": "images/signature_no.png",
+    "unknown": "images/signature_unknown.png"
+  },
+  "cards": {
+    "yes": "images/signedcard.png",
+    "no": "images/signedcard_no.png",
+    "unknown": "images/signedcard_unknown.png"
+  },
+  "help": {
+    "yes": "images/helpsign.png",
+    "no": "images/helpsign_no.png",
+    "unknown": "images/helpsign_unknown.png"
+  },
+  "stamp": {
+    "yes": "images/stampsign.png",
+    "no": "images/stampsign_no.png",
+    "unknown": "images/stampsign_unkown.png"
+  },
+  "photopass": {
+    "yes": "images/photopass.png",
+    "no": "images/photopass_no.png",
+    "unknown": "images/photopass_unknown.png"
+  },
+  "merch": {
+    "yes": "images/merch.png",
+    "no": "images/merch_no.png",
+    "unknown": "images/merch_unknown.png"
+  }
+}
