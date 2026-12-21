@@ -1,37 +1,5 @@
 [
   {
-    "name": "Chip ’n’ Dale",
-    "characters": [
-      {
-        "name": "Dale",
-        "handsigns": "Yes",
-        "cards": "Unknown"
-      }
-    ]
-  },
-  {
-    "name": "Elemental",
-    "characters": [
-      {
-        "name": "Ember",
-        "handsigns": "Yes",
-        "cards": "Unknown",
-        "places": "Disneyland Resort"
-      }
-    ]
-  },
-  {
-    "name": "Mulan",
-    "characters": [
-      {
-        "name": "Shan Yu",
-        "handsigns": "Yes",
-        "cards": "Unknown",
-        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris"
-      }
-    ]
-  },
-  {
     "name": "Toy Story",
     "banner": "images/Toy-Story-Land-Characters-at-Walt-Disney-World.png",
     "characters": [
@@ -56,19 +24,22 @@
     ]
   },
   {
-    "name": "Turning Red",
+    "name": "101 Dalmatians",
+    "banner": "images/tyefgu3h1233.jpg",
     "characters": [
       {
-        "name": "Jesse",
-        "handsigns": "Unknown",
+        "name": "Cruella De Vil",
+        "picture": "images/5506058277_28e5fd6a74_z.jpg",
+        "signature": "images/Cruella.png",
+        "colour": "Red",
+        "handsigns": "Yes",
         "cards": "Yes",
-        "places": "Disneyland Resort, Walt Disney World"
-      },
-      {
-        "name": "Tae Young",
-        "handsigns": "Unknown",
-        "cards": "Yes",
-        "places": "Disneyland Resort, Walt Disney World"
+        "help": "No",
+        "stamp": "Unknown",
+        "photopass": "Unknown",
+        "merch": "Yes",
+        "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+        "notes": "Cruella de Vil is a wealthy, eccentric character known for her extravagant fashion sense and villainous tendencies. With her striking two-toned hair and penchant for fur, she cuts a memorable figure in both literature and film. Obsessed with luxury and opulence, Cruella stops at nothing to fulfil her desires, even if it means kidnapping Dalmatian puppies to make a coat. Her flamboyant personality, wicked schemes, and memorable catchphrases, such as \"I live for furs, I worship furs,\" have solidified her status as one of the most iconic villains in popular culture."
       }
     ]
   }
