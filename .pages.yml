@@ -1,3 +1,97 @@
+media:
+  input: images
+  output: images
+content:
+  - name: films
+    label: Films
+    type: file
+    path: data/films.json
+    list: { collapsible: { collapsed: true, summary: "{fields.name}" } }
+    fields:
+      - { name: name, label: Film name, type: string, required: true }
+      - { name: banner, label: Banner picture, type: image }
+      - name: characters
+        label: Characters
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{fields.name}" } }
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: picture, label: Character picture, type: image }
+          - { name: signature, label: Signature picture, type: image }
+          - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
+          - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: cards, label: Signed cards, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: help, label: Needs help to sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: stamp, label: Stamp signature, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: photopass, label: On PhotoPass, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: merch, label: On merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: places, label: Appeared at, type: string }
+          - { name: notes, label: Notes, type: text }
+  - name: home
+    label: Homepage
+    type: file
+    path: data/home.json
+    fields:
+      - { name: logo, label: Logo, type: image }
+      - { name: hero, label: Banner picture, type: image }
+      - { name: intro, label: Welcome text, type: text }
+      - { name: about, label: About text, type: text }
+      - { name: contribute, label: Contribute link, type: string }
+  - name: icons
+    label: Icons
+    type: file
+    path: data/icons.json
+    fields:
+      - name: menu
+        label: Side menu
+        type: object
+        fields:
+          - { name: home, type: image }
+          - { name: characters, type: image }
+          - { name: films, type: image }
+          - { name: surprise, type: image }
+      - name: handsigns
+        label: Hand signs
+        type: object
+        fields:
+          - { name: "yes", label: "Yes", type: image }
+          - { name: "no", label: "No", type: image }
+          - { name: "unknown", label: "Unknown", type: image }
+      - name: cards
+        label: Signed cards
+        type: object
+        fields:
+          - { name: "yes", label: "Yes", type: image }
+          - { name: "no", label: "No", type: image }
+          - { name: "unknown", label: "Unknown", type: image }
+      - name: help
+        label: Needs help to sign
+        type: object
+        fields:
+          - { name: "yes", label: "Yes", type: image }
+          - { name: "no", label: "No", type: image }
+          - { name: "unknown", label: "Unknown", type: image }
+      - name: stamp
+        label: Stamp signature
+        type: object
+        fields:
+          - { name: "yes", label: "Yes", type: image }
+          - { name: "no", label: "No", type: image }
+          - { name: "unknown", label: "Unknown", type: image }
+      - name: photopass
+        label: On PhotoPass
+        type: object
+        fields:
+          - { name: "yes", label: "Yes", type: image }
+          - { name: "no", label: "No", type: image }
+          - { name: "unknown", label: "Unknown", type: image }
+      - name: merch
+        label: On merchandise
+        type: object
+        fields:
+          - { name: "yes", label: "Yes", type: image }
+          - { name: "no", label: "No", type: image }
+          - { name: "unknown", label: "Unknown", type: image }
 - name: look
     label: Look
     type: file
