@@ -23,7 +23,7 @@ input,select,button{font:inherit;color:inherit;background:var(--page);border:1px
 dt{font-weight:800;margin-top:10px}dd{margin:0}
 nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px;background:var(--page);box-shadow:0 0 8px #0002}nav a,nav button{padding:8px 12px;text-decoration:none;border:0;background:none;text-align:left;cursor:pointer}
 @media(min-width:800px){nav{position:fixed;inset:0 auto 0 0;width:180px;flex-direction:column;flex-wrap:nowrap}body{padding-left:204px}main{max-width:1200px}}
-.hero{text-align:center;padding:40px 20px;border-radius:20px;color:#fff;background:linear-gradient(120deg,#4b2a9e,#a92a70) center/cover}.hero>img{max-width:min(420px,100%);max-height:180px;background:#fff;border-radius:16px;padding:8px}
+.hero{text-align:center;padding:40px 20px;border-radius:20px;color:#fff;background:linear-gradient(120deg,var(--h1,#4b2a9e),var(--h2,#a92a70)) center/cover}.hero>img{max-width:min(420px,100%);max-height:180px;background:#fff;border-radius:16px;padding:8px}
 .hero form{display:flex;max-width:520px;margin:auto}.hero input{background:#fff;color:#222}.buttons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}.buttons a{background:#fff;color:#2a1a66;border-radius:12px;padding:8px 16px;font-weight:800;text-decoration:none}
 .cols{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;align-items:flex-start}.cols>section{flex:2 1 360px}aside{flex:1 1 220px}.box{background:var(--page);border-radius:16px;padding:16px;box-shadow:0 1px 6px #0001}aside .box{margin-bottom:16px}aside .tile{display:block}h2{margin:0 0 12px}
 .films{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}.films a{display:flex;align-items:end;min-height:120px;padding:12px;border-radius:14px;background:#5b4bc4 center/cover;color:#fff;font-weight:800;text-decoration:none}
@@ -47,11 +47,14 @@ figure{margin:0 0 12px}figcaption{font-size:.85rem;opacity:.8;margin-top:4px}.pa
 .about{white-space:pre-line}
 .cols>section .box{margin-bottom:16px}.cols figure img{width:100%;cursor:zoom-in}.places{display:grid;gap:8px}.mates{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mates .chips{display:none}.mates .info b{font-size:.95rem}.mates .sig{display:none}
 dialog{border:0;border-radius:12px;background:#fff;text-align:center}dialog img{max-width:80vw;max-height:75vh;display:block}
-</style></head><body><nav><a href="#"><b>MagicMarker</b></a><a href="#"><span data-m="home">🏠</span> Home</a><a href="#all"><span data-m="characters">✍️</span> Characters</a><a href="#films"><span data-m="films">🎬</span> Films</a><button id="r"><span data-m="surprise">✨</span> Surprise me</button></nav><main id="app"></main>
+nav{background:var(--side,var(--page));color:var(--sidetext,inherit)}nav a,nav button{color:var(--sidetext,inherit)}main{max-width:var(--pw,1200px)}#foot{text-align:center;padding:16px;font-size:.85rem;opacity:.8}
+html.dark{color-scheme:dark;--bg:#14132a;--page:#22203f;--ink:#f2f0ff}html.light{color-scheme:light;--bg:#fafafa;--page:#fff;--ink:#1c1640}
+@media(min-width:800px){nav{width:var(--sidew,180px)}body{padding-left:calc(var(--sidew,180px) + 24px)}html.topnav nav{position:static;width:auto;flex-direction:row;flex-wrap:wrap}html.topnav body{padding-left:0}}
+</style></head><body><nav><a href="#" id="brand"><b>MagicMarker</b></a><a href="#"><span data-m="home">🏠</span> Home</a><a href="#all"><span data-m="characters">✍️</span> Characters</a><a href="#films"><span data-m="films">🎬</span> Films</a><button id="r"><span data-m="surprise">✨</span> Surprise me</button></nav><main id="app"></main><footer id="foot"></footer>
 <script>
 const app=document.getElementById('app'),e=t=>String(t||'').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
 const colours={Red:'#d5182b',Orange:'#d9620a',Gold:'#8f7a00',Green:'#23803c',Teal:'#08798a',Blue:'#2457c5',Purple:'#6f3fbd',Pink:'#bd2376'};
-const col=c=>colours[c.colour]||Object.values(colours)[[...(c.series||c.name||'')].reduce((a,x)=>a+x.charCodeAt(0),0)%8];
+const col=c=>(/^#[0-9a-f]{6}$/i.test(c.customcolour||'')&&c.customcolour)||colours[c.colour]||Object.values(colours)[[...(c.series||c.name||'')].reduce((a,x)=>a+x.charCodeAt(0),0)%8];
 const src=s=>e(encodeURI(s)),link=(t,n)=>'#'+t+'/'+encodeURIComponent(n||'');
 let all=[],films=[],q='';
 let icons={};
@@ -65,7 +68,7 @@ const pick=()=>all[Math.floor(Math.random()*all.length)];
 const surprise=()=>{const c=pick();if(c)location.hash=link('c',c.name)};
 const filmCards=()=>`<div class="films">${films.filter(f=>f.name).sort((a,b)=>a.name.localeCompare(b.name)).map(f=>`<a href="${link('film',f.name)}" ${f.banner?`style="background-image:linear-gradient(transparent 40%,#000a),url('${src(f.banner).replace(/'/g,'%27')}')"`:''}>${e(f.name)}</a>`).join('')}</div>`;
 function home(){const r=pick(),url=/^https?:/.test(site.contribute||'')?site.contribute:'';
-app.innerHTML=`<header class="hero" ${site.hero?`style="background-image:linear-gradient(#4b2a9ecc,#a92a70bb),url('${src(site.hero).replace(/'/g,'%27')}')"`:''}>${site.logo?`<img src="${src(site.logo)}" alt="MagicMarker">`:'<h1>MagicMarker</h1>'}<p>${e(site.intro||'Your guide to Disney Parks character autographs.')}</p><form id="f"><input id="hq" type="search" placeholder="Search characters or places" aria-label="Search"></form><div class="buttons"><a href="#all">Browse characters</a><a href="#films">Browse by film</a>${url?`<a href="${e(url)}">Contribute</a>`:''}</div></header>
+app.innerHTML=`<header class="hero" ${site.hero?`style="background-image:linear-gradient(color-mix(in srgb,var(--h1,#4b2a9e) 80%,transparent),color-mix(in srgb,var(--h2,#a92a70) 73%,transparent)),url('${src(site.hero).replace(/'/g,'%27')}')"`:''}>${site.logo?`<img src="${src(site.logo)}" alt="MagicMarker">`:'<h1>MagicMarker</h1>'}<p>${e(site.intro||'Your guide to Disney Parks character autographs.')}</p><form id="f"><input id="hq" type="search" placeholder="Search characters or places" aria-label="Search"></form><div class="buttons"><a href="#all">Browse characters</a><a href="#films">Browse by film</a>${url?`<a href="${e(url)}">Contribute</a>`:''}</div></header>
 <div class="cols"><section class="box"><h2>Films</h2>${filmCards()}</section><aside><section class="box"><h2>Random character</h2>${r?tile(r):''}</section><section class="box"><h2>About</h2><p>${e(site.about||'MagicMarker is an unofficial fan project documenting character autographs. It is not affiliated with Disney.')}</p></section></aside></div>`;
 document.getElementById('f').onsubmit=v=>{v.preventDefault();q=document.getElementById('hq').value;location.hash='all'}}
 function list(){app.innerHTML=`<h1>Characters</h1><div class="bar"><input id="q" type="search" placeholder="Search characters or places" aria-label="Search" value="${e(q)}"></div><div class="grid" id="g">${grid(found())}</div>`;
@@ -99,5 +102,14 @@ for(const [k,p] of [['accent','--accent'],['background','--bg'],['panels','--pag
 for(const [k,p] of [['heading','--head'],['font','--font']])if(st[k]){set(p,`'${st[k]}'`);const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+st[k].replace(/ /g,'+')+'&display=swap';document.head.append(l)}
 set('--round',{Square:'0px',Soft:'12px',Round:'24px'}[st.corners]);set('--tile',{Small:'150px',Medium:'190px',Large:'260px'}[st.tiles]);set('--banner',{Short:'240px',Medium:'380px',Tall:'500px'}[st.banner]);
 d.classList.toggle('nosig',st.signatures==='Hide');
+const H=v=>/^#[0-9a-f]{6}$/i.test(v||''),U=p=>`url('${encodeURI(p).replace(/'/g,'%27')}')`;
+if(H(st.sidebarcolour))set('--side',st.sidebarcolour);if(H(st.sidebartext))set('--sidetext',st.sidebartext);
+if(H(st.herocolour1))set('--h1',st.herocolour1);if(H(st.herocolour2))set('--h2',st.herocolour2);
+set('--sidew',{Narrow:'150px',Normal:'180px',Wide:'240px'}[st.sidebarwidth]);set('--pw',{Narrow:'820px',Normal:'1200px',Wide:'1500px'}[st.pagewidth]);
+d.classList.toggle('topnav',st.sidebarposition==='Top');d.classList.toggle('dark',st.mode==='Dark');d.classList.toggle('light',st.mode==='Light');
+if(st.backgroundimage){document.body.style.background=`${U(st.backgroundimage)} ${st.backgroundfit==='Tile'?'repeat':'center/cover fixed no-repeat'}`}
+if(st.favicon){const l=document.createElement('link');l.rel='icon';l.href=st.favicon;document.head.append(l)}
+document.getElementById('brand').innerHTML=st.logo?`<img src="${encodeURI(st.logo)}" alt="${e(st.sitename||'MagicMarker')}" style="max-width:100%;max-height:60px">`:`<b>${e(st.sitename||'MagicMarker')}</b>`;
+document.title=st.sitename||document.title;if(st.footer)document.getElementById('foot').textContent=st.footer;
 icons=Array.isArray(ic)?{}:ic;const m=icons.menu||{};document.querySelectorAll('nav [data-m]').forEach(x=>{const p=m[x.dataset.m];if(p)x.innerHTML=`<img class="ic" src="${src(p)}" alt="">`});site=Array.isArray(h)?{}:h;document.getElementById('r').onclick=surprise;const a=f.flatMap(x=>(x.characters||[]).map(c=>({...c,series:x.name})));all=a.sort((x,y)=>(x.name||'').localeCompare(y.name||''));films=f;addEventListener('hashchange',route);route()});
 </script></body></html>
