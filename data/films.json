@@ -211,8 +211,49 @@
     ]
   },
   {
+    "name": "A Goofy Movie",
+    "banner": "images/images (20).jpg",
+    "logo": "images/trim (1).webp",
+    "colour": "Red",
+    "characters": [
+      {
+        "name": "Goofy",
+        "colour": "Orange",
+        "picture": "images/D8e5e9b637b151dae96c6a5262d20555__1_.jpg",
+        "signature": "images/Goofy.png",
+        "handsigns": "Yes",
+        "cards": "Yes",
+        "help": "No",
+        "stamp": "Unknown",
+        "photopass": "Yes",
+        "merch": "Yes",
+        "places": " Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+        "notes": "Goofy is an iconic Disney character celebrated for his endearing personality and comedic charm. With his tall, anthropomorphic dog appearance, Goofy is known for his clumsiness and trademark laugh, which have endeared him to audiences worldwide. Despite his penchant for mishaps, Goofy's heart of gold shines through in his unwavering loyalty and willingness to help his friends, particularly Mickey Mouse and Donald Duck. Whether he's embarking on adventures or simply enjoying life's simple pleasures, Goofy's infectious optimism and cheerful spirit continue to bring joy to audiences of all ages.",
+        "autographbulk": [
+          "images/Goofy.png",
+          "images/Goofy_Var1.png",
+          "images/Goofy_Var2.png",
+          "images/Goofy_Var3.png",
+          "images/Goofy_Var4.png",
+          "images/Goofy_Var5.png",
+          "images/Goofy_Var6.png",
+          "images/Goofy_Var7.png",
+          "images/Goofy_Var8.png"
+        ],
+        "autographs": [
+          {
+            "picture": "images/Goofy_VarFRENCH.png",
+            "caption": "Goofy's FRENCH AUTOGRAPH"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Toy Story",
     "banner": "images/Toy-Story-Land-Characters-at-Walt-Disney-World.png",
+    "logo": "images/Toy_Story_Logo.svg",
+    "colour": "Gold",
     "characters": [
       {
         "name": "Jessie",
@@ -260,45 +301,5 @@
         ]
       }
     ]
-  },
-  {
-    "name": "A Goofy Movie",
-    "banner": "images/images (20).jpg",
-    "characters": [
-      {
-        "name": "Goofy",
-        "colour": "Orange",
-        "picture": "images/D8e5e9b637b151dae96c6a5262d20555__1_.jpg",
-        "signature": "images/Goofy.png",
-        "handsigns": "Yes",
-        "cards": "Yes",
-        "help": "No",
-        "stamp": "Unknown",
-        "photopass": "Yes",
-        "merch": "Yes",
-        "places": " Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
-        "notes": "Goofy is an iconic Disney character celebrated for his endearing personality and comedic charm. With his tall, anthropomorphic dog appearance, Goofy is known for his clumsiness and trademark laugh, which have endeared him to audiences worldwide. Despite his penchant for mishaps, Goofy's heart of gold shines through in his unwavering loyalty and willingness to help his friends, particularly Mickey Mouse and Donald Duck. Whether he's embarking on adventures or simply enjoying life's simple pleasures, Goofy's infectious optimism and cheerful spirit continue to bring joy to audiences of all ages.",
-        "autographbulk": [
-          "images/Goofy.png",
-          "images/Goofy_Var1.png",
-          "images/Goofy_Var2.png",
-          "images/Goofy_Var3.png",
-          "images/Goofy_Var4.png",
-          "images/Goofy_Var5.png",
-          "images/Goofy_Var6.png",
-          "images/Goofy_Var7.png",
-          "images/Goofy_Var8.png"
-        ],
-        "autographs": [
-          {
-            "picture": "images/Goofy_VarFRENCH.png",
-            "caption": "Goofy's FRENCH AUTOGRAPH"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Cars"
   }
 ]
