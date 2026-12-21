@@ -116,6 +116,37 @@
         "autographbulk": [
           "images/Francis.png"
         ]
+      },
+      {
+        "name": "Gypsy",
+        "colour": "Purple",
+        "picture": "images/Df1013e0f99cf37c03df5299f1191f24__1_.jpg",
+        "signature": "images/Gypsy.png",
+        "handsigns": "Yes",
+        "cards": "Unknown",
+        "help": "Unknown",
+        "stamp": "Unknown",
+        "photopass": "Unknown",
+        "merch": "Unknown",
+        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort, Disney On Ice",
+        "notes": "Gypsy is a character in Disney and Pixar's \"A Bug's Life.\" She is a beautiful and free-spirited butterfly who performs in the circus troupe led by P.T. Flea. Despite her delicate appearance, Gypsy possesses inner strength and resilience. She forms a close bond with fellow circus performer Manny, the praying mantis, and shares his dream of breaking free from the constraints of circus life. Gypsy's graceful and enchanting presence adds depth to the story, symbolizing the pursuit of freedom and self-expression.",
+        "autographbulk": [
+          "images/Gypsy.png"
+        ]
+      },
+      {
+        "name": "Manny",
+        "colour": "Green",
+        "picture": "images/8f8fc9da95ec07cd47f1b8f813d11c2c__1_.jpg",
+        "signature": "images/AutoMissing.png",
+        "handsigns": "Unknown",
+        "cards": "Unknown",
+        "help": "Unknown",
+        "stamp": "Unknown",
+        "photopass": "Unknown",
+        "merch": "Unknown",
+        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort, Disney On Ice",
+        "notes": "Manny is a character in Disney and Pixar's \"A Bug's Life.\" He is a compassionate and introspective praying mantis who performs in P.T. Flea's circus troupe. Despite his imposing appearance, Manny is gentle and kind-hearted, often serving as a voice of reason and wisdom among the circus insects. He forms a close bond with Gypsy, the butterfly performer, sharing her desire for freedom and a life beyond the confines of the circus. Manny's quiet strength and empathy make him a beloved character in the film, embodying the themes of friendship, courage, and the pursuit of one's dreams."
       }
     ]
   },
