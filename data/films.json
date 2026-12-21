@@ -1,1 +1,64 @@
-[]
+[
+  {
+    "name": "Chip ’n’ Dale",
+    "characters": [
+      {
+        "name": "Dale",
+        "handsigns": "Yes",
+        "cards": "Unknown"
+      }
+    ]
+  },
+  {
+    "name": "Elemental",
+    "characters": [
+      {
+        "name": "Ember",
+        "handsigns": "Yes",
+        "cards": "Unknown",
+        "places": "Disneyland Resort"
+      }
+    ]
+  },
+  {
+    "name": "Mulan",
+    "characters": [
+      {
+        "name": "Shan Yu",
+        "handsigns": "Yes",
+        "cards": "Unknown",
+        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris"
+      }
+    ]
+  },
+  {
+    "name": "Toy Story",
+    "characters": [
+      {
+        "name": "Jessie",
+        "handsigns": "Yes",
+        "cards": "Yes",
+        "picture": "images/Fv3Kt7sXwAEKno3__1_.jpg",
+        "signature": "images/Jessie.png",
+        "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice"
+      }
+    ]
+  },
+  {
+    "name": "Turning Red",
+    "characters": [
+      {
+        "name": "Jesse",
+        "handsigns": "Unknown",
+        "cards": "Yes",
+        "places": "Disneyland Resort, Walt Disney World"
+      },
+      {
+        "name": "Tae Young",
+        "handsigns": "Unknown",
+        "cards": "Yes",
+        "places": "Disneyland Resort, Walt Disney World"
+      }
+    ]
+  }
+]
