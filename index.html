@@ -28,6 +28,14 @@ nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px;background:var(--page);box-
 .cols{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;align-items:flex-start}.cols>section{flex:2 1 360px}aside{flex:1 1 220px}.box{background:var(--page);border-radius:16px;padding:16px;box-shadow:0 1px 6px #0001}aside .box{margin-bottom:16px}aside .tile{display:block}h2{margin:0 0 12px}
 .films{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}.films a{display:flex;align-items:end;min-height:120px;padding:12px;border-radius:14px;background:#5b4bc4 center/cover;color:#fff;font-weight:800;text-decoration:none}
 .ic{width:24px;height:24px;object-fit:contain;vertical-align:middle}.facts{display:grid;gap:8px;margin-top:16px}
+.grid{grid-template-columns:repeat(auto-fill,minmax(var(--tile,190px),1fr))}
+.tile{border-radius:var(--round,12px);aspect-ratio:2/3}.tile:after{background:linear-gradient(color-mix(in srgb,var(--c) 10%,transparent) 30%,var(--c) 85%)}
+.info{inset:auto 8px 8px}.info b{font-size:1.15rem;margin:2px 4px 8px}
+.chips{gap:6px;padding:8px;border-radius:8px}.chips:empty{display:none}.chips span{display:grid;place-items:center;min-width:28px;height:26px;padding:0 2px;color:var(--c);border-width:1.5px}
+.chips .ic{width:18px;height:18px}.chips span:not(:has(img)){filter:grayscale(1)}
+.banner{height:var(--banner,380px)}.nosig .sig{display:none}
+h1,h2{font-family:var(--head,'Caveat Brush'),sans-serif}body{font-family:var(--font,Nunito),sans-serif}
+a,.buttons a{accent-color:var(--accent)}nav b,h1,h2{color:var(--accent,inherit)}.hero h1{color:#fff}
 </style></head><body><nav><a href="#"><b>MagicMarker</b></a><a href="#"><span data-m="home">🏠</span> Home</a><a href="#all"><span data-m="characters">✍️</span> Characters</a><a href="#films"><span data-m="films">🎬</span> Films</a><button id="r"><span data-m="surprise">✨</span> Surprise me</button></nav><main id="app"></main>
 <script>
 const app=document.getElementById('app'),e=t=>String(t||'').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -58,5 +66,10 @@ else if(t==='film'){const f=films.find(x=>x.name===name);
 app.innerHTML=`${back}<h1>${e(name)}</h1>${f&&f.banner?`<div class="banner" style="background-image:url('${src(f.banner).replace(/'/g,'%27')}')"></div>`:''}<div class="grid">${grid(all.filter(x=>x.series===name))}</div>`}
 else if(t==='all')list();else if(t==='films')app.innerHTML=`<h1>Films</h1>${filmCards()}`;else home();scrollTo(0,0)}
 const load=f=>fetch('data/'+f,{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
-Promise.all([load('films.json'),load('home.json'),load('icons.json')]).then(([f,h,ic])=>{icons=Array.isArray(ic)?{}:ic;const m=icons.menu||{};document.querySelectorAll('nav [data-m]').forEach(x=>{const p=m[x.dataset.m];if(p)x.innerHTML=`<img class="ic" src="${src(p)}" alt="">`});site=Array.isArray(h)?{}:h;document.getElementById('r').onclick=surprise;const a=f.flatMap(x=>(x.characters||[]).map(c=>({...c,series:x.name})));all=a.sort((x,y)=>(x.name||'').localeCompare(y.name||''));films=f;addEventListener('hashchange',route);route()});
+Promise.all([load('films.json'),load('home.json'),load('icons.json'),load('style.json')]).then(([f,h,ic,st])=>{const d=document.documentElement,set=(k,v)=>v&&d.style.setProperty(k,v);
+for(const [k,p] of [['accent','--accent'],['background','--bg'],['panels','--page'],['text','--ink']])if(/^#[0-9a-f]{6}$/i.test(st[k]||''))set(p,st[k]);
+for(const [k,p] of [['heading','--head'],['font','--font']])if(st[k]){set(p,`'${st[k]}'`);const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+st[k].replace(/ /g,'+')+'&display=swap';document.head.append(l)}
+set('--round',{Square:'0px',Soft:'12px',Round:'24px'}[st.corners]);set('--tile',{Small:'150px',Medium:'190px',Large:'260px'}[st.tiles]);set('--banner',{Short:'240px',Medium:'380px',Tall:'500px'}[st.banner]);
+d.classList.toggle('nosig',st.signatures==='Hide');
+icons=Array.isArray(ic)?{}:ic;const m=icons.menu||{};document.querySelectorAll('nav [data-m]').forEach(x=>{const p=m[x.dataset.m];if(p)x.innerHTML=`<img class="ic" src="${src(p)}" alt="">`});site=Array.isArray(h)?{}:h;document.getElementById('r').onclick=surprise;const a=f.flatMap(x=>(x.characters||[]).map(c=>({...c,series:x.name})));all=a.sort((x,y)=>(x.name||'').localeCompare(y.name||''));films=f;addEventListener('hashchange',route);route()});
 </script></body></html>
