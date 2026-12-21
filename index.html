@@ -23,7 +23,7 @@ input,select,button{font:inherit;color:inherit;background:var(--page);border:1px
 dt{font-weight:800;margin-top:10px}dd{margin:0}
 nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px;background:var(--page);box-shadow:0 0 8px #0002}nav a,nav button{padding:8px 12px;text-decoration:none;border:0;background:none;text-align:left;cursor:pointer}
 @media(min-width:800px){nav{position:fixed;inset:0 auto 0 0;width:180px;flex-direction:column;flex-wrap:nowrap}body{padding-left:204px}main{max-width:1200px}}
-.hero{text-align:center;padding:40px 20px;border-radius:20px;color:#fff;background:linear-gradient(120deg,var(--h1,#4b2a9e),var(--h2,#a92a70)) center/cover}.hero>img{max-width:min(420px,100%);max-height:180px;background:#fff;border-radius:16px;padding:8px}
+.hero{text-align:center;padding:40px 20px;border-radius:20px;color:#fff;background:linear-gradient(120deg,var(--h1,#4b2a9e),var(--h2,#a92a70)) center/cover}.hero>img{max-width:min(420px,100%);max-height:180px;background:none;border-radius:0;padding:0}
 .hero form{display:flex;max-width:520px;margin:auto}.hero input{background:#fff;color:#222}.buttons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}.buttons a{background:#fff;color:#2a1a66;border-radius:12px;padding:8px 16px;font-weight:800;text-decoration:none}
 .cols{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;align-items:flex-start}.cols>section{flex:2 1 360px}aside{flex:1 1 220px}.box{background:var(--page);border-radius:16px;padding:16px;box-shadow:0 1px 6px #0001}aside .box{margin-bottom:16px}aside .tile{display:block}h2{margin:0 0 12px}
 .films{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}.films a{display:flex;align-items:end;min-height:120px;padding:12px;border-radius:14px;background:#5b4bc4 center/cover;color:#fff;font-weight:800;text-decoration:none}
@@ -49,9 +49,10 @@ figure{margin:0 0 12px}figcaption{font-size:.85rem;opacity:.8;margin-top:4px}.pa
 dialog{border:0;border-radius:12px;background:#fff;text-align:center}dialog img{max-width:80vw;max-height:75vh;display:block}
 nav{background:var(--side,var(--page));color:var(--sidetext,inherit)}nav a,nav button{color:var(--sidetext,inherit)}main{max-width:var(--pw,1200px)}#foot{text-align:center;padding:16px;font-size:.85rem;opacity:.8}
 html.dark{color-scheme:dark;--bg:#14132a;--page:#22203f;--ink:#f2f0ff}html.light{color-scheme:light;--bg:#fafafa;--page:#fff;--ink:#1c1640}
-@media(min-width:800px){nav{width:var(--sidew,180px)}body{padding-left:calc(var(--sidew,180px) + 24px)}html.topnav nav{position:static;width:auto;flex-direction:row;flex-wrap:wrap}html.topnav body{padding-left:0}}
+@media(min-width:800px){nav{width:var(--sidew,180px)}body{padding-left:calc(var(--sidew,180px) + 24px)}html.topnav nav{position:sticky;top:0;z-index:20;width:auto;flex-direction:row;flex-wrap:wrap}html.topnav body{padding-left:0}}
 nav a,nav button{display:flex;align-items:center;gap:8px;font:inherit;line-height:1.2;margin:0}nav .ic{flex:none}
 html.topnav nav{align-items:center;justify-content:flex-start;gap:6px 14px;padding:10px 24px}html.topnav nav #brand{margin-right:12px;padding:0}html.topnav nav #brand img{max-height:48px;width:auto}
+@media(max-width:799px){nav{position:sticky;top:0;z-index:20}}
 </style></head><body><nav><a href="#" id="brand"><b>MagicMarker</b></a><a href="#"><span data-m="home">🏠</span> Home</a><a href="#all"><span data-m="characters">✍️</span> Characters</a><a href="#films"><span data-m="films">🎬</span> Films</a><button id="r"><span data-m="surprise">✨</span> Surprise me</button></nav><main id="app"></main><footer id="foot"></footer>
 <script>
 const app=document.getElementById('app'),e=t=>String(t||'').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
