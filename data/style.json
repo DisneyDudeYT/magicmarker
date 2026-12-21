@@ -6,7 +6,7 @@
   "heading": "Fredoka",
   "font": "Fredoka",
   "corners": "Soft",
-  "tiles": "Large",
+  "tiles": "Medium",
   "banner": "Medium",
-  "signatures": "Show"
+  "signatures": "Hide"
 }
