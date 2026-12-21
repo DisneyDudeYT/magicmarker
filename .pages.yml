@@ -2,26 +2,24 @@ media:
   input: images
   output: images
 content:
-  - name: characters
-    label: Characters
-    type: file
-    path: data/characters.json
-    list: true
-    fields:
-      - { name: name, label: Name, type: string, required: true }
-      - { name: series, label: Film or series, type: string }
-      - { name: picture, label: Character picture, type: image }
-      - { name: signature, label: Signature picture, type: image }
-      - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-      - { name: cards, label: Signed cards or merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-      - { name: places, label: Appeared at, type: string }
-      - { name: notes, label: Notes, type: text }
-      - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
   - name: films
-    label: Film banners
+    label: Films
     type: file
     path: data/films.json
-    list: true
+    list: { collapsible: { collapsed: true, summary: "{fields.name}" } }
     fields:
       - { name: name, label: Film name, type: string, required: true }
       - { name: banner, label: Banner picture, type: image }
+      - name: characters
+        label: Characters
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{fields.name}" } }
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: picture, label: Character picture, type: image }
+          - { name: signature, label: Signature picture, type: image }
+          - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
+          - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: cards, label: Signed cards or merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: places, label: Appeared at, type: string }
+          - { name: notes, label: Notes, type: text }
