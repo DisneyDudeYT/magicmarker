@@ -53,6 +53,9 @@ html.dark{color-scheme:dark;--bg:#14132a;--page:#22203f;--ink:#f2f0ff}html.light
 nav a,nav button{display:flex;align-items:center;gap:8px;font:inherit;line-height:1.2;margin:0}nav .ic{flex:none}
 html.topnav nav{align-items:center;justify-content:flex-start;gap:6px 14px;padding:10px 24px}html.topnav nav #brand{margin-right:12px;padding:0}html.topnav nav #brand img{max-height:48px;width:auto}
 @media(max-width:799px){nav{position:sticky;top:0;z-index:20}}
+.films a.film{position:relative;overflow:hidden;aspect-ratio:16/10;min-height:0;padding:0;align-items:flex-end;justify-content:center;border-radius:var(--round,12px);background:var(--c);box-shadow:0 3px 10px #0003}
+.film .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.film:after{content:'';position:absolute;inset:0;background:linear-gradient(color-mix(in srgb,var(--c) 10%,transparent) 20%,var(--c) 95%)}
+.film span{position:relative;z-index:1;padding:12px;text-align:center;text-shadow:0 1px 4px #0008}.film span img{display:block;max-width:80%;max-height:64px;margin:auto;object-fit:contain}
 </style></head><body><nav><a href="#" id="brand"><b>MagicMarker</b></a><a href="#"><span data-m="home">🏠</span> Home</a><a href="#all"><span data-m="characters">✍️</span> Characters</a><a href="#films"><span data-m="films">🎬</span> Films</a><button id="r"><span data-m="surprise">✨</span> Surprise me</button></nav><main id="app"></main><footer id="foot"></footer>
 <script>
 const app=document.getElementById('app'),e=t=>String(t||'').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -69,7 +72,7 @@ const found=()=>all.filter(c=>`${c.name} ${c.series} ${c.places} ${(c.versions||
 let site={};
 const pick=()=>all[Math.floor(Math.random()*all.length)];
 const surprise=()=>{const c=pick();if(c)location.hash=link('c',c.name)};
-const filmCards=()=>`<div class="films">${films.filter(f=>f.name).sort((a,b)=>a.name.localeCompare(b.name)).map(f=>`<a href="${link('film',f.name)}" ${f.banner?`style="background-image:linear-gradient(transparent 40%,#000a),url('${src(f.banner).replace(/'/g,'%27')}')"`:''}>${e(f.name)}</a>`).join('')}</div>`;
+const filmCards=()=>`<div class="films">${films.filter(f=>f.name).sort((a,b)=>a.name.localeCompare(b.name)).map(f=>`<a class="film" style="--c:${col(f)}" href="${link('film',f.name)}">${f.banner?`<img class="photo" src="${src(f.banner)}" alt="">`:''}<span>${f.logo?`<img src="${src(f.logo)}" alt="${e(f.name)}">`:e(f.name)}</span></a>`).join('')}</div>`;
 function home(){const r=pick(),url=/^https?:/.test(site.contribute||'')?site.contribute:'';
 app.innerHTML=`<header class="hero" ${site.hero?`style="background-image:linear-gradient(color-mix(in srgb,var(--h1,#4b2a9e) 80%,transparent),color-mix(in srgb,var(--h2,#a92a70) 73%,transparent)),url('${src(site.hero).replace(/'/g,'%27')}')"`:''}>${site.logo?`<img src="${src(site.logo)}" alt="MagicMarker">`:'<h1>MagicMarker</h1>'}<p>${e(site.intro||'Your guide to Disney Parks character autographs.')}</p><form id="f"><input id="hq" type="search" placeholder="Search characters or places" aria-label="Search"></form><div class="buttons"><a href="#all">Browse characters</a><a href="#films">Browse by film</a>${url?`<a href="${e(url)}">Contribute</a>`:''}</div></header>
 <div class="cols"><section class="box"><h2>Films</h2>${filmCards()}</section><aside><section class="box"><h2>Random character</h2>${r?tile(r):''}</section><section class="box"><h2>About</h2><p>${e(site.about||'MagicMarker is an unofficial fan project documenting character autographs. It is not affiliated with Disney.')}</p></section></aside></div>`;
