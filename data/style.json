@@ -12,6 +12,7 @@
   "sitename": "MagicMarker",
   "logo": "images/MagicMarkerLogo_NEW.png",
   "favicon": "images/MMIcon_NEW.png",
+  "backgroundimage": "images/New Project.png",
   "sidebarposition": "Top",
   "sidebarwidth": "Normal",
   "herocolour1": "#c9deff",
