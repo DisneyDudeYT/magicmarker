@@ -1,0 +1,18 @@
+media:
+  input: images
+  output: images
+content:
+  - name: characters
+    label: Characters
+    type: file
+    path: data/characters.json
+    list: true
+    fields:
+      - { name: name, label: Name, type: string, required: true }
+      - { name: series, label: Film or series, type: string }
+      - { name: picture, label: Character picture, type: image }
+      - { name: signature, label: Signature picture, type: image }
+      - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: cards, label: Signed cards or merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: places, label: Appeared at, type: string }
+      - { name: notes, label: Notes, type: text }
