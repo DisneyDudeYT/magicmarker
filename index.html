@@ -44,5 +44,5 @@ else if(t==='film'){const f=films.find(x=>x.name===name);
 app.innerHTML=`${back}<h1>${e(name)}</h1>${f&&f.banner?`<div class="banner" style="background-image:url('${src(f.banner).replace(/'/g,'%27')}')"></div>`:''}<div class="grid">${grid(all.filter(x=>x.series===name))}</div>`}
 else home();scrollTo(0,0)}
 const load=f=>fetch('data/'+f,{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
-Promise.all([load('characters.json'),load('films.json')]).then(([a,f])=>{all=a.sort((x,y)=>(x.name||'').localeCompare(y.name||''));films=f;addEventListener('hashchange',route);route()});
+load('films.json').then(f=>{const a=f.flatMap(x=>(x.characters||[]).map(c=>({...c,series:x.name})));all=a.sort((x,y)=>(x.name||'').localeCompare(y.name||''));films=f;addEventListener('hashchange',route);route()});
 </script></body></html>
