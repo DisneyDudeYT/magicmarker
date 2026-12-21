@@ -18,6 +18,7 @@ content:
         fields:
           - { name: name, label: Name, type: string, required: true }
           - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
+          - { name: customcolour, label: "Custom tile colour (like #6f3fbd, overrides the choice above)", type: string }
           - { name: picture, label: Character picture, type: image }
           - { name: picturecaption, label: Character picture caption, type: string }
           - { name: signature, label: Autograph picture, type: image }
@@ -170,3 +171,17 @@ content:
       - { name: tiles, label: Tile size, type: select, options: { values: [Small, Medium, Large] } }
       - { name: banner, label: Film banner height, type: select, options: { values: [Short, Medium, Tall] } }
       - { name: signatures, label: Autographs on tiles, type: select, options: { values: [Show, Hide] } }
+      - { name: sitename, label: "Site name", type: string }
+      - { name: logo, label: "Sidebar logo", type: image }
+      - { name: favicon, label: "Browser tab icon", type: image }
+      - { name: backgroundimage, label: "Background picture", type: image }
+      - { name: backgroundfit, label: "Background picture style", type: select, options: { values: [Cover, Tile] } }
+      - { name: sidebarcolour, label: "Sidebar colour (like #6f3fbd)", type: string }
+      - { name: sidebartext, label: "Sidebar text colour (like #ffffff)", type: string }
+      - { name: sidebarposition, label: "Menu position", type: select, options: { values: [Left, Top] } }
+      - { name: sidebarwidth, label: "Menu width", type: select, options: { values: [Narrow, Normal, Wide] } }
+      - { name: herocolour1, label: "Homepage banner colour 1 (like #4b2a9e)", type: string }
+      - { name: herocolour2, label: "Homepage banner colour 2 (like #a92a70)", type: string }
+      - { name: pagewidth, label: "Page width", type: select, options: { values: [Narrow, Normal, Wide] } }
+      - { name: mode, label: "Light or dark", type: select, options: { values: [Automatic, Light, Dark] } }
+      - { name: footer, label: "Footer text", type: string }
