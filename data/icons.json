@@ -1,4 +1,10 @@
 {
+  "menu": {
+    "home": "images/home.png",
+    "characters": "images/59cfbef8d3b1936210a5dda3.png",
+    "films": "images/clapper.png",
+    "surprise": "images/shuffle.png"
+  },
   "handsigns": {
     "yes": "images/signature.png",
     "no": "images/signature_no.png",
