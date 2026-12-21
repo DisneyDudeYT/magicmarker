@@ -8,5 +8,8 @@
   "corners": "Soft",
   "tiles": "Medium",
   "banner": "Medium",
-  "signatures": "Show"
+  "signatures": "Show",
+  "sitename": "MagicMarker",
+  "logo": "images/MagicMarkerLogo_NEW.png",
+  "favicon": "images/MMIcon_NEW.png"
 }
