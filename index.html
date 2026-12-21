@@ -74,7 +74,7 @@ const fig=(p,cap,alt,cls='')=>p?`<figure class="${cls}"><img src="${src(p)}" alt
 function profile(c,back){const vs=[c,...(c.versions||[])],mates=all.filter(x=>x.series===c.series&&x.name!==c.name).slice(0,4);
 app.innerHTML=`<div id="v" style="--c:${col(c)}"></div><dialog id="zoom"><img alt=""><form method="dialog"><button>Close</button></form></dialog>`;
 const box=(t,h)=>h?`<section class="box"><h2>${t}</h2>${h}</section>`:'';
-const draw=i=>{const v=vs[i],V=document.getElementById('v'),autos=v.autographs||[];
+const draw=i=>{const v=vs[i],V=document.getElementById('v'),autos=[...(v.autographbulk||[]).map(p=>({picture:p})),...(v.autographs||[])],so=[...[['cardbulk','Signed card'],['merchbulk','Merchandise'],['otherbulk','Other']].flatMap(([k,t])=>(v[k]||[]).map(p=>({picture:p,type:t}))),...(v.sources||[])];
 const icon=k=>{const x=ATTR.find(y=>y[0]===k),val=v[k]||'Unknown',p=(icons[k]||{})[val.toLowerCase()];return `<div>${p?`<img src="${src(p)}" alt="">`:`<i>${x[2]}</i>`}<small>${e(x[1])}</small><b>${e(val)}</b></div>`};
 V.innerHTML=`<p class="crumbs">${back} / <a href="${link('film',c.series)}">${e(c.series)}</a></p><h1 class="name">${e(v.name)}</h1>${vs.length>1?`<div class="bar tabs">${vs.map((x,n)=>`<button data-v="${n}" aria-pressed="${n===i}">${e(x.name)}</button>`).join('')}</div>`:''}
 <header class="top">${v.picture?`<img class="shot" src="${src(v.picture)}" alt="${e(v.picturecaption||v.name)}">`:''}<div class="ink">${v.signature?`<img src="${src(v.signature)}" alt="${e(v.name)} autograph">`:`<span>${e(v.name)}</span>`}</div></header>
@@ -82,7 +82,7 @@ V.innerHTML=`<p class="crumbs">${back} / <a href="${link('film',c.series)}">${e(
 <p class="caps">${[v.picturecaption,v.signaturecaption].filter(Boolean).map(e).join(' | ')}</p>
 <div class="cols"><section>${box('About',v.notes?`<p class="about">${e(v.notes)}</p>`:'')}
 ${box('More autographs',autos.length?`<div class="gallery">${autos.map(m=>fig(m.picture,m.caption,v.name+' autograph','paper')).join('')}</div>`:'')}
-${box('Sources',(v.sources||[]).length?`<div class="gallery">${v.sources.map(x=>`<div>${fig(x.picture,x.caption,x.title||x.type,'paper')}<b>${e(x.title||x.type)}</b><br>${e(x.title?x.type:'')}${/^https?:/.test(x.link||'')?` <a href="${e(x.link)}">View source</a>`:''}</div>`).join('')}</div>`:'')}</section>
+${box('Sources',so.length?`<div class="gallery">${so.map(x=>`<div>${fig(x.picture,x.caption,x.title||x.type,'paper')}<b>${e(x.title||x.type)}</b><br>${e(x.title?x.type:'')}${/^https?:/.test(x.link||'')?` <a href="${e(x.link)}">View source</a>`:''}</div>`).join('')}</div>`:'')}</section>
 <aside>${box('Appeared at',v.places?`<div class="places">${v.places.split(',').map(p=>`<span>📍 ${e(p.trim())}</span>`).join('')}</div>`:'<p>Unknown</p>')}${box('More from this film',mates.length?`<div class="mates">${mates.map(tile).join('')}</div>`:'')}</aside></div>`;
 V.querySelectorAll('[data-v]').forEach(x=>x.onclick=()=>draw(+x.dataset.v));
 V.querySelectorAll('.cols figure img').forEach(x=>{x.tabIndex=0;x.onclick=x.onkeydown=k=>{if(k.key&&k.key!=='Enter')return;const d=document.getElementById('zoom');d.querySelector('img').src=x.src;d.showModal()}})};
