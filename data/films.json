@@ -5,21 +5,41 @@
     "characters": [
       {
         "name": "Jessie",
+        "colour": "Red",
         "picture": "images/Fv3Kt7sXwAEKno3__1_.jpg",
         "signature": "images/Jessie.png",
-        "colour": "Red",
         "handsigns": "Yes",
         "cards": "Yes",
-        "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice"
+        "help": "Unknown",
+        "stamp": "Unknown",
+        "photopass": "Unknown",
+        "merch": "Yes",
+        "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+        "notes": "Jessie is a spirited and kind-hearted cowgirl doll from Pixar's Toy Story series. Known for her adventurous spirit, she has a deep sense of loyalty to her friends, especially to Woody. Jessie was once owned by a young girl named Emily, but after being abandoned, she became wary of getting attached to anyone else. Despite this, she later finds new purpose as a beloved toy in Andy's collection, and her trust in her friends grows. Jessie is known for her strong-willed personality, infectious enthusiasm, and her catchphrase, \"Yee-haw!\" She proves to be a courageous and caring member of the toy family, always ready to help her friends in times of need.",
+        "autographs": [
+          {
+            "picture": "images/Jessie_Var1.png"
+          }
+        ]
       },
       {
         "name": "Woody",
+        "colour": "Gold",
         "picture": "images/Fvx5AX_XwAMQfoe__1_.jpg",
         "signature": "images/Woody.png",
-        "colour": "Gold",
         "handsigns": "Yes",
         "cards": "Yes",
-        "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice"
+        "help": "Unknown",
+        "stamp": "Yes",
+        "photopass": "Unknown",
+        "merch": "Yes",
+        "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+        "notes": "Woody is the iconic cowboy doll from Disney and Pixar’s Toy Story franchise. As the loyal leader of Andy's toys, Woody is dependable, caring, and resourceful, always looking out for the well-being of his friends. He is fiercely devoted to his owner, Andy, and often struggles with the fear of being replaced or forgotten. Over the course of the films, Woody’s character develops significantly, particularly in his relationship with Buzz Lightyear. Initially rivals, the two eventually form a deep friendship, working together to overcome numerous challenges. Woody’s journey throughout the series explores themes of loyalty, change, and self-discovery, as he learns to adapt to new circumstances and prioritize what truly matters.",
+        "autographs": [
+          {
+            "picture": "images/Woody_Var1.png"
+          }
+        ]
       }
     ]
   },
@@ -29,9 +49,9 @@
     "characters": [
       {
         "name": "Cruella De Vil",
+        "colour": "Red",
         "picture": "images/5506058277_28e5fd6a74_z.jpg",
         "signature": "images/Cruella.png",
-        "colour": "Red",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
