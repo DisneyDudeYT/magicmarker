@@ -1,62 +1,45 @@
 [
- {
-  "name": "Jessie",
-  "series": "Toy Story",
-  "picture": "",
-  "signature": "",
-  "handsigns": "Yes",
-  "cards": "Yes",
-  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
-  "notes": ""
- },
- {
-  "name": "Shan Yu",
-  "series": "Mulan",
-  "picture": "",
-  "signature": "",
-  "handsigns": "Yes",
-  "cards": "Unknown",
-  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
-  "notes": ""
- },
- {
-  "name": "Ember",
-  "series": "Elemental",
-  "picture": "",
-  "signature": "",
-  "handsigns": "Yes",
-  "cards": "Unknown",
-  "places": "Disneyland Resort",
-  "notes": ""
- },
- {
-  "name": "Dale",
-  "series": "Chip ’n’ Dale",
-  "picture": "",
-  "signature": "",
-  "handsigns": "Yes",
-  "cards": "Unknown",
-  "places": "",
-  "notes": ""
- },
- {
-  "name": "Jesse",
-  "series": "Turning Red",
-  "picture": "",
-  "signature": "",
-  "handsigns": "Unknown",
-  "cards": "Yes",
-  "places": "Disneyland Resort, Walt Disney World",
-  "notes": ""
- },
- {
-  "name": "Tae Young",
-  "series": "Turning Red",
-  "picture": "",
-  "signature": "",
-  "handsigns": "Unknown",
-  "cards": "Yes",
-  "places": "Disneyland Resort, Walt Disney World",
-  "notes": ""
- }
+  {
+    "name": "Jessie",
+    "series": "Toy Story",
+    "picture": "images/Fv3Kt7sXwAEKno3__1_.jpg",
+    "signature": "images/Jessie.png",
+    "handsigns": "Yes",
+    "cards": "Yes",
+    "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice"
+  },
+  {
+    "name": "Shan Yu",
+    "series": "Mulan",
+    "handsigns": "Yes",
+    "cards": "Unknown",
+    "places": "Disneyland Resort, Walt Disney World, Disneyland Paris"
+  },
+  {
+    "name": "Ember",
+    "series": "Elemental",
+    "handsigns": "Yes",
+    "cards": "Unknown",
+    "places": "Disneyland Resort"
+  },
+  {
+    "name": "Dale",
+    "series": "Chip ’n’ Dale",
+    "handsigns": "Yes",
+    "cards": "Unknown"
+  },
+  {
+    "name": "Jesse",
+    "series": "Turning Red",
+    "handsigns": "Unknown",
+    "cards": "Yes",
+    "places": "Disneyland Resort, Walt Disney World"
+  },
+  {
+    "name": "Tae Young",
+    "series": "Turning Red",
+    "handsigns": "Unknown",
+    "cards": "Yes",
+    "places": "Disneyland Resort, Walt Disney World"
+  }
 ]
