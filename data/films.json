@@ -17,6 +17,7 @@
         "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
         "notes": "Cruella de Vil is a wealthy, eccentric character known for her extravagant fashion sense and villainous tendencies. With her striking two-toned hair and penchant for fur, she cuts a memorable figure in both literature and film. Obsessed with luxury and opulence, Cruella stops at nothing to fulfil her desires, even if it means kidnapping Dalmatian puppies to make a coat. Her flamboyant personality, wicked schemes, and memorable catchphrases, such as \"I live for furs, I worship furs,\" have solidified her status as one of the most iconic villains in popular culture.",
         "autographbulk": [
+          "images/Cruella.png",
           "images/Cruella_Var1.png",
           "images/Cruella_Var2.png",
           "images/Cruella_Var3.png",
@@ -47,6 +48,73 @@
             "merch": "Unknown",
             "places": "Disneyland Resort"
           }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "A Bug's Life",
+    "banner": "images/1777482910846.jpg",
+    "characters": [
+      {
+        "name": "Flik",
+        "colour": "Blue",
+        "picture": "images/Flik-meet-earth-week-2023-2.webp",
+        "signature": "images/Flik.png",
+        "handsigns": "Yes",
+        "cards": "Unknown",
+        "help": "No",
+        "stamp": "Unknown",
+        "photopass": "Yes",
+        "merch": "Unknown",
+        "places": " Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
+        "notes": "Flik is the lovable and inventive protagonist in Disney and Pixar's \"A Bug's Life.\" Unlike other ants in his colony, Flik is a dreamer and an inventor, often causing chaos with his unconventional ideas. Despite his well-meaning intentions, his inventions tend to backfire, leading to trouble for the colony. Flik's determination and resourcefulness shine through when he sets out on a mission to recruit tough warrior bugs to fend off a gang of oppressive grasshoppers. Throughout the film, Flik learns valuable lessons about courage, leadership, and the importance of teamwork. With his endearing personality and unwavering optimism, Flik captures the hearts of audiences as a memorable underdog hero in the world of animated cinema.",
+        "autographbulk": [
+          "images/Flik.png",
+          "images/Flik_Var1.png",
+          "images/Flik_Var2.png",
+          "images/Flik_Var3.png",
+          "images/Flik_Var4.png",
+          "images/Flik_Var5.png",
+          "images/Flik_Var6.png"
+        ]
+      },
+      {
+        "name": "Princess Atta",
+        "colour": "Purple",
+        "picture": "images/06d77d2a65c7ea877bad3449c8369f25.jpg",
+        "signature": "images/Atta.png",
+        "handsigns": "Yes",
+        "cards": "Unknown",
+        "help": "No",
+        "stamp": "Unknown",
+        "photopass": "Unknown",
+        "merch": "Unknown",
+        "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+        "notes": "Princess Atta, from Disney and Pixar's \"A Bug's Life,\" is the responsible eldest daughter of the ant queen. Initially grappling with self-doubt, she grows into a confident leader, guided by her mother's wisdom and her own courage. Despite facing challenges from tyrannical grasshoppers, Princess Atta's determination to protect her colony and embrace her leadership role inspires those around her, making her a beloved character in the film.",
+        "autographbulk": [
+          "images/Atta.png",
+          "images/Atta_Var1.png",
+          "images/Atta_Var2.png",
+          "images/Atta_Var3.png",
+          "images/Atta_Var4.png"
+        ]
+      },
+      {
+        "name": "Francis",
+        "colour": "Red",
+        "picture": "images/Db28c97cd4a6dc2647defb63a5546a49.jpg",
+        "signature": "images/Francis.png",
+        "handsigns": "Yes",
+        "cards": "Unknown",
+        "help": "Unknown",
+        "stamp": "Unknown",
+        "photopass": "Unknown",
+        "merch": "Unknown",
+        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+        "notes": "Francis is the flamboyant ladybug in Disney and Pixar's \"A Bug's Life.\" Despite his small stature, he boasts a big personality, known for his dramatic flair and comedic storytelling. Francis proves to be a loyal friend to Flik and the ant colony, showcasing bravery and resourcefulness when facing threats from the grasshoppers. With his larger-than-life persona and unwavering loyalty, Francis adds humor and heart to the film.",
+        "autographbulk": [
+          "images/Francis.png"
         ]
       }
     ]
@@ -99,68 +167,6 @@
           "images/Woody_Var9.png",
           "images/Woody+Jessie_Var1.png"
         ]
-      }
-    ]
-  },
-  {
-    "name": "A Bug's Life",
-    "banner": "images/1777482910846.jpg",
-    "characters": [
-      {
-        "name": "Flik",
-        "colour": "Blue",
-        "picture": "images/Flik-meet-earth-week-2023-2.webp",
-        "signature": "images/Flik.png",
-        "handsigns": "Yes",
-        "cards": "Unknown",
-        "help": "No",
-        "stamp": "Unknown",
-        "photopass": "Yes",
-        "merch": "Unknown",
-        "places": " Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
-        "notes": "Flik is the lovable and inventive protagonist in Disney and Pixar's \"A Bug's Life.\" Unlike other ants in his colony, Flik is a dreamer and an inventor, often causing chaos with his unconventional ideas. Despite his well-meaning intentions, his inventions tend to backfire, leading to trouble for the colony. Flik's determination and resourcefulness shine through when he sets out on a mission to recruit tough warrior bugs to fend off a gang of oppressive grasshoppers. Throughout the film, Flik learns valuable lessons about courage, leadership, and the importance of teamwork. With his endearing personality and unwavering optimism, Flik captures the hearts of audiences as a memorable underdog hero in the world of animated cinema.",
-        "autographbulk": [
-          "images/Flik_Var1.png",
-          "images/Flik_Var2.png",
-          "images/Flik_Var3.png",
-          "images/Flik_Var4.png",
-          "images/Flik_Var5.png",
-          "images/Flik_Var6.png"
-        ]
-      },
-      {
-        "name": "Princess Atta",
-        "colour": "Purple",
-        "picture": "images/06d77d2a65c7ea877bad3449c8369f25.jpg",
-        "signature": "images/Atta.png",
-        "handsigns": "Yes",
-        "cards": "Unknown",
-        "help": "No",
-        "stamp": "Unknown",
-        "photopass": "Unknown",
-        "merch": "Unknown",
-        "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
-        "notes": "Princess Atta, from Disney and Pixar's \"A Bug's Life,\" is the responsible eldest daughter of the ant queen. Initially grappling with self-doubt, she grows into a confident leader, guided by her mother's wisdom and her own courage. Despite facing challenges from tyrannical grasshoppers, Princess Atta's determination to protect her colony and embrace her leadership role inspires those around her, making her a beloved character in the film.",
-        "autographbulk": [
-          "images/Atta_Var1.png",
-          "images/Atta_Var2.png",
-          "images/Atta_Var3.png",
-          "images/Atta_Var4.png"
-        ]
-      },
-      {
-        "name": "Francis",
-        "colour": "Red",
-        "picture": "images/Db28c97cd4a6dc2647defb63a5546a49.jpg",
-        "signature": "images/Francis.png",
-        "handsigns": "Yes",
-        "cards": "Unknown",
-        "help": "Unknown",
-        "stamp": "Unknown",
-        "photopass": "Unknown",
-        "merch": "Unknown",
-        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
-        "notes": "Francis is the flamboyant ladybug in Disney and Pixar's \"A Bug's Life.\" Despite his small stature, he boasts a big personality, known for his dramatic flair and comedic storytelling. Francis proves to be a loyal friend to Flik and the ant colony, showcasing bravery and resourcefulness when facing threats from the grasshoppers. With his larger-than-life persona and unwavering loyalty, Francis adds humor and heart to the film."
       }
     ]
   }
