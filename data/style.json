@@ -11,5 +11,6 @@
   "signatures": "Show",
   "sitename": "MagicMarker",
   "logo": "images/MagicMarkerLogo_NEW.png",
-  "favicon": "images/MMIcon_NEW.png"
+  "favicon": "images/MMIcon_NEW.png",
+  "sidebarposition": "Top"
 }
