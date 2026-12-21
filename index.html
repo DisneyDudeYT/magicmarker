@@ -37,9 +37,14 @@ nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px;background:var(--page);box-
 h1,h2{font-family:var(--head,'Caveat Brush'),sans-serif}body{font-family:var(--font,Nunito),sans-serif}
 a,.buttons a{accent-color:var(--accent)}nav b,h1,h2{color:var(--accent,inherit)}.hero h1{color:#fff}
 figure{margin:0 0 12px}figcaption{font-size:.85rem;opacity:.8;margin-top:4px}.paper figcaption{color:#222}.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;align-items:start}.gallery img{width:100%}.tabs [aria-pressed=true]{font-weight:800;border:3px solid var(--ink)}
-.top{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:flex-end;padding:24px 28px;border-radius:24px;color:#fff;background:linear-gradient(120deg,var(--c),color-mix(in srgb,var(--c) 55%,#000))}.top h1,.top a{color:#fff}.top h1{font-size:3.6rem}.top .bar{margin:0}.top [aria-pressed=true]{background:#fff;color:#222;font-weight:800}.top button:not([aria-pressed=true]){background:transparent;color:#fff}
-.portrait{width:min(300px,100%);margin:0 auto}.portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;border:4px solid #fff}
-.strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.strip>span{flex:1 1 180px;border:1.5px solid var(--c);border-radius:10px;padding:8px}.about{white-space:pre-line}
+.crumbs{font-size:.9rem;margin:0}h1.name{font-size:3.6rem;display:inline-block;border-bottom:8px solid var(--c);margin:4px 0 16px}
+.top{position:relative;height:440px;border-radius:8px 48px;overflow:hidden;background:color-mix(in srgb,var(--c) 28%,#fff)}
+.shot{position:absolute;left:0;top:0;width:62%;height:100%;object-fit:cover;object-position:50% 20%;mask-image:linear-gradient(90deg,#000 65%,transparent)}
+.ink{position:absolute;right:4%;top:0;bottom:40px;width:36%;display:grid;place-items:center}.ink img{width:100%;max-height:300px;object-fit:contain;mix-blend-mode:multiply}.ink span{font:400 3rem 'Caveat Brush',cursive;color:#222;text-align:center}
+.strip{position:relative;display:grid;grid-template-columns:repeat(6,1fr);width:min(720px,94%);margin:-44px auto 8px;background:var(--page);border-radius:16px;box-shadow:0 6px 20px #0002;padding:12px 4px}
+.strip div{display:grid;justify-items:center;align-content:start;text-align:center;line-height:1.25;gap:4px;border-left:1px solid #8883;padding:0 4px}.strip div:first-child{border:0}.strip img{width:36px;height:36px;object-fit:contain}.strip i{font-size:28px;font-style:normal;filter:grayscale(1)}.strip small{opacity:.7}.caps{text-align:center;font-size:.85rem;opacity:.75}
+@media(max-width:700px){.top{height:auto}.shot{position:static;display:block;width:100%;height:320px;mask-image:none}.ink{position:static;width:auto;min-height:160px;padding:16px 16px 56px}.strip{grid-template-columns:repeat(3,1fr);row-gap:12px}}
+.about{white-space:pre-line}
 .cols>section .box{margin-bottom:16px}.cols figure img{width:100%;cursor:zoom-in}.places{display:grid;gap:8px}.mates{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mates .chips{display:none}.mates .info b{font-size:.95rem}.mates .sig{display:none}
 dialog{border:0;border-radius:12px;background:#fff;text-align:center}dialog img{max-width:80vw;max-height:75vh;display:block}
 </style></head><body><nav><a href="#"><b>MagicMarker</b></a><a href="#"><span data-m="home">🏠</span> Home</a><a href="#all"><span data-m="characters">✍️</span> Characters</a><a href="#films"><span data-m="films">🎬</span> Films</a><button id="r"><span data-m="surprise">✨</span> Surprise me</button></nav><main id="app"></main>
@@ -69,11 +74,14 @@ const fig=(p,cap,alt,cls='')=>p?`<figure class="${cls}"><img src="${src(p)}" alt
 function profile(c,back){const vs=[c,...(c.versions||[])],mates=all.filter(x=>x.series===c.series&&x.name!==c.name).slice(0,4);
 app.innerHTML=`<div id="v" style="--c:${col(c)}"></div><dialog id="zoom"><img alt=""><form method="dialog"><button>Close</button></form></dialog>`;
 const box=(t,h)=>h?`<section class="box"><h2>${t}</h2>${h}</section>`:'';
-const draw=i=>{const v=vs[i],V=document.getElementById('v'),autos=[...(v.signature?[{picture:v.signature,caption:v.signaturecaption}]:[]),...(v.autographs||[])];
-V.innerHTML=`<header class="top"><div><p>${back} / <a href="${link('film',c.series)}">${e(c.series)}</a></p><h1>${e(v.name)}</h1>${vs.length>1?`<div class="bar">${vs.map((x,n)=>`<button data-v="${n}" aria-pressed="${n===i}">${e(x.name)}</button>`).join('')}</div>`:''}</div>${fig(v.picture,v.picturecaption,v.name,'portrait')}</header>
-<div class="strip box">${ATTR.map(x=>chip(v,x,1)).join('')}</div>
+const draw=i=>{const v=vs[i],V=document.getElementById('v'),autos=v.autographs||[];
+const icon=k=>{const x=ATTR.find(y=>y[0]===k),val=v[k]||'Unknown',p=(icons[k]||{})[val.toLowerCase()];return `<div>${p?`<img src="${src(p)}" alt="">`:`<i>${x[2]}</i>`}<small>${e(x[1])}</small><b>${e(val)}</b></div>`};
+V.innerHTML=`<p class="crumbs">${back} / <a href="${link('film',c.series)}">${e(c.series)}</a></p><h1 class="name">${e(v.name)}</h1>${vs.length>1?`<div class="bar tabs">${vs.map((x,n)=>`<button data-v="${n}" aria-pressed="${n===i}">${e(x.name)}</button>`).join('')}</div>`:''}
+<header class="top">${v.picture?`<img class="shot" src="${src(v.picture)}" alt="${e(v.picturecaption||v.name)}">`:''}<div class="ink">${v.signature?`<img src="${src(v.signature)}" alt="${e(v.name)} autograph">`:`<span>${e(v.name)}</span>`}</div></header>
+<div class="strip">${['handsigns','stamp','help','cards','photopass','merch'].map(icon).join('')}</div>
+<p class="caps">${[v.picturecaption,v.signaturecaption].filter(Boolean).map(e).join(' | ')}</p>
 <div class="cols"><section>${box('About',v.notes?`<p class="about">${e(v.notes)}</p>`:'')}
-${box('Autographs',autos.length?`<div class="gallery">${autos.map(m=>fig(m.picture,m.caption,v.name+' autograph','paper')).join('')}</div>`:'<p>No autograph added yet.</p>')}
+${box('More autographs',autos.length?`<div class="gallery">${autos.map(m=>fig(m.picture,m.caption,v.name+' autograph','paper')).join('')}</div>`:'')}
 ${box('Sources',(v.sources||[]).length?`<div class="gallery">${v.sources.map(x=>`<div>${fig(x.picture,x.caption,x.title||x.type,'paper')}<b>${e(x.title||x.type)}</b><br>${e(x.title?x.type:'')}${/^https?:/.test(x.link||'')?` <a href="${e(x.link)}">View source</a>`:''}</div>`).join('')}</div>`:'')}</section>
 <aside>${box('Appeared at',v.places?`<div class="places">${v.places.split(',').map(p=>`<span>📍 ${e(p.trim())}</span>`).join('')}</div>`:'<p>Unknown</p>')}${box('More from this film',mates.length?`<div class="mates">${mates.map(tile).join('')}</div>`:'')}</aside></div>`;
 V.querySelectorAll('[data-v]').forEach(x=>x.onclick=()=>draw(+x.dataset.v));
