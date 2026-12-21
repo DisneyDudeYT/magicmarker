@@ -21,28 +21,42 @@ input,select,button{font:inherit;color:inherit;background:var(--page);border:1px
 .profile{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
 .profile img{max-width:100%;border-radius:16px}.paper{background:#fff;padding:12px;border:3px solid var(--c);border-radius:16px}
 dt{font-weight:800;margin-top:10px}dd{margin:0}
-</style></head><body><main id="app"></main>
+nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px;background:var(--page);box-shadow:0 0 8px #0002}nav a,nav button{padding:8px 12px;text-decoration:none;border:0;background:none;text-align:left;cursor:pointer}
+@media(min-width:800px){nav{position:fixed;inset:0 auto 0 0;width:180px;flex-direction:column;flex-wrap:nowrap}main{margin-left:204px;margin-right:auto}}
+.hero{text-align:center;padding:40px 20px;border-radius:20px;color:#fff;background:linear-gradient(120deg,#4b2a9e,#a92a70) center/cover}.hero>img{max-width:min(420px,100%);max-height:180px;background:#fff;border-radius:16px;padding:8px}
+.hero form{display:flex;max-width:520px;margin:auto}.hero input{background:#fff;color:#222}.buttons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}.buttons a{background:#fff;color:#2a1a66;border-radius:12px;padding:8px 16px;font-weight:800;text-decoration:none}
+.cols{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;align-items:flex-start}.cols>section{flex:2 1 360px}aside{flex:1 1 220px}.box{background:var(--page);border-radius:16px;padding:16px;box-shadow:0 1px 6px #0001}aside .box{margin-bottom:16px}aside .tile{display:block}h2{margin:0 0 12px}
+.films{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}.films a{display:flex;align-items:end;min-height:120px;padding:12px;border-radius:14px;background:#5b4bc4 center/cover;color:#fff;font-weight:800;text-decoration:none}
+.ic{width:24px;height:24px;object-fit:contain;vertical-align:middle}.facts{display:grid;gap:8px;margin-top:16px}
+</style></head><body><nav><a href="#"><b>MagicMarker</b></a><a href="#"><span data-m="home">🏠</span> Home</a><a href="#all"><span data-m="characters">✍️</span> Characters</a><a href="#films"><span data-m="films">🎬</span> Films</a><button id="r"><span data-m="surprise">✨</span> Surprise me</button></nav><main id="app"></main>
 <script>
 const app=document.getElementById('app'),e=t=>String(t||'').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
 const colours={Red:'#d5182b',Orange:'#d9620a',Gold:'#8f7a00',Green:'#23803c',Teal:'#08798a',Blue:'#2457c5',Purple:'#6f3fbd',Pink:'#bd2376'};
 const col=c=>colours[c.colour]||Object.values(colours)[[...(c.series||c.name||'')].reduce((a,x)=>a+x.charCodeAt(0),0)%8];
 const src=s=>e(encodeURI(s)),link=(t,n)=>'#'+t+'/'+encodeURIComponent(n||'');
 let all=[],films=[],q='';
-const tile=c=>`<a class="tile" style="--c:${col(c)}" href="${link('c',c.name)}">${c.picture?`<img class="photo" src="${src(c.picture)}" alt="">`:''}<div class="info">${c.signature?`<img class="sig" src="${src(c.signature)}" alt="">`:''}<b>${e(c.name)}</b><div class="chips"><span>✍️ Signs: ${e(c.handsigns||'Unknown')}</span><span>🃏 Cards: ${e(c.cards||'Unknown')}</span></div></div></a>`;
+let icons={};
+const ATTR=[['handsigns','Hand signs','✍️'],['cards','Signed cards','🃏'],['help','Needs help to sign','🤝'],['stamp','Stamp signature','🔖'],['photopass','On PhotoPass','📷'],['merch','On merchandise','🛍️']];
+const chip=(c,[k,l,m],full)=>{const v=c[k]||'Unknown',i=(icons[k]||{})[v.toLowerCase()],t=e(l+': '+v);return `<span title="${t}">${i?`<img class="ic" src="${src(i)}" alt="${full?'':t}">`:m}${full?' '+t:i?'':' '+({Yes:'✓',No:'✗'}[v]||'?')}</span>`};
+const tile=c=>`<a class="tile" style="--c:${col(c)}" href="${link('c',c.name)}">${c.picture?`<img class="photo" src="${src(c.picture)}" alt="">`:''}<div class="info">${c.signature?`<img class="sig" src="${src(c.signature)}" alt="">`:''}<b>${e(c.name)}</b><div class="chips">${ATTR.map(x=>chip(c,x)).join('')}</div></div></a>`;
 const grid=l=>l.length?l.map(tile).join(''):'<p>No characters match. Try a shorter search.</p>';
 const found=()=>all.filter(c=>`${c.name} ${c.series} ${c.places}`.toLowerCase().includes(q.toLowerCase()));
-function home(){const names=[...new Set(all.map(c=>c.series).filter(Boolean))].sort();
-app.innerHTML=`<h1>MagicMarker</h1><div class="bar"><input id="q" type="search" placeholder="Search characters or places" aria-label="Search" value="${e(q)}"><select id="s" aria-label="Film"><option value="">Choose a film</option>${names.map(n=>`<option>${e(n)}</option>`).join('')}</select><button id="r">Surprise me</button></div><div class="grid" id="g">${grid(found())}</div><p><small>An unofficial fan site, not affiliated with Disney.</small></p>`;
-const $=i=>document.getElementById(i);
-$('q').oninput=v=>{q=v.target.value;$('g').innerHTML=grid(found())};
-$('s').onchange=v=>{if(v.target.value)location.hash=link('film',v.target.value)};
-$('r').onclick=()=>{const c=all[Math.floor(Math.random()*all.length)];if(c)location.hash=link('c',c.name)}}
+let site={};
+const pick=()=>all[Math.floor(Math.random()*all.length)];
+const surprise=()=>{const c=pick();if(c)location.hash=link('c',c.name)};
+const filmCards=()=>`<div class="films">${films.filter(f=>f.name).sort((a,b)=>a.name.localeCompare(b.name)).map(f=>`<a href="${link('film',f.name)}" ${f.banner?`style="background-image:linear-gradient(transparent 40%,#000a),url('${src(f.banner).replace(/'/g,'%27')}')"`:''}>${e(f.name)}</a>`).join('')}</div>`;
+function home(){const r=pick(),url=/^https?:/.test(site.contribute||'')?site.contribute:'';
+app.innerHTML=`<header class="hero" ${site.hero?`style="background-image:linear-gradient(#4b2a9ecc,#a92a70bb),url('${src(site.hero).replace(/'/g,'%27')}')"`:''}>${site.logo?`<img src="${src(site.logo)}" alt="MagicMarker">`:'<h1>MagicMarker</h1>'}<p>${e(site.intro||'Your guide to Disney Parks character autographs.')}</p><form id="f"><input id="hq" type="search" placeholder="Search characters or places" aria-label="Search"></form><div class="buttons"><a href="#all">Browse characters</a><a href="#films">Browse by film</a>${url?`<a href="${e(url)}">Contribute</a>`:''}</div></header>
+<div class="cols"><section class="box"><h2>Films</h2>${filmCards()}</section><aside><section class="box"><h2>Random character</h2>${r?tile(r):''}</section><section class="box"><h2>About</h2><p>${e(site.about||'MagicMarker is an unofficial fan project documenting character autographs. It is not affiliated with Disney.')}</p></section></aside></div>`;
+document.getElementById('f').onsubmit=v=>{v.preventDefault();q=document.getElementById('hq').value;location.hash='all'}}
+function list(){app.innerHTML=`<h1>Characters</h1><div class="bar"><input id="q" type="search" placeholder="Search characters or places" aria-label="Search" value="${e(q)}"></div><div class="grid" id="g">${grid(found())}</div>`;
+document.getElementById('q').oninput=v=>{q=v.target.value;document.getElementById('g').innerHTML=grid(found())}}
 function route(){const [t,n]=location.hash.slice(1).split('/'),name=decodeURIComponent(n||''),back='<a href="#">← All characters</a>';
 const c=t==='c'&&all.find(x=>x.name===name);
-if(c)app.innerHTML=`${back}<h1>${e(c.name)}</h1><div class="profile" style="--c:${col(c)}"><div>${c.picture?`<img src="${src(c.picture)}" alt="${e(c.name)}">`:''}</div><div>${c.signature?`<div class="paper"><img src="${src(c.signature)}" alt="${e(c.name)} signature"></div>`:''}<dl><dt>Film or series</dt><dd><a href="${link('film',c.series)}">${e(c.series)}</a></dd>${[['Hand signs',c.handsigns],['Signed cards or merchandise',c.cards],['Appeared at',c.places],['Notes',c.notes]].map(([k,v])=>`<dt>${k}</dt><dd>${e(v)||'Unknown'}</dd>`).join('')}</dl></div></div>`;
+if(c)app.innerHTML=`${back}<h1>${e(c.name)}</h1><div class="profile" style="--c:${col(c)}"><div>${c.picture?`<img src="${src(c.picture)}" alt="${e(c.name)}">`:''}</div><div>${c.signature?`<div class="paper"><img src="${src(c.signature)}" alt="${e(c.name)} signature"></div>`:''}<dl><dt>Film or series</dt><dd><a href="${link('film',c.series)}">${e(c.series)}</a></dd>${[['Appeared at',c.places],['Notes',c.notes]].map(([k,v])=>`<dt>${k}</dt><dd>${e(v)||'Unknown'}</dd>`).join('')}</dl><div class="facts">${ATTR.map(x=>chip(c,x,1)).join('')}</div></div></div>`;
 else if(t==='film'){const f=films.find(x=>x.name===name);
 app.innerHTML=`${back}<h1>${e(name)}</h1>${f&&f.banner?`<div class="banner" style="background-image:url('${src(f.banner).replace(/'/g,'%27')}')"></div>`:''}<div class="grid">${grid(all.filter(x=>x.series===name))}</div>`}
-else home();scrollTo(0,0)}
+else if(t==='all')list();else if(t==='films')app.innerHTML=`<h1>Films</h1>${filmCards()}`;else home();scrollTo(0,0)}
 const load=f=>fetch('data/'+f,{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
-load('films.json').then(f=>{const a=f.flatMap(x=>(x.characters||[]).map(c=>({...c,series:x.name})));all=a.sort((x,y)=>(x.name||'').localeCompare(y.name||''));films=f;addEventListener('hashchange',route);route()});
+Promise.all([load('films.json'),load('home.json'),load('icons.json')]).then(([f,h,ic])=>{icons=Array.isArray(ic)?{}:ic;const m=icons.menu||{};document.querySelectorAll('nav [data-m]').forEach(x=>{const p=m[x.dataset.m];if(p)x.innerHTML=`<img class="ic" src="${src(p)}" alt="">`});site=Array.isArray(h)?{}:h;document.getElementById('r').onclick=surprise;const a=f.flatMap(x=>(x.characters||[]).map(c=>({...c,series:x.name})));all=a.sort((x,y)=>(x.name||'').localeCompare(y.name||''));films=f;addEventListener('hashchange',route);route()});
 </script></body></html>
