@@ -36,6 +36,12 @@ nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px;background:var(--page);box-
 .banner{height:var(--banner,380px)}.nosig .sig{display:none}
 h1,h2{font-family:var(--head,'Caveat Brush'),sans-serif}body{font-family:var(--font,Nunito),sans-serif}
 a,.buttons a{accent-color:var(--accent)}nav b,h1,h2{color:var(--accent,inherit)}.hero h1{color:#fff}
+figure{margin:0 0 12px}figcaption{font-size:.85rem;opacity:.8;margin-top:4px}.paper figcaption{color:#222}.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;align-items:start}.gallery img{width:100%}.tabs [aria-pressed=true]{font-weight:800;border:3px solid var(--ink)}
+.top{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:flex-end;padding:24px 28px;border-radius:24px;color:#fff;background:linear-gradient(120deg,var(--c),color-mix(in srgb,var(--c) 55%,#000))}.top h1,.top a{color:#fff}.top h1{font-size:3.6rem}.top .bar{margin:0}.top [aria-pressed=true]{background:#fff;color:#222;font-weight:800}.top button:not([aria-pressed=true]){background:transparent;color:#fff}
+.portrait{width:min(300px,100%);margin:0 auto}.portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;border:4px solid #fff}
+.strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.strip>span{flex:1 1 180px;border:1.5px solid var(--c);border-radius:10px;padding:8px}.about{white-space:pre-line}
+.cols>section .box{margin-bottom:16px}.cols figure img{width:100%;cursor:zoom-in}.places{display:grid;gap:8px}.mates{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mates .chips{display:none}.mates .info b{font-size:.95rem}.mates .sig{display:none}
+dialog{border:0;border-radius:12px;background:#fff;text-align:center}dialog img{max-width:80vw;max-height:75vh;display:block}
 </style></head><body><nav><a href="#"><b>MagicMarker</b></a><a href="#"><span data-m="home">🏠</span> Home</a><a href="#all"><span data-m="characters">✍️</span> Characters</a><a href="#films"><span data-m="films">🎬</span> Films</a><button id="r"><span data-m="surprise">✨</span> Surprise me</button></nav><main id="app"></main>
 <script>
 const app=document.getElementById('app'),e=t=>String(t||'').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -44,11 +50,11 @@ const col=c=>colours[c.colour]||Object.values(colours)[[...(c.series||c.name||''
 const src=s=>e(encodeURI(s)),link=(t,n)=>'#'+t+'/'+encodeURIComponent(n||'');
 let all=[],films=[],q='';
 let icons={};
-const ATTR=[['handsigns','Hand signs','✍️'],['cards','Signed cards','🃏'],['help','Needs help to sign','🤝'],['stamp','Stamp signature','🔖'],['photopass','On PhotoPass','📷'],['merch','On merchandise','🛍️']];
+const ATTR=[['handsigns','Hand signs','✍️'],['cards','Signed cards','🃏'],['help','Needs help to sign','🤝'],['stamp','Stamp autograph','🔖'],['photopass','On PhotoPass','📷'],['merch','On merchandise','🛍️']];
 const chip=(c,[k,l,m],full)=>{const v=c[k]||'Unknown',i=(icons[k]||{})[v.toLowerCase()],t=e(l+': '+v);return `<span title="${t}">${i?`<img class="ic" src="${src(i)}" alt="${full?'':t}">`:m}${full?' '+t:i?'':' '+({Yes:'✓',No:'✗'}[v]||'?')}</span>`};
 const tile=c=>`<a class="tile" style="--c:${col(c)}" href="${link('c',c.name)}">${c.picture?`<img class="photo" src="${src(c.picture)}" alt="">`:''}<div class="info">${c.signature?`<img class="sig" src="${src(c.signature)}" alt="">`:''}<b>${e(c.name)}</b><div class="chips">${ATTR.map(x=>chip(c,x)).join('')}</div></div></a>`;
 const grid=l=>l.length?l.map(tile).join(''):'<p>No characters match. Try a shorter search.</p>';
-const found=()=>all.filter(c=>`${c.name} ${c.series} ${c.places}`.toLowerCase().includes(q.toLowerCase()));
+const found=()=>all.filter(c=>`${c.name} ${c.series} ${c.places} ${(c.versions||[]).map(v=>v.name).join(' ')}`.toLowerCase().includes(q.toLowerCase()));
 let site={};
 const pick=()=>all[Math.floor(Math.random()*all.length)];
 const surprise=()=>{const c=pick();if(c)location.hash=link('c',c.name)};
@@ -59,11 +65,25 @@ app.innerHTML=`<header class="hero" ${site.hero?`style="background-image:linear-
 document.getElementById('f').onsubmit=v=>{v.preventDefault();q=document.getElementById('hq').value;location.hash='all'}}
 function list(){app.innerHTML=`<h1>Characters</h1><div class="bar"><input id="q" type="search" placeholder="Search characters or places" aria-label="Search" value="${e(q)}"></div><div class="grid" id="g">${grid(found())}</div>`;
 document.getElementById('q').oninput=v=>{q=v.target.value;document.getElementById('g').innerHTML=grid(found())}}
+const fig=(p,cap,alt,cls='')=>p?`<figure class="${cls}"><img src="${src(p)}" alt="${e(cap||alt)}">${cap?`<figcaption>${e(cap)}</figcaption>`:''}</figure>`:'';
+function profile(c,back){const vs=[c,...(c.versions||[])],mates=all.filter(x=>x.series===c.series&&x.name!==c.name).slice(0,4);
+app.innerHTML=`<div id="v" style="--c:${col(c)}"></div><dialog id="zoom"><img alt=""><form method="dialog"><button>Close</button></form></dialog>`;
+const box=(t,h)=>h?`<section class="box"><h2>${t}</h2>${h}</section>`:'';
+const draw=i=>{const v=vs[i],V=document.getElementById('v'),autos=[...(v.signature?[{picture:v.signature,caption:v.signaturecaption}]:[]),...(v.autographs||[])];
+V.innerHTML=`<header class="top"><div><p>${back} / <a href="${link('film',c.series)}">${e(c.series)}</a></p><h1>${e(v.name)}</h1>${vs.length>1?`<div class="bar">${vs.map((x,n)=>`<button data-v="${n}" aria-pressed="${n===i}">${e(x.name)}</button>`).join('')}</div>`:''}</div>${fig(v.picture,v.picturecaption,v.name,'portrait')}</header>
+<div class="strip box">${ATTR.map(x=>chip(v,x,1)).join('')}</div>
+<div class="cols"><section>${box('About',v.notes?`<p class="about">${e(v.notes)}</p>`:'')}
+${box('Autographs',autos.length?`<div class="gallery">${autos.map(m=>fig(m.picture,m.caption,v.name+' autograph','paper')).join('')}</div>`:'<p>No autograph added yet.</p>')}
+${box('Sources',(v.sources||[]).length?`<div class="gallery">${v.sources.map(x=>`<div>${fig(x.picture,x.caption,x.title||x.type,'paper')}<b>${e(x.title||x.type)}</b><br>${e(x.title?x.type:'')}${/^https?:/.test(x.link||'')?` <a href="${e(x.link)}">View source</a>`:''}</div>`).join('')}</div>`:'')}</section>
+<aside>${box('Appeared at',v.places?`<div class="places">${v.places.split(',').map(p=>`<span>📍 ${e(p.trim())}</span>`).join('')}</div>`:'<p>Unknown</p>')}${box('More from this film',mates.length?`<div class="mates">${mates.map(tile).join('')}</div>`:'')}</aside></div>`;
+V.querySelectorAll('[data-v]').forEach(x=>x.onclick=()=>draw(+x.dataset.v));
+V.querySelectorAll('.cols figure img').forEach(x=>{x.tabIndex=0;x.onclick=x.onkeydown=k=>{if(k.key&&k.key!=='Enter')return;const d=document.getElementById('zoom');d.querySelector('img').src=x.src;d.showModal()}})};
+draw(0)}
 function route(){const [t,n]=location.hash.slice(1).split('/'),name=decodeURIComponent(n||''),back='<a href="#">← All characters</a>';
 const c=t==='c'&&all.find(x=>x.name===name);
-if(c)app.innerHTML=`${back}<h1>${e(c.name)}</h1><div class="profile" style="--c:${col(c)}"><div>${c.picture?`<img src="${src(c.picture)}" alt="${e(c.name)}">`:''}</div><div>${c.signature?`<div class="paper"><img src="${src(c.signature)}" alt="${e(c.name)} signature"></div>`:''}<dl><dt>Film or series</dt><dd><a href="${link('film',c.series)}">${e(c.series)}</a></dd>${[['Appeared at',c.places],['Notes',c.notes]].map(([k,v])=>`<dt>${k}</dt><dd>${e(v)||'Unknown'}</dd>`).join('')}</dl><div class="facts">${ATTR.map(x=>chip(c,x,1)).join('')}</div></div></div>`;
+if(c)profile(c,back);
 else if(t==='film'){const f=films.find(x=>x.name===name);
-app.innerHTML=`${back}<h1>${e(name)}</h1>${f&&f.banner?`<div class="banner" style="background-image:url('${src(f.banner).replace(/'/g,'%27')}')"></div>`:''}<div class="grid">${grid(all.filter(x=>x.series===name))}</div>`}
+app.innerHTML=`${back}<h1>${e(name)}</h1>${f&&f.banner?`<div class="banner" style="background-image:url('${src(f.banner).replace(/'/g,'%27')}')"></div><p>${e(f.bannercaption)}</p>`:''}<div class="grid">${grid(all.filter(x=>x.series===name))}</div>`}
 else if(t==='all')list();else if(t==='films')app.innerHTML=`<h1>Films</h1>${filmCards()}`;else home();scrollTo(0,0)}
 const load=f=>fetch('data/'+f,{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
 Promise.all([load('films.json'),load('home.json'),load('icons.json'),load('style.json')]).then(([f,h,ic,st])=>{const d=document.documentElement,set=(k,v)=>v&&d.style.setProperty(k,v);
