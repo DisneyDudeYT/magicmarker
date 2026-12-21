@@ -16,6 +16,17 @@
         "merch": "Yes",
         "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
         "notes": "Cruella de Vil is a wealthy, eccentric character known for her extravagant fashion sense and villainous tendencies. With her striking two-toned hair and penchant for fur, she cuts a memorable figure in both literature and film. Obsessed with luxury and opulence, Cruella stops at nothing to fulfil her desires, even if it means kidnapping Dalmatian puppies to make a coat. Her flamboyant personality, wicked schemes, and memorable catchphrases, such as \"I live for furs, I worship furs,\" have solidified her status as one of the most iconic villains in popular culture.",
+        "autographbulk": [
+          "images/Cruella_Var1.png",
+          "images/Cruella_Var2.png",
+          "images/Cruella_Var3.png",
+          "images/Cruella_Var4.png"
+        ],
+        "cardbulk": [
+          "images/9755481311_fd1c22eaf9_z.jpg",
+          "images/36.jpg",
+          "images/IMG_9260-1024x768.jpg"
+        ],
         "versions": [
           {
             "name": "Cruella",
