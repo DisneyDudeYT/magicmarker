@@ -57,6 +57,8 @@
   {
     "name": "A Bug's Life",
     "banner": "images/1777482910846.jpg",
+    "logo": "images/trim.webp",
+    "colour": "Green",
     "characters": [
       {
         "name": "Flik",
