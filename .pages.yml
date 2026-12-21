@@ -92,7 +92,7 @@ content:
           - { name: "yes", label: "Yes", type: image }
           - { name: "no", label: "No", type: image }
           - { name: "unknown", label: "Unknown", type: image }
-- name: look
+  - name: look
     label: Look
     type: file
     path: data/style.json
