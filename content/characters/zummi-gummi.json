@@ -1,20 +1,22 @@
 {
- "name": "Zummi Gummi",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
- "notes": "Zummi Gummi is the wise yet often absent-minded elder of Disney's Adventures of the Gummi Bears. As the keeper of the Great Book of Gummi, Zummi is the group's magician, though his spells sometimes go awry due to his occasional clumsiness or forgetfulness. Despite his imperfections, Zummi’s deep knowledge and dedication to preserving Gummi heritage make him an essential figure in the group. His kind and thoughtful nature endears him to the other Gummis, and his growth as a magician highlights his determination and heart.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/ZummyGummy.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Adventures of the Gummi Bears"
- ]
+  "name": "Zummi Gummi",
+  "films": [
+    "Adventures of the Gummi Bears"
+  ],
+  "colour": "Purple",
+  "picture": "images/wqrcp8y1fuuh1.jpg",
+  "picturecredit": "Unknown",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/ZummyGummy.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+  "notes": "Zummi Gummi is the wise yet often absent-minded elder of Disney's Adventures of the Gummi Bears. As the keeper of the Great Book of Gummi, Zummi is the group's magician, though his spells sometimes go awry due to his occasional clumsiness or forgetfulness. Despite his imperfections, Zummi’s deep knowledge and dedication to preserving Gummi heritage make him an essential figure in the group. His kind and thoughtful nature endears him to the other Gummis, and his growth as a magician highlights his determination and heart."
 }
