@@ -1,9 +1,13 @@
 [
   {
     "name": "101 Dalmatians",
+    "banner": "images/tyefgu3h1233.jpg",
+    "logo": "images/Logos/101_Dalmatians_Logo.svg.webp",
+    "colour": "Red",
     "characters": [
       {
         "name": "Cruella De Vil",
+        "colour": "Red",
         "picture": "images/5506058277_28e5fd6a74_z.jpg",
         "signature": "images/Autographs/Cruella.png",
         "handsigns": "Yes",
