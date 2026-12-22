@@ -1,7 +1,8 @@
 {
   "name": "Goofy",
   "films": [
-    "Mickey and Friends"
+    "Mickey and Friends",
+    "a-goofy-movie.json"
   ],
   "mainautographs": [
     {
