@@ -198,7 +198,7 @@
       {
         "name": "Cubbi Gummi",
         "picture": "images/OldGummis__4__-_Copy.png",
-        "signature": "images/Autographs/CubbiGummiAUTO.png",
+        "signature": "images/Autographs/CubbiGummi.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "Unknown",
@@ -211,7 +211,7 @@
       {
         "name": "Grammi Gummi",
         "picture": "images/OldGummis__1__-_Copy.png",
-        "signature": "images/Autographs/GrammiGummiAUTO.png",
+        "signature": "images/Autographs/GrammiGummi.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "Unknown",
@@ -224,7 +224,7 @@
       {
         "name": "Gruffi Gummi",
         "picture": "images/OldGummis__3__-_Copy.png",
-        "signature": "images/Autographs/GruffiGummiAUTO.png",
+        "signature": "images/Autographs/GruffiGummi.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "Unknown",
@@ -496,7 +496,7 @@
       {
         "name": "Alice",
         "picture": "images/03285a285a5951d4409c6ed868dbabe2__1_.jpg",
-        "signature": "images/Autographs/AliceAuto.png",
+        "signature": "images/Autographs/Alice.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -528,7 +528,7 @@
       {
         "name": "Cheshire Cat",
         "picture": "images/F7X92zpXoAALbEB__1_.jpg",
-        "signature": "images/Autographs/Cheshire_Cat.png",
+        "signature": "images/Autographs/CheshireCat.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
@@ -850,7 +850,7 @@
       {
         "name": "Bambi",
         "picture": "images/Mickey-Question.webp",
-        "signature": "images/Autographs/BambiAuto.png",
+        "signature": "images/Autographs/Bambi.png",
         "handsigns": "Unknown",
         "cards": "Yes",
         "help": "Unknown",
@@ -940,7 +940,7 @@
       {
         "name": "Barbie",
         "picture": "images/0a0af6bcea806eaeff1dadd7250eabf8.jpg",
-        "signature": "images/Autographs/BarbieAUTO.png",
+        "signature": "images/Autographs/Barbie.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "No",
@@ -1044,7 +1044,7 @@
       {
         "name": "Chip Potts",
         "picture": "images/B16e4397b7c23132ba57e826bf08ee5c__1_.jpg",
-        "signature": "images/Autographs/Chip_Potts.png",
+        "signature": "images/Autographs/Chip Potts.png",
         "handsigns": "No",
         "cards": "Yes",
         "help": "Yes",
@@ -1119,7 +1119,7 @@
       {
         "name": "Mrs Potts",
         "picture": "images/3062415724_702a592db8_b__2_.jpg",
-        "signature": "images/Autographs/Mrs_Potts.png",
+        "signature": "images/Autographs/MrsPotts.png",
         "handsigns": "No",
         "cards": "Yes",
         "help": "Yes",
@@ -1379,7 +1379,7 @@
       {
         "name": "Bolt",
         "picture": "images/6401aaea29012e8498416917b76c3742.jpg",
-        "signature": "images/Autographs/BoltAuto.png",
+        "signature": "images/Autographs/Bolt.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
@@ -1429,7 +1429,7 @@
       {
         "name": "Bonkers",
         "picture": "images/67c3bd9c51f7337afa3dd88c96a44e14__1_.jpg",
-        "signature": "images/Autographs/BonkersAUTO.png",
+        "signature": "images/Autographs/Bonkers.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "Unknown",
@@ -1489,7 +1489,7 @@
       {
         "name": "Kenai",
         "picture": "images/440758741_923604999773688_8125482989958178012_n__1_.jpg",
-        "signature": "images/Autographs/KenaiAuto.png",
+        "signature": "images/Autographs/Kenai.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
@@ -1642,7 +1642,7 @@
       {
         "name": "Lightning McQueen",
         "picture": "images/9fd7ccf4db6790c365af7559093bcf26__1_.jpg",
-        "signature": "images/Autographs/Lightning_Mcqueen.png",
+        "signature": "images/Autographs/Lightning Mcqueen.png",
         "handsigns": "No",
         "cards": "Yes",
         "help": "Unknown",
@@ -1745,7 +1745,7 @@
       {
         "name": "Chicken Little",
         "picture": "images/46820939622_5ff33fa6af_b__1_.jpg",
-        "signature": "images/Autographs/ChickenLittleAuto.png",
+        "signature": "images/Autographs/ChickenLittle.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -1849,7 +1849,7 @@
       {
         "name": "Cinderella",
         "picture": "images/16561594147_ac055d703a_z__1_.jpg",
-        "signature": "images/Autographs/CinderellaAuto.png",
+        "signature": "images/Autographs/Cinderella.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -2056,7 +2056,7 @@
       {
         "name": "Prince Charming",
         "picture": "images/38845772540_6d5cc48010_b__1_.jpg",
-        "signature": "images/Autographs/Charming.png",
+        "signature": "images/Autographs/PrinceCharming.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -2187,7 +2187,7 @@
       {
         "name": "Darkwing Duck",
         "picture": "images/EEHKMBhVAAMnbOM__1_.jpg",
-        "signature": "images/Autographs/DarkwingDuckAuto.png",
+        "signature": "images/Autographs/DarkwingDuck.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "Unknown",
@@ -2326,7 +2326,7 @@
       {
         "name": "Doc McStuffins",
         "picture": "images/16217563411_0467a57c71_z.jpg",
-        "signature": "images/Autographs/DocMcstuffinsAuto.png",
+        "signature": "images/Autographs/DocMcstuffins.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -2349,7 +2349,7 @@
       {
         "name": "Elena",
         "picture": "images/Tumblr_ow3aix9PJw1s2b8j4o1_1280__1_.jpg",
-        "signature": "images/Autographs/ElenaAuto.png",
+        "signature": "images/Autographs/Elena.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -2371,7 +2371,7 @@
       {
         "name": "Fancy Nancy",
         "picture": "images/40907904993_3164f0d553_b__1_.jpg",
-        "signature": "images/Autographs/FancyNancyAuto.png",
+        "signature": "images/Autographs/FancyNancy.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -2393,7 +2393,7 @@
       {
         "name": "Jake",
         "picture": "images/32626903008_540cb0161c_b__1_.jpg",
-        "signature": "images/Autographs/JakeAuto.png",
+        "signature": "images/Autographs/Jake.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -2416,7 +2416,7 @@
       {
         "name": "Mira",
         "picture": "images/Mira-royal-detective-6__1_.jpg",
-        "signature": "images/Autographs/MiraAuto.png",
+        "signature": "images/Autographs/Mira.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
@@ -2458,7 +2458,7 @@
       {
         "name": "Vampirina",
         "picture": "images/031b24db539799f52455077fb9d71bfa__1_.jpg",
-        "signature": "images/Autographs/VampirinaAuto.png",
+        "signature": "images/Autographs/Vampirina.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -3430,7 +3430,7 @@
       {
         "name": "Duffy",
         "picture": "images/5309862298_aee38bed93_z__1_.jpg",
-        "signature": "images/Autographs/DuffyAuto.png",
+        "signature": "images/Autographs/Duffy.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
@@ -3566,7 +3566,7 @@
       {
         "name": "Dumbo",
         "picture": "images/EHk-ntjX0AAidWs__1_.jpg",
-        "signature": "images/Autographs/DumboAuto.png",
+        "signature": "images/Autographs/Dumbo.png",
         "handsigns": "No",
         "cards": "Yes",
         "help": "Yes",
@@ -3622,7 +3622,7 @@
       {
         "name": "Ember",
         "picture": "images/446760759_690328859861737_8159692911944324525_n__1_.jpg",
-        "signature": "images/Autographs/EmberAuto.png",
+        "signature": "images/Autographs/Ember.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "Unknown",
@@ -3638,7 +3638,7 @@
       {
         "name": "Wade",
         "picture": "images/447068153_795543492561148_3520525494987843867_n__1_.jpg",
-        "signature": "images/Autographs/WadeAuto.png",
+        "signature": "images/Autographs/Wade.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "Unknown",
@@ -3789,7 +3789,7 @@
       {
         "name": "Yen Sid",
         "picture": "images/Screenshot_2026-04-15_083556_-_Copy.png",
-        "signature": "images/Autographs/YenSidAUTO.png",
+        "signature": "images/Autographs/YenSid.png",
         "handsigns": "Unknown",
         "cards": "Yes",
         "help": "Unknown",
@@ -4068,7 +4068,7 @@
       {
         "name": "Hercules",
         "picture": "images/404ceab5ca4c80df3f386e1e9816ad59__1_.jpg",
-        "signature": "images/Autographs/HerculesAuto.png",
+        "signature": "images/Autographs/Hercules.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -4471,7 +4471,7 @@
       {
         "name": "Indiana Jones",
         "picture": "images/Photos-video-indiana-jones-now-appearing-in-advent__2_.jpeg",
-        "signature": "images/Autographs/IndianaJonesAutoi.png",
+        "signature": "images/Autographs/IndianaJones.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "Unknown",
@@ -4596,7 +4596,7 @@
       {
         "name": "Kim Possible",
         "picture": "images/FuBgiwMWIAApoyS__1_.jpg",
-        "signature": "images/Autographs/KimPossibleAuto.png",
+        "signature": "images/Autographs/KimPossible.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "No",
@@ -5022,7 +5022,7 @@
       {
         "name": "Maleficent",
         "picture": "images/Img_1523__1_.jpg",
-        "signature": "images/Autographs/MaleficentAuto.png",
+        "signature": "images/Autographs/Maleficent.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -6078,7 +6078,7 @@
       {
         "name": "Mary Poppins",
         "picture": "images/4675f9dd7cce864bd24b23cdadbfb5af__1_.jpg",
-        "signature": "images/Autographs/Mary_Poppins.png",
+        "signature": "images/Autographs/MaryPoppins.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -6901,7 +6901,7 @@
       {
         "name": "Moana",
         "picture": "images/31101272595_3771333745_b__1_.jpg",
-        "signature": "images/Autographs/MoanaAUTO.png",
+        "signature": "images/Autographs/Moana.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -7157,7 +7157,7 @@
       {
         "name": "Mulan",
         "picture": "images/Mulan-magic-kingdom-5__1_.jpg",
-        "signature": "images/Autographs/MulanAUTO.png",
+        "signature": "images/Autographs/Mulan.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -7595,7 +7595,7 @@
       {
         "name": "Peter Pan",
         "picture": "images/6480083293_e27147612b_z__1_.jpg",
-        "signature": "images/Autographs/PeterPanAUTO.png",
+        "signature": "images/Autographs/PeterPan.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -7673,9 +7673,9 @@
         ]
       },
       {
-        "name": "Tinker Bell",
+        "name": "Tinkerbell",
         "picture": "images/3924356849_952ee2759e_b__1_.jpg",
-        "signature": "images/Autographs/TinkerbellAUTO.png",
+        "signature": "images/Autographs/Tinkerbell.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -7962,7 +7962,7 @@
       {
         "name": "Pinocchio",
         "picture": "images/S-l1200__5_.jpg",
-        "signature": "images/Autographs/PinocchioAUTO.png",
+        "signature": "images/Autographs/Pinocchio.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
@@ -8376,7 +8376,7 @@
       {
         "name": "Pocahontas",
         "picture": "images/26795312124_dbf20246ef_b__1_.jpg",
-        "signature": "images/Autographs/PocahontasAUTO.png",
+        "signature": "images/Autographs/Pocahontas.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -8603,7 +8603,7 @@
       {
         "name": "Raya",
         "picture": "images/B3ef7a1df83c17717c4edd7797e5d32d__1_.jpg",
-        "signature": "images/Autographs/RayaAUTO.png",
+        "signature": "images/Autographs/Raya.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
@@ -8675,7 +8675,7 @@
       {
         "name": "Maid Marian",
         "picture": "images/MM__2_.png",
-        "signature": "images/Autographs/MaidMarianAUTO.png",
+        "signature": "images/Autographs/MaidMarian.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "Unknown",
@@ -8721,7 +8721,7 @@
       {
         "name": "Robin Hood",
         "picture": "images/D2aoVz5VAAEC7cH__1_.jpg",
-        "signature": "images/Autographs/RobinHoodAUTO.png",
+        "signature": "images/Autographs/RobinHood.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
@@ -9264,7 +9264,7 @@
       {
         "name": "Snow White",
         "picture": "images/14341719395_2b11b11989_b__1_.jpg",
-        "signature": "images/Autographs/SnowWhiteAUTO.png",
+        "signature": "images/Autographs/SnowWhite.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "No",
@@ -10733,7 +10733,7 @@
       {
         "name": "Tarzan",
         "picture": "images/25590695065_702a715f9a_b__1_.jpg",
-        "signature": "images/Autographs/TarzanAUTO.png",
+        "signature": "images/Autographs/Tarzan.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
@@ -10797,7 +10797,7 @@
       {
         "name": "Donatello",
         "picture": "images/Donatello-one-of-the-mutant-hero-turtles-at-mgm-in-florida-at-the-AARRAD.png",
-        "signature": "images/Autographs/DonatelloAUTO.png",
+        "signature": "images/Autographs/Donatello.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "Unknown",
@@ -10832,7 +10832,7 @@
       {
         "name": "Michelangelo",
         "picture": "images/003.png",
-        "signature": "images/Autographs/MichelangeloAUTO.png",
+        "signature": "images/Autographs/Michelangelo.png",
         "handsigns": "Yes",
         "cards": "Unknown",
         "help": "Unknown",
@@ -11067,7 +11067,7 @@
       {
         "name": "Creeper",
         "picture": "images/Bafkreidt6g4agxfhmicvbvd2wmmhwnnwdn2bncby4tjm56ne2jq2dcpbhu__1_.jpg",
-        "signature": "images/Autographs/CreeperAUTO.png",
+        "signature": "images/Autographs/Creeper.png",
         "handsigns": "Unknown",
         "cards": "Yes",
         "help": "Unknown",
@@ -11083,7 +11083,7 @@
       {
         "name": "Fflewddur Fflam",
         "picture": "images/Mickey-Question.webp",
-        "signature": "images/Autographs/FflewddurFflamAUTO.png",
+        "signature": "images/Autographs/FflewddurFflam.png",
         "handsigns": "Unknown",
         "cards": "Yes",
         "help": "Unknown",
@@ -11099,7 +11099,7 @@
       {
         "name": "Gurgi",
         "picture": "images/Screenshot_2025-01-07_172652__5_.png",
-        "signature": "images/Autographs/GurgiAUTO.png",
+        "signature": "images/Autographs/Gurgi.png",
         "handsigns": "Unknown",
         "cards": "Yes",
         "help": "Unknown",
@@ -11115,7 +11115,7 @@
       {
         "name": "Princess Eilonwy",
         "picture": "images/Screenshot_2025-01-07_172652__3_.png",
-        "signature": "images/Autographs/PrincessEilonwyAUTO.png",
+        "signature": "images/Autographs/PrincessEilonwy.png",
         "handsigns": "Unknown",
         "cards": "Yes",
         "help": "Unknown",
@@ -11147,7 +11147,7 @@
       {
         "name": "Taran",
         "picture": "images/Screenshot_2025-01-07_172652__1_.png",
-        "signature": "images/Autographs/TaranAUTO.png",
+        "signature": "images/Autographs/Taran.png",
         "handsigns": "Unknown",
         "cards": "Yes",
         "help": "Unknown",
@@ -12506,7 +12506,7 @@
       {
         "name": "Bean Bunny",
         "picture": "images/Here-come-the-muppets.png",
-        "signature": "images/Autographs/BeanBunnyAUTO.png",
+        "signature": "images/Autographs/BeanBunny.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
@@ -12635,7 +12635,7 @@
       {
         "name": "Fozzie Bear",
         "picture": "images/Here-come-the-muppets_-_Copy.png",
-        "signature": "images/Autographs/FozzieBearAUTO.png",
+        "signature": "images/Autographs/FozzieBear.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
@@ -12679,7 +12679,7 @@
       {
         "name": "Gonzo",
         "picture": "images/Here-come-the-muppets2_-_Copy.png",
-        "signature": "images/Autographs/GonzoAUTO.png",
+        "signature": "images/Autographs/Gonzo.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
@@ -15230,7 +15230,7 @@
       {
         "name": "Winnie the Pooh",
         "picture": "images/13234717394_4843a77976_b__1_.jpg",
-        "signature": "images/Autographs/PoohAUTO.png",
+        "signature": "images/Autographs/Pooh.png",
         "handsigns": "Yes",
         "cards": "Yes",
         "help": "Unknown",
