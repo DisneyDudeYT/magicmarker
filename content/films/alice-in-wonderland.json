@@ -1,6 +1,7 @@
 {
- "name": "Alice In Wonderland",
- "banner": "images/9135577446_1033d13128_b.jpg",
- "logo": "images/Logos/8WpartP1ULEeEDwat1wSVj9HhGc.png",
- "colour": "Teal"
+  "name": "Alice In Wonderland",
+  "description": "\"Alice in Wonderland\" is a whimsical Disney animated film based on Lewis Carroll's classic novel. Released in 1951, it follows the adventures of a curious young girl named Alice who falls down a rabbit hole into a fantastical world filled with peculiar characters and nonsensical events. Through her journey, Alice encounters the Mad Hatter, the Cheshire Cat, and the Queen of Hearts, among others, in a surreal and colorful landscape. With its imaginative storytelling, memorable songs, and distinctive animation, \"Alice in Wonderland\" remains a cherished classic for audiences of all ages.",
+  "banner": "images/9135577446_1033d13128_b.jpg",
+  "logo": "images/Logos/8WpartP1ULEeEDwat1wSVj9HhGc.png",
+  "colour": "Teal"
 }
