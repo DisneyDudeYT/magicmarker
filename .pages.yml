@@ -16,7 +16,7 @@ content:
       default: { sort: name, order: asc }
     fields:
       - { name: name, label: Name, type: string, required: true }
-      - { name: films, label: Films, type: reference, list: true, options: { collection: films, value: "{name}", label: "{name}", search: name } }
+      - { name: films, label: Films, type: reference, list: true, options: { collection: films, value: "{fields.name}", label: "{fields.name}", search: name } }
       - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
       - { name: customcolour, label: "Custom tile colour (like #6f3fbd, overrides the choice above)", type: string }
       - { name: picture, label: Character picture, type: image }
