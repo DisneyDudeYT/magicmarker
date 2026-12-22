@@ -1,6 +1,7 @@
 {
- "name": "A Bug's Life",
- "banner": "images/1777482910846.jpg",
- "logo": "images/Logos/bkJYEFNaG9i2IC3XisreW5DFUqy.png",
- "colour": "Green"
+  "name": "A Bug's Life",
+  "description": "\"A Bug's Life\" is a charming Disney/Pixar animated film about an inventive ant named Flik who recruits a group of circus bugs to save his colony from greedy grasshoppers. Released in 1998, it's a delightful adventure that explores themes of teamwork, bravery, and standing up to bullies. With its colorful animation and lovable characters, \"A Bug's Life\" has captivated audiences of all ages.",
+  "banner": "images/1777482910846.jpg",
+  "logo": "images/Logos/bkJYEFNaG9i2IC3XisreW5DFUqy.png",
+  "colour": "Green"
 }
