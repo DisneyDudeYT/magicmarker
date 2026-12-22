@@ -1,20 +1,22 @@
 {
- "name": "Grammi Gummi",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
- "notes": "Grammi Gummi is the nurturing matriarch of Disney's Adventures of the Gummi Bears. Known for her exceptional cooking, especially her Gummiberry Juice, she ensures the group is well-fed and energized for their adventures. Grammi’s strong-willed and resourceful personality often makes her the voice of reason among the Gummis. Despite her occasional bickering with Gruffi, her caring nature and wisdom always shine through. She is fiercely protective of her Gummi family and plays a vital role in keeping their traditions alive.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/GrammiGummi.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Adventures of the Gummi Bears"
- ]
+  "name": "Grammi Gummi",
+  "films": [
+    "Adventures of the Gummi Bears"
+  ],
+  "colour": "Gold",
+  "picture": "images/wqrcp8y1fuuh1 (2).jpg",
+  "picturecredit": "Unknown",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/GrammiGummi.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+  "notes": "Grammi Gummi is the nurturing matriarch of Disney's Adventures of the Gummi Bears. Known for her exceptional cooking, especially her Gummiberry Juice, she ensures the group is well-fed and energized for their adventures. Grammi’s strong-willed and resourceful personality often makes her the voice of reason among the Gummis. Despite her occasional bickering with Gruffi, her caring nature and wisdom always shine through. She is fiercely protective of her Gummi family and plays a vital role in keeping their traditions alive."
 }
