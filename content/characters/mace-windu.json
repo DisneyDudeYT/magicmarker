@@ -1,0 +1,24 @@
+{
+ "name": "Mace Windu",
+ "picture": "images/Star-Wars-Weekends_Full_10738.webp",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Mace Windu is a powerful and respected Jedi Master in the Star Wars universe, known for his wisdom, authority, and mastery of the Force. As a leading member of the Jedi Council, he is a steadfast guardian of peace and justice in the galaxy. Wielding a distinctive purple lightsaber, Mace Windu is renowned for his exceptional combat skills and ability to balance the light and dark sides of the Force. His unwavering commitment to the Jedi Code and leadership during the Clone Wars solidify his legacy as one of the most iconic Jedi in Star Wars lore.",
+ "autographbulk": [
+  "images/Autographs/MaceWindu_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MaceWindu.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

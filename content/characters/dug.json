@@ -1,0 +1,33 @@
+{
+ "name": "Dug",
+ "picture": "images/9378689280_8419e68f8e_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Dug is a lovable Golden Retriever from Disney and Pixar's Up. Equipped with a special collar that translates his thoughts into speech, Dug is endearingly loyal, excitable, and easily distracted—especially by squirrels. He belongs to a pack of dogs working for the film's antagonist, Charles Muntz, but Dug's kind and friendly nature sets him apart. After meeting Carl and Russell, Dug quickly bonds with them, declaring Carl his new master with heartfelt devotion. His humor, innocence, and unconditional love make him an unforgettable companion on their adventure to Paradise Falls. Dug embodies the spirit of a true and faithful friend.",
+ "autographbulk": [
+  "images/Autographs/Dug_Var1.png",
+  "images/Autographs/Dug_Var2.png",
+  "images/Autographs/Dug_Var3.png",
+  "images/Autographs/Dug_Var4.png",
+  "images/Autographs/Russell_Dug_Var1.png"
+ ],
+ "otherbulk": [
+  "images/Moonlight-magic-autograph-cards-1024x563.jpg",
+  "images/Ecb68d6aa8af6c5e6bf140af2d74c549.jpg",
+  "images/S-l1600__97_.webp"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Dug.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Up"
+ ]
+}

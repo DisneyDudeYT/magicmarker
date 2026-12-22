@@ -1,0 +1,28 @@
+{
+ "name": "Gamorrean Guard",
+ "picture": "images/8928607640_c7c38919b9_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disney Cruise Line",
+ "notes": "Gamorrean Guards are hulking, pig-like enforcers who serve as bodyguards and soldiers for crime lords like Jabba the Hutt in the Star Wars universe. Known for their brute strength and loyalty, these green-skinned creatures wield axes and clubs to protect their masters. Though not highly intelligent, Gamorrean Guards are formidable in combat and fiercely obedient. Their presence adds to the menacing atmosphere of Jabba's palace and other criminal dens across the galaxy.",
+ "autographbulk": [
+  "images/Autographs/GamorreanGuard_Var1.png",
+  "images/Autographs/GamorreanGuard_Var2.png"
+ ],
+ "otherbulk": [
+  "images/5d25abaea81f20a249d5830961899b00.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/GamorreanGuard.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "name": "Dr Facilier",
+ "picture": "images/37376565001_51a38f01a5_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Dr. Facilier, also known as the Shadow Man, is the cunning and charismatic villain from The Princess and the Frog (2009). As a smooth-talking witch doctor in New Orleans, he uses his charm and dark magic to manipulate others and achieve his own nefarious goals. Facilier makes a deal with Prince Naveen, turning him into a frog, all while plotting to take control of the city with the help of his \"friends on the other side.\" His shadowy powers and eerie demeanor are matched by his slick personality and iconic musical number, \"Friends on the Other Side.\" Dr. Facilier's blend of charm and menace makes him one of Disney's most memorable villains.",
+ "autographbulk": [
+  "images/Autographs/DrFacilier_Var1.png",
+  "images/Autographs/DrFacilier_Var2.png",
+  "images/Autographs/DrFacilier_Var3.png",
+  "images/Autographs/DrFacilier_Var4.png",
+  "images/Autographs/DrFacilier_Var5.png"
+ ],
+ "otherbulk": [
+  "images/6ae4608b909f56cf796b49a6904e3927.jpg",
+  "images/9755481311_fd1c22eaf9_z.jpg",
+  "images/36.jpg",
+  "images/S-l1200.webp",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/DrFacilier.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Princess and The Frog"
+ ]
+}

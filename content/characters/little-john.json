@@ -1,0 +1,28 @@
+{
+ "name": "Little John",
+ "picture": "images/39990965881_7ef9f6c4c0_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Little John is Robin Hood’s loyal and good-natured companion in Disney’s \"Robin Hood\" (1973). A large bear with a gentle heart, Little John serves as Robin’s right-hand man in their quest to help the poor and outwit Prince John. Despite his imposing size, he is easygoing and often the voice of reason, balancing Robin’s daring schemes with a practical perspective. Little John’s strength and resourcefulness make him a valuable ally, while his humor and camaraderie highlight his deep bond with Robin. Whether in disguise or in the heat of action, Little John’s bravery and loyalty shine as he helps Robin stand up for what’s right.",
+ "autographbulk": [
+  "images/Autographs/LittleJohn_Var1.png",
+  "images/Autographs/LittleJohn_Var2.png"
+ ],
+ "otherbulk": [
+  "images/702930515_1425105866327681_5034016934345911134_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/LittleJohn.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Robin Hood"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "name": "Pepe",
+ "picture": "images/CCC-Pepe__2_.jpg",
+ "handsigns": "Unknown",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort",
+ "notes": "Pepe the King Prawn is a Muppet character known for his mischievous personality and strong accent. Often portrayed as charming, yet self-centered and sly, Pepe is a fun-loving character who loves to talk about his \"big plans\" and frequently interacts with others in a humorous, often exaggerated, manner. His distinct accent and catchphrases, like \"Okay, okay!\" and \"You know, I’m a prawn, not a shrimp,\" make him easily recognizable. Despite his small size, Pepe has a big ego and loves to get into all kinds of antics, often adding a comedic flair to his appearances.",
+ "otherbulk": [
+  "images/Disney-s-all-star-movies.jpg",
+  "images/S-l1600_-_2026-10-23T135410.333.webp",
+  "images/773623938_1605847727795074_5730116207387823963_n-768x1024.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Pepe.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Muppets"
+ ]
+}

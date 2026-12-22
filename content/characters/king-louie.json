@@ -1,0 +1,38 @@
+{
+ "name": "King Louie",
+ "picture": "images/GarV58CXUAAPAQG__1_.jpg",
+ "handsigns": "No",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney On Ice",
+ "notes": "King Louie is a charismatic character from Disney's \"The Jungle Book\" (1967). As the self-proclaimed king of the jungle, this orangutan rules over a troop of monkeys and dreams of gaining the secret to making fire to become more like humans. Louie’s larger-than-life personality is showcased in his lively song \"I Wan'na Be Like You,\" where he attempts to charm Mowgli into revealing the secret of fire. With his infectious energy and playful cunning, King Louie adds a dynamic and memorable presence to the jungle adventure.",
+ "autographbulk": [
+  "images/Autographs/KingLouie_Var1.png",
+  "images/Autographs/KingLouie_Var2.png",
+  "images/Autographs/KingLouie_Var3.png",
+  "images/Autographs/Baloo_KingLouie_Var1.png"
+ ],
+ "otherbulk": [
+  "images/897761705_10165275340075149_4697038875590883522_n.png",
+  "images/S-l1200__24_.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/KingLouie_VarFRENCH.png",
+   "caption": "King Louie's FRENCH SIGNATURE"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/KingLouie.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Jungle Book"
+ ]
+}

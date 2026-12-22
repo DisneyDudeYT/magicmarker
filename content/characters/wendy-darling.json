@@ -1,0 +1,42 @@
+{
+ "name": "Wendy Darling",
+ "picture": "images/9665988569_2fd23169aa_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Wendy Darling is a central character in Disney’s \"Peter Pan\" (1953). She is the eldest of the Darling children and is kind, nurturing, and responsible. Wendy dreams of adventure and magic but also values family and maturity. When Peter Pan takes her and her brothers to Neverland, Wendy becomes a motherly figure to the Lost Boys. Her gentle nature and strong sense of right and wrong contrast with Peter’s carefree attitude. Throughout her adventure, Wendy learns the importance of growing up while holding on to the wonder of childhood.",
+ "autographbulk": [
+  "images/Autographs/Wendy_Var5.png",
+  "images/Autographs/Wendy_Var6.png",
+  "images/Autographs/Wendy_Var2.png",
+  "images/Autographs/Wendy_Var1.png",
+  "images/Autographs/Wendy_Var3.png",
+  "images/Autographs/Wendy_Var4.png",
+  "images/Autographs/Peter_Wendy_Var1.png",
+  "images/Autographs/Peter_Wendy_Var2.png",
+  "images/Autographs/Peter_Wendy_Var3.png"
+ ],
+ "otherbulk": [
+  "images/C8fd299b24cc28f6160c7a197b4943d7.jpg",
+  "images/Photo-Dec-10-3-55-44-PM.jpg",
+  "images/S-l1200__5_.webp",
+  "images/Disneyland-peter-pan-collection-carved-trunk-mug.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Wendy.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Peter Pan"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "Cubby",
+ "picture": "images/8926849362_588e759b14_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney On Ice",
+ "notes": "Cubby is one of the Lost Boys in Disney’s \"Peter Pan\" (1953). He is characterized by his chubby figure and childlike innocence. Cubby is playful, clumsy, and always eager to join in on Peter Pan’s adventures, though he often finds himself in amusing or awkward situations due to his lack of coordination. Despite this, he is a loyal and enthusiastic member of the group, always ready to follow Peter’s lead. Cubby’s lovable, cheerful personality brings humor and heart to the Lost Boys, emphasizing the carefree spirit of Neverland.",
+ "autographbulk": [
+  "images/Autographs/Cubby_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Cubby.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Peter Pan"
+ ]
+}

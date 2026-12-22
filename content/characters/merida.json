@@ -1,0 +1,32 @@
+{
+ "name": "Merida",
+ "picture": "images/30679224072_d804e136be_b.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Merida is the headstrong protagonist of Disney Pixar's \"Brave,\" a Scottish princess with a talent for archery. She rebels against tradition, clashing with her mother, Queen Elinor, over her desire for independence. Merida's reckless wish leads to chaos, prompting her journey of self-discovery. Her story highlights themes of courage, responsibility, and family bonds. Merida's fierce determination and defiance of societal norms make her an empowering and iconic character in Disney Pixar's lineup.",
+ "autographbulk": [
+  "images/Autographs/Merida_Var1.png",
+  "images/Autographs/Merida_Var2.png"
+ ],
+ "otherbulk": [
+  "images/S-l1200__7_.webp",
+  "images/476335455240-2.jpg",
+  "images/465068829923-2.jpg",
+  "images/59739_big.jpg",
+  "images/57017_big.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Merida.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Brave"
+ ]
+}

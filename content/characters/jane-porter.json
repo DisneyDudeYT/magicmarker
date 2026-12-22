@@ -1,0 +1,28 @@
+{
+ "name": "Jane Porter",
+ "picture": "images/Img_2210-1__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Shanghai Disneyland, Disney On Ice",
+ "notes": "Jane Porter is a central character in Disney's \"Tarzan\" (1999). An adventurous and intelligent Englishwoman, she travels to Africa with her father, Professor Porter, to study gorillas. Jane is both fascinated and charmed by Tarzan, whom she helps educate about the human world while learning about his life in the jungle. Her kind heart and curiosity make her a bridge between Tarzan's world and her own. Over time, Jane chooses to stay with Tarzan, embracing the jungle as her new home and proving her love and adaptability.",
+ "autographbulk": [
+  "images/Autographs/Jane_Var1.png",
+  "images/Autographs/Jane_Var2.png"
+ ],
+ "otherbulk": [
+  "images/C1a85307ff52be9deba34b4b1baf0589.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Jane.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Tarzan"
+ ]
+}

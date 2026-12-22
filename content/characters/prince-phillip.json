@@ -1,0 +1,41 @@
+{
+ "name": "Prince Phillip",
+ "picture": "images/28267287869_02b910d0aa_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+ "notes": "Prince Phillip is the brave and noble hero of Disney’s \"Sleeping Beauty\" (1959). As the son of King Hubert, he is betrothed to Princess Aurora at birth, though he later falls in love with her unknowingly when they meet in the forest. Charming and determined, Phillip defies expectations by choosing love over duty, even when he discovers Aurora’s true identity. When Maleficent captures him and places Aurora under a curse, Phillip proves his courage and heroism by battling the sorceress in her fearsome dragon form. Armed with the Sword of Truth and Shield of Virtue, he ultimately breaks the curse with true love’s kiss. Phillip’s strength, valor, and devotion make him one of Disney’s most iconic princes.",
+ "autographbulk": [
+  "images/Autographs/PrincePhillip_Var1.png",
+  "images/Autographs/PrincePhillip_Var2.png",
+  "images/Autographs/Aurora_Phillip_Var1.png",
+  "images/Autographs/Aurora_Phillip_Var2.png"
+ ],
+ "otherbulk": [
+  "images/B61785f94dcfc9e694e9a35296fc2e2c.jpg",
+  "images/D64209845d1e42e1f3ea78b38360ed8c.jpg",
+  "images/S-l1200__5_.webp",
+  "images/116282_VBij.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/PrincePhillip_VarFRENCH.png",
+   "caption": "Prince Phillip's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/PrincePhillip.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Sleeping Beauty"
+ ]
+}

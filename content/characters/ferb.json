@@ -1,0 +1,30 @@
+{
+ "name": "Ferb",
+ "picture": "images/5924397821_c5bc0654df_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+ "notes": "Ferb Fletcher is the quiet and resourceful stepbrother of Phineas in Disney’s \"Phineas and Ferb.\" Though he speaks very little, Ferb is highly intelligent and plays a crucial role in executing the grand projects that Phineas dreams up. His calm demeanor contrasts with Phineas’ energetic personality, making them an effective team. Ferb is skilled in engineering and construction, often handling the technical aspects of their inventions. Despite his silence, Ferb has a dry sense of humor and expresses himself through subtle actions and facial expressions. His loyalty to Phineas and his knack for getting things done make him a key part of their daily adventures.",
+ "autographbulk": [
+  "images/Autographs/Ferb_Var1.png",
+  "images/Autographs/Phineas_Ferb.png",
+  "images/Autographs/Phineas_Ferb_Var1.png",
+  "images/Autographs/Phineas_Ferb_Var2.png"
+ ],
+ "otherbulk": [
+  "images/897761705_10165275340075149_4697038875590883522_n.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Ferb.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Phineas and Ferb"
+ ]
+}

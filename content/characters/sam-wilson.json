@@ -1,0 +1,24 @@
+{
+ "name": "Sam Wilson",
+ "picture": "images/GM_HXVSXgAA35Gm__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Disneyland Paris, Disney Cruise Line",
+ "notes": "Sam Wilson, also known as the Falcon, is a superhero in the Marvel Cinematic Universe and Marvel Comics. A former pararescue airman, Sam becomes an Avenger equipped with a high-tech winged suit that grants him the ability to fly and engage in aerial combat. Portrayed by Anthony Mackie in the MCU, Sam is a close ally of Captain America (Steve Rogers) and eventually takes up the mantle of Captain America himself. Known for his bravery, loyalty, and strong moral compass, Sam Wilson is a key figure in the ongoing fight for justice and equality.",
+ "autographbulk": [
+  "images/Autographs/CaptainAmericaWison.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/SamWilson.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

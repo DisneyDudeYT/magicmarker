@@ -1,0 +1,25 @@
+{
+ "name": "Angelica",
+ "picture": "images/5663374428_ed2998e090_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "Angelica is a fierce, clever, and deceptive pirate introduced in Disney’s \"Pirates of the Caribbean.\" She is the daughter of the infamous Blackbeard and a former love interest of Captain Jack Sparrow. Angelica is skilled in sword fighting and manipulation, using her charm and intelligence to achieve her goals. Throughout the film, her relationship with Jack is complicated by their shared past, with a mix of romantic tension and mistrust. Angelica is driven by loyalty to her father but also seeks immortality for herself. Her cunning, ambition, and complex emotions make her a formidable and unpredictable character in the pirate world.",
+ "autographbulk": [
+  "images/Autographs/Angelica_Var1.png",
+  "images/Autographs/Angelica_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Angelica.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Pirates Of The Caribbean"
+ ]
+}

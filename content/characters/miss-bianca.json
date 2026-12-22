@@ -1,0 +1,31 @@
+{
+ "name": "Miss Bianca",
+ "picture": "images/14299518530_69e555eebb_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Miss Bianca is the elegant and adventurous co-protagonist of Disney's The Rescuers (1977) and The Rescuers Down Under (1990). A sophisticated member of the Rescue Aid Society, Miss Bianca hails from Hungary and is known for her charm, bravery, and compassion. She often takes the lead in missions to rescue those in peril, demonstrating courage and quick thinking in dangerous situations. Partnered with the cautious Bernard, Bianca’s confidence and grace complement his resourcefulness, and their teamwork is central to their success. Her kind heart and unshakable determination make her an iconic Disney heroine.",
+ "autographbulk": [
+  "images/Autographs/Bianca_Var1.png",
+  "images/Autographs/Bianca_Var2.png",
+  "images/Autographs/Bernard_Bianca_Var1.png"
+ ],
+ "otherbulk": [
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Bianca.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Rescuers"
+ ]
+}

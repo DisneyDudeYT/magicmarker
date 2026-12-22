@@ -1,0 +1,58 @@
+{
+ "name": "Miss Piggy",
+ "picture": "images/Mepiggy__1__-_Copy.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Walt Disney World",
+ "notes": "Miss Piggy is the glamorous, confident, and often dramatic diva of the Muppets, known for her striking fashion sense and bold personality. Fiercely ambitious and deeply in love with Kermit the Frog, she is both a talented performer and a skilled martial artist, often displaying her signature karate chops when things don't go her way. Despite her fiery temperament, Miss Piggy's charisma, wit, and determination have made her an unforgettable icon of the Muppet ensemble.",
+ "autographbulk": [
+  "images/Autographs/MissPiggy_Var1.png",
+  "images/Autographs/MissPiggy_Var3.png",
+  "images/Autographs/MissPiggy_Var2.png",
+  "images/Autographs/MissPiggy_Var4.png"
+ ],
+ "otherbulk": [
+  "images/80_178_1_med.jpeg",
+  "images/WDWHereComeMuppets-CharacterTraining08.jpg",
+  "images/Disney-s-all-star-movies.jpg",
+  "images/47310403_3f3d91bb82_c.jpg",
+  "images/Rock-n-Roller-Coaster-Starring-Aerosmith_Full_61888.webp",
+  "images/ShopDisney_ES_Tienda_Online_Oficial_De_Disney.jpg",
+  "images/776351105_1803575917465102_2511982539328789191_n-768x1024.webp",
+  "images/775072930_2172779503288676_6021836220404356709_n-768x1024.webp",
+  "images/3145_big.jpg",
+  "images/S-l1600_-_2026-10-23T135410.333.webp",
+  "images/773623938_1605847727795074_5730116207387823963_n-768x1024.jpg",
+  "images/The-Muppets-Studio-Signature-Merch-Collection-10-1024x1024.webp",
+  "images/773704365_1606257404550686_2578484667354754605_n-1024x768.webp",
+  "images/774594405_18627024637021573_7725036701284240453_n.jpg",
+  "images/Download__5_.png",
+  "images/Dlr-muppet-show-50th-medallions-8208-2048x1536.jpg"
+ ],
+ "versions": [
+  {
+   "name": "Miss Piggy (Puppet)",
+   "picture": "images/Disneys-Honorary-Voluntears-Cavalcade_Full_9577.jpg",
+   "handsigns": "No",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Walt Disney World, Disney Cruise Line"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MissPiggy.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Muppets"
+ ]
+}

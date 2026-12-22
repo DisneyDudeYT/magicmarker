@@ -1,0 +1,28 @@
+{
+ "name": "Greedo",
+ "picture": "images/Tumblr_nzyuzgFb9L1rql53mo1_1280__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Greedo is a bounty hunter in the \"Star Wars\" universe, first appearing in \"A New Hope\" (1977). A member of the Rodian species, Greedo is hired by Jabba the Hutt to capture Han Solo and bring him to the crime lord for a debt repayment. Greedo confronts Han in the Mos Eisley Cantina, where a tense standoff occurs. In the original version of the film, Han shoots Greedo first, killing him to escape. However, in the special edition re-release, the scene was altered to show Greedo shooting at Han first, only to miss, with Han returning fire in self-defense. This change has been a subject of debate among fans. Greedo's brief appearance has cemented him as a memorable character, known for his unfortunate encounter with Han Solo.",
+ "autographbulk": [
+  "images/Autographs/Greedo_Var1.png",
+  "images/Autographs/Greedo_Var2.png"
+ ],
+ "otherbulk": [
+  "images/5d25abaea81f20a249d5830961899b00.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Greedo.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

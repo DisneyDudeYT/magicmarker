@@ -1,0 +1,26 @@
+{
+ "name": "JoJo",
+ "picture": "images/Jo-Jo__1___1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "JoJo is the main character in Disney's animated series \"JoJo’s Circus.\" She is a curious, cheerful, and energetic young clown who lives in Circus Town, a whimsical place full of fun and excitement. JoJo loves learning new things and often tries to solve problems through practice and teamwork, with help from her pet lion, Goliath, and her friends. Each episode focuses on teaching children valuable life lessons, such as problem-solving, friendship, and trying again after making mistakes. JoJo’s playful and adventurous nature encourages kids to explore the world around them with a positive attitude, while also promoting physical activity through the circus-themed setting.",
+ "autographbulk": [
+  "images/Autographs/Jojo_Goliath_Var1.png",
+  "images/Autographs/Jojo_Goliath_Var2.png",
+  "images/Autographs/Jojo_Goliath_Var3.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Jojo.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Playhouse Disney"
+ ]
+}

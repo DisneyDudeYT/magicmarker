@@ -1,0 +1,43 @@
+{
+ "name": "Kuzco",
+ "picture": "images/GeyFBD0XAAAzVRj__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "Kuzco is the main character in Disney's The Emperor's New Groove (2000). He is a young, arrogant, and self-absorbed emperor of the Inca Empire who is transformed into a llama by his former advisor, Yzma. Initially, Kuzco is dismissive and treats others poorly, focusing only on his own desires and comfort. However, after being turned into a llama and experiencing life from a different perspective, he begins to develop humility and a sense of empathy. Throughout the film, Kuzco embarks on a journey of self-discovery, learning important lessons about friendship, responsibility, and the importance of treating others with kindness.",
+ "autographbulk": [
+  "images/Autographs/Kuzco_Var1.png"
+ ],
+ "otherbulk": [
+  "images/109020-1.jpg",
+  "images/811303985_18633826918010063_4291825044831556800_n.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "versions": [
+  {
+   "name": "Llama Kuzco",
+   "picture": "images/GXZVBs-WQAAHK8H__1_.jpg",
+   "handsigns": "Unknown",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Walt Disney World, Disneyland Paris"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Kuzco.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Emperor's New Groove"
+ ]
+}

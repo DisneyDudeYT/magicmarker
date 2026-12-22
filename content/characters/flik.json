@@ -1,0 +1,30 @@
+{
+ "name": "Flik",
+ "colour": "Blue",
+ "picture": "images/Flik-meet-earth-week-2023-2.webp",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Flik is the lovable and inventive protagonist in Disney and Pixar's \"A Bug's Life.\" Unlike other ants in his colony, Flik is a dreamer and an inventor, often causing chaos with his unconventional ideas. Despite his well-meaning intentions, his inventions tend to backfire, leading to trouble for the colony. Flik's determination and resourcefulness shine through when he sets out on a mission to recruit tough warrior bugs to fend off a gang of oppressive grasshoppers. Throughout the film, Flik learns valuable lessons about courage, leadership, and the importance of teamwork. With his endearing personality and unwavering optimism, Flik captures the hearts of audiences as a memorable underdog hero in the world of animated cinema.",
+ "autographbulk": [
+  "images/Autographs/Flik_Var1.png",
+  "images/Autographs/Flik_Var2.png",
+  "images/Autographs/Flik_Var3.png",
+  "images/Autographs/Flik_Var4.png",
+  "images/Autographs/Flik_Var5.png",
+  "images/Autographs/Flik_Var6.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Flik.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "A Bug's Life"
+ ]
+}

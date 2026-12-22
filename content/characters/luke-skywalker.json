@@ -1,0 +1,21 @@
+{
+ "name": "Luke Skywalker",
+ "picture": "images/8958166939_50e3d62542_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Luke Skywalker is the protagonist of the original \"Star Wars\" trilogy, first appearing in \"A New Hope\" (1977). A farm boy from Tatooine, Luke dreams of adventure beyond his simple life. His destiny changes when he discovers his connection to the Force and trains as a Jedi with Obi-Wan Kenobi and Yoda. As he joins the Rebel Alliance, Luke confronts Darth Vader and Emperor Palpatine, striving to bring freedom to the galaxy. Through his journey, he learns the importance of hope, courage, and redemption, ultimately helping to restore balance to the Force.",
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/LukeSkywalker.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

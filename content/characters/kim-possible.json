@@ -1,0 +1,33 @@
+{
+ "name": "Kim Possible",
+ "picture": "images/FuBgiwMWIAApoyS__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Kim Possible is the main character of Disney's animated series \"Kim Possible.\" She's a high school student and a teenage spy, known for her catchphrase, \"What's the sitch?\" Balancing school and saving the world, Kim is skilled in martial arts and uses high-tech gadgets. She is aided by her best friend Ron Stoppable, his pet naked mole-rat Rufus, and their tech genius friend Wade. Kim is celebrated for her intelligence, bravery, and resourcefulness.",
+ "autographbulk": [
+  "images/Autographs/KimPossible_Var1.png",
+  "images/Autographs/KimPossible_Var2.png",
+  "images/Autographs/KimPossible_Var3.png",
+  "images/Autographs/Kim_Ron_Var1.png",
+  "images/Autographs/Kim_Ron_Var2.png",
+  "images/Autographs/Kim_Ron_Var3.png",
+  "images/Autographs/Kim_Ron_Var4.png"
+ ],
+ "otherbulk": [
+  "images/Kim-possible-all-stars-cheer-pin-16-1770407-1200x900.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/KimPossible.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Kim Possible"
+ ]
+}

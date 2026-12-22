@@ -1,0 +1,28 @@
+{
+ "name": "Mrs Easter Bunny",
+ "picture": "images/Ex-XFVWWEAI5Gya__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Mrs. Easter Bunny is a seasonal character who appears at various Disney Parks during Easter celebrations. Often seen alongside Mr. Easter Bunny, she is dressed in a colourful springtime outfit and welcomes guests for special meet-and-greet opportunities and festive photographs. With her warm and cheerful personality, she celebrates the arrival of spring and the traditions of Easter, bringing a touch of holiday charm to the parks. Like her companion, her appearances are generally limited to seasonal celebrations, where she joins other Disney characters in welcoming guests to the festivities.",
+ "autographbulk": [
+  "images/Autographs/MrsEasterBunny_Var1.png"
+ ],
+ "otherbulk": [
+  "images/GJcIlzsWcAArE9V.jpg",
+  "images/12674583_10153318793175981_1581956071_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MrsEasterBunny.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Holiday"
+ ]
+}

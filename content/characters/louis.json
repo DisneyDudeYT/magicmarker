@@ -1,0 +1,29 @@
+{
+ "name": "Louis",
+ "picture": "images/4209447261_e7532869ed_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line, Disney On Ice",
+ "notes": "Louis is the lovable trumpet-playing alligator from The Princess and the Frog (2009). Living in the bayous of New Orleans, Louis dreams of joining a jazz band and performing for people without scaring them away due to his intimidating size and appearance. Despite his crocodilian nature, Louis is a gentle soul with a big heart and a love for music. He becomes a loyal companion to Tiana and Naveen on their journey to break the frog curse, providing comic relief and heartfelt moments. His passion for jazz and determination to chase his dreams make him an unforgettable character.",
+ "autographbulk": [
+  "images/Autographs/Louis_Var1.png",
+  "images/Autographs/Louis_Var2.png",
+  "images/Autographs/Louis_Var3.png"
+ ],
+ "otherbulk": [
+  "images/6ae4608b909f56cf796b49a6904e3927.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Louis.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Princess and The Frog"
+ ]
+}

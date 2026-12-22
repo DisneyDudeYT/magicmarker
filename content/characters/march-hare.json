@@ -1,0 +1,25 @@
+{
+ "name": "March Hare",
+ "picture": "images/4d96b984eef1ab8b1f660e02d285a60d__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "The March Hare is a quirky character in \"Alice in Wonderland\". Known for his eccentric behavior, he often joins the Mad Hatter at their perpetual tea party. In the story, the March Hare engages Alice in peculiar riddles and wordplay, adding to Wonderland's whimsical atmosphere. Despite his frenzied energy, he's a friendly character who contributes to Alice's surreal journey.",
+ "autographbulk": [
+  "images/Autographs/MarchHare_Var1.png",
+  "images/Autographs/MarchHare_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MarchHare.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Alice In Wonderland"
+ ]
+}

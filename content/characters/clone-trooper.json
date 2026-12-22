@@ -1,0 +1,25 @@
+{
+ "name": "Clone Trooper",
+ "picture": "images/17811183753_24beb6d827_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Clone Troopers are genetically engineered soldiers in the \"Star Wars\" saga, first introduced in \"Attack of the Clones\" (2002). Created from the DNA of the bounty hunter Jango Fett, these soldiers fight for the Galactic Republic during the Clone Wars. Trained for battle, they are highly skilled and work in large numbers, following orders without question. Over time, some clone troopers, like Captain Rex, develop a sense of individuality and question their role. Despite being designed as soldiers, their loyalty is tested as they navigate the complexities of war, making them both heroes and tragic figures in the galaxy's history.",
+ "autographbulk": [
+  "images/Autographs/CloneTrooper_Var1.png",
+  "images/Autographs/CloneTrooper_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/CloneTrooper.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

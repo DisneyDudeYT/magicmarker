@@ -1,0 +1,28 @@
+{
+ "name": "Jawa",
+ "picture": "images/8925723554_13f0e8b1d9_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disney Cruise Line",
+ "notes": "Jawas are small, hooded scavengers native to the desert planet Tatooine in the Star Wars universe. Known for their glowing yellow eyes and rapid, high-pitched speech, they travel in massive sandcrawlers, salvaging droids, machinery, and scrap to trade with locals. Jawas are resourceful and opportunistic, often bartering with travelers and settlers. Despite their secretive nature, their quirky behavior and distinctive appearance have made them iconic characters in the galaxy.",
+ "autographbulk": [
+  "images/Autographs/Jawa_Var1.png",
+  "images/Autographs/Jawa_Var2.png"
+ ],
+ "otherbulk": [
+  "images/5d25abaea81f20a249d5830961899b00.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Jawa.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

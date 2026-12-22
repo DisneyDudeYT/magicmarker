@@ -1,0 +1,47 @@
+{
+ "name": "Meilin Lee",
+ "picture": "images/11230f412337d53cff75e8867d5ba0bb.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Hong Kong Disneyland",
+ "notes": "Meilin \"Mei\" Lee is the spirited and relatable protagonist of Turning Red. A 13-year-old Chinese-Canadian girl living in Toronto, Mei is confident, studious, and deeply devoted to her friends and family. However, her life takes an unexpected turn when she discovers she transforms into a giant red panda whenever she experiences strong emotions—a family trait linked to their ancestors. Balancing the expectations of her overprotective mother, Ming, with her own desire for independence, Mei navigates the chaos of adolescence, friendship, and self-discovery. Her journey highlights the importance of embracing one’s true self and finding harmony between family and individuality.",
+ "autographbulk": [
+  "images/Autographs/MeilinLee_Var1.png",
+  "images/Autographs/MeilinLee_Var2.png",
+  "images/Autographs/MeilinLee_Var3.png",
+  "images/Autographs/MeilinLee_Var4.png",
+  "images/Autographs/PandaMei_Var1.png"
+ ],
+ "versions": [
+  {
+   "name": "Red Panda Mei",
+   "picture": "images/GW-I34IW8AAdSM7__1_.jpg",
+   "handsigns": "No",
+   "cards": "Unknown",
+   "help": "Yes",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Hong Kong Disneyland, Shanghai Disneyland",
+   "mainautographs": [
+    {
+     "picture": "images/Autographs/PandaMei.png",
+     "caption": ""
+    }
+   ]
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MeilinLee.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Turning Red"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "name": "Tigger",
+ "picture": "images/6351412982_97023c8901_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney On Ice",
+ "notes": "Tigger is the energetic, bouncy tiger from Disney's Winnie the Pooh series, known for his boundless enthusiasm and iconic catchphrase, \"The wonderful thing about Tiggers is Tiggers are wonderful things!\" With his springy tail, Tigger is always ready to bounce into action, bringing excitement and occasional chaos to the Hundred Acre Wood. His carefree and confident personality often contrasts with the more cautious nature of his friends, but his genuine love for them shines through. Though Tigger sometimes gets himself into trouble, his optimism and adventurous spirit make him a beloved companion and a source of joy for all.",
+ "autographbulk": [
+  "images/Autographs/Tigger_Var2.png",
+  "images/Autographs/Tigger_Var4.png",
+  "images/Autographs/Tigger_Var1.png",
+  "images/Autographs/Tigger_Var3.png",
+  "images/Autographs/Tigger_Var5.png",
+  "images/Autographs/Tigger_Var6.png",
+  "images/Autographs/Tigger_Var7.png",
+  "images/Autographs/Tigger_Var8.png",
+  "images/Autographs/Tigger_Var9.png",
+  "images/Autographs/Tigger_Var10.png",
+  "images/Autographs/Tigger_Var11.png",
+  "images/Autographs/Tigger_Var12.png"
+ ],
+ "otherbulk": [
+  "images/Unnamed__92_.jpg",
+  "images/4d60cf710f1cadd7b291285fc4e67d3b.jpg",
+  "images/OcbERLCAA8BeGortENKeHOSsqAIrQAPJGFVfIg_tplv-tej9nj120t-text-logo_QGl0c3lhZ2lybC5qZXNz_q75.jpeg",
+  "images/F-h8HTOWkAAvJzf__2_.jpg",
+  "images/S-l1600__11_.webp",
+  "images/3463ee71-d5b4-488f-a290-ea97fdf0ec80.webp",
+  "images/Screenshot_2025-01-14_173847.png",
+  "images/41biNTf7BvL.jpg",
+  "images/4203058271024-1.webp",
+  "images/4206041520030M.jpg",
+  "images/Dlr-pooh-merch-10-scaled.jpg",
+  "images/53373_big.jpg",
+  "images/101724_GsoI.jpg",
+  "images/112355_nCKM.jpg",
+  "images/S-l1600__53_.webp",
+  "images/S-l1200__24_.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Tigger_VarFRENCH.png",
+   "caption": "Tigger's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Tigger.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Winnie The Pooh"
+ ]
+}

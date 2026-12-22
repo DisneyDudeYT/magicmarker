@@ -1,0 +1,27 @@
+{
+ "name": "Ducky",
+ "picture": "images/O1080072015313441947__3_.jpg",
+ "handsigns": "Unknown",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disney On Ice",
+ "notes": "Ducky is a small, yellow, plush carnival prize in Toy Story 4 with a big attitude and boundless energy. He’s best friends with Bunny, and the two are inseparable, often coming up with outrageous ideas together. Ducky is fiercely loyal, a bit sarcastic, and always ready for action, adding humor and heart to the group’s adventure.",
+ "autographbulk": [
+  "images/Autographs/Ducky_Bunny.png"
+ ],
+ "otherbulk": [
+  "images/S-l1600__54_.webp"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Ducky.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Toy Story"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "name": "Constance Hatchaway",
+ "picture": "images/Disneyland_Characters_Constance_Hatchaway_03__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort",
+ "notes": "Constance Hatchaway is a ghostly character from Disney's The Haunted Mansion attraction. Known as the Black Widow Bride, she resides in the attic of the mansion, where her chilling backstory unfolds. Constance is infamous for marrying wealthy men and then murdering them to inherit their fortunes. Throughout the attraction, her sinister presence is revealed through eerie portraits of her with her late husbands, each holding an ax as her haunting laugh echoes. With a calm yet menacing demeanor, Constance adds an unsettling layer to the mansion's darkly comedic atmosphere, making her one of its most memorable and mysterious spirits.",
+ "autographbulk": [
+  "images/Autographs/ConstanceHatchaway_Var1.png",
+  "images/Autographs/ConstanceHatchaway_Var2.png",
+  "images/Autographs/ConstanceHatchaway_Var3.png"
+ ],
+ "otherbulk": [
+  "images/S-l1600_-_2026-12-06T115756.270.webp"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/ConstanceHatchaway_Constance.png",
+   "caption": "Single Name VARIANT"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/ConstanceHatchaway.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Haunted Mansion"
+ ]
+}

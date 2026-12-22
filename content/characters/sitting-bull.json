@@ -1,0 +1,27 @@
+{
+ "name": "Sitting Bull",
+ "picture": "images/6119007720_51b963a1af_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Paris",
+ "notes": "Sitting Bull, the revered Hunkpapa Lakota Sioux leader, is indeed a prominent character in \"Buffalo Bill's Wild West Show\" at Disneyland Paris. Renowned for his leadership during the Sioux Wars and his role in the Battle of the Little Bighorn, Sitting Bull is depicted in the show as a symbol of Native American resistance and resilience. As one of the key figures in the Wild West spectacle, Sitting Bull adds depth and authenticity to the portrayal of the American frontier era, highlighting the rich cultural heritage of indigenous peoples.",
+ "autographbulk": [
+  "images/Autographs/SittingBull_Var1.png"
+ ],
+ "otherbulk": [
+  "images/Screenshot_2024-05-03_151348.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/SittingBull.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Disney Parks"
+ ]
+}

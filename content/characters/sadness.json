@@ -1,0 +1,30 @@
+{
+ "name": "Sadness",
+ "picture": "images/26789936103_d674384cc9_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Sadness is one of the five main emotions inside Riley’s mind in Disney-Pixar’s \"Inside Out\". Representing sadness, she is quiet, thoughtful, and often struggles to understand her purpose at Headquarters. Frequently misunderstood by Joy, Sadness initially has difficulty helping Riley navigate her emotions. However, during their adventures, she discovers that sadness plays an important role in helping Riley process difficult experiences, connect with others, and receive comfort and support.",
+ "autographbulk": [
+  "images/Autographs/Sadness_Var1.png",
+  "images/Autographs/Sadness_Var2.png",
+  "images/Autographs/Sadness_Var3.png",
+  "images/Autographs/Joy_Sadness_Var1.png"
+ ],
+ "otherbulk": [
+  "images/99073822_3479006318779663_5321766248441184256_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Sadness.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Inside Out"
+ ]
+}

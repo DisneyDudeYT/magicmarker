@@ -1,0 +1,27 @@
+{
+ "name": "Jim Hawkins",
+ "picture": "images/Jim-hawkins-j47710__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "Jim Hawkins is the adventurous and resourceful protagonist of Treasure Planet. A teenager with a rebellious streak, he yearns for freedom and a life beyond his mundane existence working at his mother’s inn. When he discovers a mysterious map to the legendary Treasure Planet, he embarks on a thrilling interstellar voyage aboard the RLS Legacy. Along the way, Jim forms a complex bond with John Silver, the ship's cyborg cook and secret pirate leader, who becomes a surrogate father figure. Jim’s journey is one of self-discovery, courage, and growth, culminating in his transformation into a confident and capable young man.",
+ "autographbulk": [
+  "images/Autographs/JimHawkins_Var1.png"
+ ],
+ "otherbulk": [
+  "images/Moonlight-magic-autograph-cards-1024x563.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/JimHawkins.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Treasure Planet"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Dr Strange",
+ "picture": "images/EeHwOgcXgAYVUOt__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Doctor Strange, also known as Stephen Strange, is a superhero in the Marvel Cinematic Universe and Marvel Comics. He is a former neurosurgeon who becomes the Sorcerer Supreme after a car accident leads him to seek healing and enlightenment. Portrayed by Benedict Cumberbatch in the MCU, Doctor Strange wields powerful mystical abilities, including manipulation of time, space, and dimensions. He protects Earth from magical and interdimensional threats, often using the Eye of Agamotto, which contains the Time Stone. Known for his intelligence, arrogance, and growth into a selfless hero, Doctor Strange is a key figure in the Marvel universe's exploration of magic and the multiverse.",
+ "autographbulk": [
+  "images/Autographs/DoctorStrange_Var1.png",
+  "images/Autographs/DoctorStrange_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/DoctorStrange.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

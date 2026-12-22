@@ -1,0 +1,54 @@
+{
+ "name": "Mad Hatter",
+ "picture": "images/55355a89f8df62471a7a3ab75a6408e8__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "The Mad Hatter is a whimsical character in Disneys \"Alice in Wonderland.\" Known for his eccentricity, he hosts a perpetual tea party where time is forever stuck at six o'clock. Despite his zany behavior, he occasionally offers Alice insightful wisdom, adding depth to his character. The Mad Hatter embodies the nonsensical nature of Wonderland, challenging Alice's understanding of reality with his colorful personality and memorable antics.",
+ "autographbulk": [
+  "images/Autographs/MadHatter_Var1.png",
+  "images/Autographs/MadHatter_Var5.png",
+  "images/Autographs/MadHatter_Var4.png",
+  "images/Autographs/MadHatter_Var3.png"
+ ],
+ "otherbulk": [
+  "images/1_949b69fa0282ef8b7471826257a52c7d__3_.jpg",
+  "images/S-l1200__4_.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HKTyZO-b0AAEukG.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/MadHatter_VarFRENCH.png",
+   "caption": "Mad Hatter's FRENCH AUTOGRAPH"
+  }
+ ],
+ "versions": [
+  {
+   "name": "Mad Hatter (Live Action)",
+   "picture": "images/Bnnwdcvg9mn71.jpg",
+   "handsigns": "Unknown",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MadHatter.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Alice In Wonderland"
+ ]
+}

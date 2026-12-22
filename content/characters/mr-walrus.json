@@ -1,0 +1,24 @@
+{
+ "name": "Mr Walrus",
+ "picture": "images/Walrus_oh_snap_by_junkyardpicasso_d1oqytq-375w__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Mr. Walrus, also known as the Walrus, appears in Disney's \"Alice In Wonderland.\" He features prominently in the poem \"The Walrus and the Carpenter,\" where he deceives a group of oysters into following him for a walk, only to devour them later. This character serves as a symbol of deception and manipulation, contrasting with the innocence of the oysters.",
+ "autographbulk": [
+  "images/Autographs/MrWalrus_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MrWalrus.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Alice In Wonderland"
+ ]
+}

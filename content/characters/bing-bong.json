@@ -1,0 +1,30 @@
+{
+ "name": "Bing Bong",
+ "picture": "images/A2d6121dd23ed1d6fdd77ab936320df5__1_.jpg",
+ "handsigns": "Unknown",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Shanghai Disneyland",
+ "notes": "Bing Bong is Riley’s imaginary friend from her childhood in Disney-Pixar’s \"Inside Out\". A colourful creature with the body of a cat, the trunk of an elephant, and a tail made of cotton candy, he lives in the forgotten parts of Riley’s mind. Cheerful, playful, and deeply devoted to Riley, Bing Bong hopes to reconnect with her as she grows older. During their journey through the mind, he helps Joy and Sadness navigate the different areas of Headquarters in an attempt to restore Riley’s emotional balance.",
+ "autographbulk": [
+  "images/Autographs/BingBong_Var1.png",
+  "images/Autographs/BingBong_Var2.png"
+ ],
+ "otherbulk": [
+  "images/92c4755166ec09a7de7d23aa7ffd48ea.jpeg",
+  "images/JollywoodBingBongCard.jpg",
+  "images/897761705_10165275340075149_4697038875590883522_n.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/BingBong.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Inside Out"
+ ]
+}

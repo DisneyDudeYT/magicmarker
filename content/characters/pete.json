@@ -1,0 +1,26 @@
+{
+ "name": "Pete",
+ "picture": "images/52893477614_619359675f_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Shanghai Disneyland, Disney On Ice",
+ "notes": "Pete, a classic Disney villain introduced in the 1920s, is known for his burly appearance and cunning nature. From his early clashes with Mickey Mouse to his more recent portrayals, Pete adds depth and humor to Disney stories. Despite his penchant for mischief, Pete's character complexity and enduring presence make him a beloved figure in Disney lore.",
+ "autographbulk": [
+  "images/Autographs/Pete_Var1.png",
+  "images/Autographs/Pete_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Pete.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mickey and Friends",
+  "Pete's Dragon"
+ ]
+}

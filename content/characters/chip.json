@@ -1,0 +1,67 @@
+{
+ "name": "Chip",
+ "picture": "images/2132454150_9321d56ed7_c__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Chip is one half of the iconic duo Chip 'n' Dale, popular characters from Disney's classic cartoons. He is distinguishable by his black nose and his small, round, and chipper demeanor. Alongside his friend Dale, Chip is known for his mischievous adventures and playful rivalry with other characters, particularly with Donald Duck. Together, Chip and Dale often find themselves in humorous predicaments as they outwit their foes and navigate their way through various escapades. Their lively personalities and comedic antics have endeared them to audiences for generations, making them beloved and iconic figures in Disney's animated universe.",
+ "autographbulk": [
+  "images/Autographs/Chip_Var1.png",
+  "images/Autographs/Chip_Var2.png",
+  "images/Autographs/Chip_Var3.png",
+  "images/Autographs/Chip_Var4.png",
+  "images/Autographs/Chip_Var5.png",
+  "images/Autographs/Chip_VarFRENCH2.png"
+ ],
+ "otherbulk": [
+  "images/IMG_5421.jpg",
+  "images/0820-garden-grill-autograph-card.jpg",
+  "images/S-l1600_-_2026-12-12T123206.752.webp",
+  "images/Moonlight-magic-autograph-cards-1024x563.jpg",
+  "images/S-l1200__5_.webp",
+  "images/Screenshot_2024-04-18_164446.png",
+  "images/S-l1200__3_.webp",
+  "images/S-l1200__2_.webp",
+  "images/1a964c463862621.jpg",
+  "images/Screenshot_2024-04-29_090128.png",
+  "images/S-l1200__24_.jpg",
+  "images/Bf12246469c976f5846809cc38a8e225.jpg",
+  "images/117982_xlfy.jpg",
+  "images/127372_3KN3.jpg",
+  "images/107729_HPIS.jpg",
+  "images/95984_OKtq.jpg",
+  "images/75605_6RBA.jpg",
+  "images/35865_OSfZ.jpg",
+  "images/32647_fvkx.jpg",
+  "images/31145_amrk.jpg",
+  "images/31344_xbrK.jpg",
+  "images/89985_Ng71.jpg",
+  "images/89984_OBix.jpg",
+  "images/101728_E0vW.jpg",
+  "images/S-l1600_-_2026-10-27T144829.546.webp",
+  "images/810962675_18633826936010063_5747449575248482078_n.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HKTyZO-b0AAEukG.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Chip_VarFRENCH.png",
+   "caption": "Chip's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Chip.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mickey and Friends"
+ ]
+}

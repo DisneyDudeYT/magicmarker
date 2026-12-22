@@ -1,0 +1,28 @@
+{
+ "name": "Jango Fett",
+ "picture": "images/13373459785_3bfb98e7d4_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Jango Fett is a prominent bounty hunter in the \"Star Wars\" prequel trilogy, first introduced in \"Attack of the Clones\" (2002). A skilled and ruthless mercenary, Jango is the genetic template for the clone army created for the Galactic Republic. He wears distinctive Mandalorian armor and is known for his combat abilities and cunning. Jango is hired by the Sith to serve as the template for the clones, but he also has a personal agenda, seeking to raise his son, Boba Fett, as his heir. His life comes to a tragic end when he is killed by Jedi Master Mace Windu in a battle on Geonosis, but his legacy lives on through his son, Boba.",
+ "autographbulk": [
+  "images/Autographs/JangoFett_Var1.png",
+  "images/Autographs/JangoFett_Var2.png"
+ ],
+ "otherbulk": [
+  "images/5d25abaea81f20a249d5830961899b00.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/JangoFett.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

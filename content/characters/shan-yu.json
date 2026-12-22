@@ -1,0 +1,29 @@
+{
+ "name": "Shan Yu",
+ "picture": "images/14862218009_9afa700472_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "Shan Yu is the main antagonist in Disney's \"Mulan.\" He is the ruthless leader of the Huns, bent on invading China and overthrowing the Emperor. Shan Yu is depicted as a cunning and merciless warrior with immense physical strength and a cold, calculating nature. His desire for power and dominance drives him to lead his army across China, causing destruction wherever they go. With his menacing appearance and commanding presence, Shan Yu serves as a formidable villain, representing the threat of external danger that Mulan and her comrades must face. His character adds tension and intensity to the film's central conflict.",
+ "autographbulk": [
+  "images/Autographs/ShanYu_Var1.png",
+  "images/Autographs/ShanYu_Var2.png"
+ ],
+ "otherbulk": [
+  "images/9755481311_fd1c22eaf9_z.jpg",
+  "images/36.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/ShanYu.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mulan"
+ ]
+}

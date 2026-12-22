@@ -1,0 +1,27 @@
+{
+ "name": "Ed",
+ "picture": "images/9d78e38f2f211779a252af04ebd99d31__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World, Disneyland Paris, Disney On Ice",
+ "notes": "Ed, from Disney's The Lion King (1994), is the most eccentric and silent member of Scar’s hyena trio, alongside Shenzi and Banzai. Communicating entirely through laughter and facial expressions, Ed's chaotic energy and unpredictable behavior often steal the scene. While he appears less intelligent than his counterparts, his wild antics and loyalty to the group make him a memorable and humorous character in the film.",
+ "autographbulk": [
+  "images/Autographs/Ed_Var1.png"
+ ],
+ "otherbulk": [
+  "images/36.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Ed.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Lion King"
+ ]
+}

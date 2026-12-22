@@ -1,0 +1,34 @@
+{
+ "name": "Zoot",
+ "picture": "images/6451664761_f68eb9d2c4_o__3_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Walt Disney World",
+ "notes": "Zoot is the quiet and enigmatic saxophonist of the Electric Mayhem, the Muppets' legendary band. With his laid-back demeanor and ever-present sunglasses, he embodies the cool, jazz-loving musician archetype. Zoot speaks sparingly but delivers dry, understated humor when he does. His smooth saxophone solos and mellow personality make him a key figure in the band’s eclectic and energetic performances.",
+ "autographbulk": [
+  "images/Autographs/Zoot_Var1.png"
+ ],
+ "otherbulk": [
+  "images/80_178_1_med.jpeg",
+  "images/WDWHereComeMuppets-CharacterTraining08.jpg",
+  "images/Rock-n-Roller-Coaster-Starring-Aerosmith_Full_61888.webp",
+  "images/Wdw-dhs-rock-n-roller-coaster-muppets-signed-photo-scaled.jpg",
+  "images/62030_jzes.jpg",
+  "images/S-l1600_-_2026-10-23T135410.333.webp",
+  "images/773623938_1605847727795074_5730116207387823963_n-768x1024.jpg",
+  "images/Water-bottle.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Zoot.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Muppets"
+ ]
+}

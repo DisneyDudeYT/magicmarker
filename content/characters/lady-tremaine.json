@@ -1,0 +1,36 @@
+{
+ "name": "Lady Tremaine",
+ "picture": "images/Lady-tremaine-moonlight-magic-41-900x1200__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Lady Tremaine is the main antagonist in Disney's \"Cinderella,\" Cinderella's cruel stepmother. She mistreats Cinderella and favors her own daughters, driven by jealousy and a desire for power. Lady Tremaine embodies themes of cruelty and abuse of power, creating obstacles for Cinderella to overcome. As one of Disney's iconic villains, her portrayal highlights the triumph of goodness over adversity.",
+ "autographbulk": [
+  "images/Autographs/LadyTremaine_Var1.png",
+  "images/Autographs/LadyTremaine_Var2.png",
+  "images/Autographs/LadyTremaine_Var3.png"
+ ],
+ "otherbulk": [
+  "images/36.jpg",
+  "images/Unnamed2.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/LadyTremaine_VarFRENCH.png",
+   "caption": "Lady Tremaine's FRENCH SIGNATURE"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/LadyTremaine.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Cinderella"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "name": "Mrs Incredible",
+ "picture": "images/FqyClacacAAlltV__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Mrs. Incredible, also known as Helen Parr or Elastigirl, is a key character in Disney and Pixar’s The Incredibles (2004) and its sequel. A former superhero with the ability to stretch and reshape her body, Helen embraces a quieter life to protect her family. However, she steps back into action when her loved ones are in danger, showcasing her agility, resourcefulness, and determination. As a devoted mother and wife, Helen is the heart of her family, balancing heroism with parenting and proving that her flexibility extends far beyond her superpowers.",
+ "autographbulk": [
+  "images/Autographs/MrsIncredible_Var1.png",
+  "images/Autographs/MrsIncredible_Var2.png",
+  "images/Autographs/MrsIncredible_Var3.png",
+  "images/Autographs/Mr_MrsIncredible.png"
+ ],
+ "otherbulk": [
+  "images/F94f24a11122de4c72062d99bacadde0__1_.jpg",
+  "images/Cc7273a04e206dfc46b65d00a1c823ae.jpg",
+  "images/8e05169efa5f30ac5b56196381c247ff.jpg",
+  "images/476335496410-2.jpg",
+  "images/99073822_3479006318779663_5321766248441184256_n.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/MrsIncredible_ELASTIGIRLVar1.png",
+   "caption": "ELASTIGIRL VARIANT"
+  },
+  {
+   "picture": "images/Autographs/MrsIncredible_VarFRENCH.png",
+   "caption": "Mrs Incredible's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MrsIncredible.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Incredibles"
+ ]
+}

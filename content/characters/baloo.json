@@ -1,0 +1,37 @@
+{
+ "name": "Baloo",
+ "picture": "images/EDJd4DdWkAEVrVu__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Baloo is a beloved character from Disney's \"The Jungle Book\" (1967). A carefree and fun-loving bear, Baloo teaches Mowgli the \"Bare Necessities\" of life, emphasizing relaxation and living in the moment. Despite his easygoing nature, Baloo becomes fiercely protective of Mowgli and risks his own safety to ensure the boy’s well-being. With his big heart, playful antics, and unforgettable songs, Baloo represents the joy of friendship and finding happiness in the simple things.",
+ "autographbulk": [
+  "images/Autographs/Baloo_Var1.png",
+  "images/Autographs/Baloo_Var2.png",
+  "images/Autographs/Baloo_Var3.png",
+  "images/Autographs/Baloo_Var4.png",
+  "images/Autographs/Baloo_Var5.png",
+  "images/Autographs/Baloo_KingLouie_Var1.png"
+ ],
+ "otherbulk": [
+  "images/Moonlight-magic-autograph-cards-1024x563.jpg",
+  "images/897761705_10165275340075149_4697038875590883522_n.png",
+  "images/S-l1200__24_.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Baloo.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Jungle Book"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "name": "Robin Hood",
+ "picture": "images/D2aoVz5VAAEC7cH__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Robin Hood is the daring and charismatic hero of Disney’s \"Robin Hood\" (1973). A clever and skilled archer, Robin lives in the Sherwood Forest, where he champions the poor by outsmarting the greedy Prince John and his cronies. Alongside his loyal companion, Little John, Robin uses his wit and courage to steal from the rich and give to the needy, becoming a symbol of hope for the oppressed people of Nottingham. Despite his outlaw status, Robin is kind-hearted, romantic, and deeply committed to justice. His charm, bravery, and unwavering sense of right make him a beloved hero as he fights for freedom and love, especially for Maid Marian.",
+ "autographbulk": [
+  "images/Autographs/RobinHood_Var1.png",
+  "images/Autographs/RobinHood_Var2.png"
+ ],
+ "otherbulk": [
+  "images/8ccef7f8aa7f8f40732b84bc8ea39bfb.jpg",
+  "images/60cd1b2b73a4b6fa94592e1435d80274.jpg",
+  "images/30915_GGqg.jpg",
+  "images/Dhs-disney-animation-robin-hood-1024x768.jpg",
+  "images/HThBrITaQAAfETB.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/RobinHood_VarFRENCH.png",
+   "caption": "Robin Hood's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/RobinHood.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Robin Hood"
+ ]
+}

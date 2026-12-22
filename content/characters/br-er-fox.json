@@ -1,0 +1,42 @@
+{
+ "name": "Br'er Fox",
+ "picture": "images/13480610073_86c389fe50_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Br'er Fox is one of the main antagonists in Disney’s \"Song of the South\" (1946), based on the classic Uncle Remus stories. Cunning but often overly confident, Br'er Fox is always scheming elaborate plans to catch Br'er Rabbit, often teaming up with the dim-witted Br'er Bear. Despite his sly nature, his schemes frequently backfire due to Br'er Rabbit’s cleverness, leading to comical outcomes. Br'er Fox’s determination, paired with his fiery temper and quick thinking, makes him a persistent yet flawed villain. His lively antics and exaggerated personality add humor and excitement to the timeless tales of the Briar Patch.",
+ "autographbulk": [
+  "images/Autographs/BrerFox_Var1.png",
+  "images/Autographs/BrerFox_Var2.png",
+  "images/Autographs/BrerFox_Var3.png",
+  "images/Autographs/BrerFox_Var4.png",
+  "images/Autographs/BrerFox_Var5.png",
+  "images/Autographs/BrerFox_Var6.png"
+ ],
+ "otherbulk": [
+  "images/C61a94b74728cbf20b5c5bd0708a8651.jpg",
+  "images/05f1f2b6ee5e4221010ee5cbd4e1948e.jpg",
+  "images/36.jpg",
+  "images/Screenshot_2024-04-18_164446.png",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/BrerFox_VarFRENCH.png",
+   "caption": "Br'er Fox's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/BrerFox.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Song Of The South"
+ ]
+}

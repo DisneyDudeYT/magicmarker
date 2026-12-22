@@ -1,0 +1,46 @@
+{
+ "name": "Anna",
+ "picture": "images/07752658e2197954b63f40c6fe396de1__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Anna is the spirited and optimistic princess of Arendelle from Disney’s Frozen. Warm-hearted, energetic, and adventurous, she longs to reconnect with her older sister Elsa after years of separation. When Elsa’s ice powers accidentally plunge the kingdom into an eternal winter, Anna sets off on a daring journey to find her and restore summer to Arendelle. Along the way, she befriends the mountain man Kristoff, his reindeer Sven, and the cheerful snowman Olaf. Anna’s courage, determination, and unwavering love for her sister prove that true love can take many forms.",
+ "autographbulk": [
+  "images/Autographs/Anna_Var1.png",
+  "images/Autographs/Anna_Var4.png",
+  "images/Autographs/Anna_Var3.png",
+  "images/Autographs/Anna_Var2.png",
+  "images/Autographs/Anna_Var5.png",
+  "images/Autographs/Anna_Elsa.png",
+  "images/Autographs/Anna_Elsa_Var1.png",
+  "images/Autographs/Anna_Elsa_Var2.png"
+ ],
+ "otherbulk": [
+  "images/20140705-095547-35747414.jpg",
+  "images/Fc964e7c9f0851570c5da1d6b409b761.jpg",
+  "images/41_hPEC5sSL.jpg",
+  "images/S-l1200__28_.jpg",
+  "images/465068830578-2.jpg",
+  "images/683785896_18391118311088274_5996004796999135630_n.jpg",
+  "images/S-l1600_-_2026-11-02T143750.752.webp",
+  "images/64232_xXf3.jpg",
+  "images/62545_big.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/New_Project.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Anna.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Frozen"
+ ]
+}

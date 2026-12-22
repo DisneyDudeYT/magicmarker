@@ -1,0 +1,41 @@
+{
+ "name": "Pinocchio",
+ "picture": "images/S-l1200__5_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Pinocchio is the central character in Disney’s \"Pinocchio\" (1940). He is a wooden puppet brought to life by the Blue Fairy after his maker, Geppetto, wishes for a real boy. Curious and naïve, Pinocchio longs to become a real human boy but faces many challenges along the way due to his impulsive decisions. Guided by Jiminy Cricket, who serves as his conscience, Pinocchio must learn the values of honesty, bravery, and selflessness. His iconic feature, a nose that grows whenever he tells a lie, symbolizes the importance of truth. Pinocchio’s journey is one of self-discovery and transformation as he learns what it truly means to be human.",
+ "autographbulk": [
+  "images/Autographs/Pinocchio_Var1.png",
+  "images/Autographs/Pinocchio_Var2.png",
+  "images/Autographs/Pinocchio_Var3.png"
+ ],
+ "otherbulk": [
+  "images/067fedaed1b41edeed21ee9c23395528.jpg",
+  "images/B0011c91a545f01486eb6ef5a6d0d006.jpg",
+  "images/S-l1200__5_.webp",
+  "images/Screenshot_2026-11-14_125739.png",
+  "images/S-l1200__32_.jpg",
+  "images/50055_big.jpg",
+  "images/58691_big.jpg",
+  "images/66510_big.jpg",
+  "images/57645_big.jpg",
+  "images/S-l1200__24_.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HKTyZO-b0AAEukG.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Pinocchio.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Pinocchio"
+ ]
+}

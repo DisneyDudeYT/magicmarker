@@ -1,0 +1,27 @@
+{
+ "name": "Dr Hamsterviel",
+ "picture": "images/5869574688_2e6e562c07_b__1_.jpg",
+ "handsigns": "No",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Dr. Hamsterviel is a character in Disney's \"Lilo & Stitch\" franchise. He is the main antagonist in the spin-off series \"Lilo & Stitch: The Series.\" A diminutive, mouse-like alien, Hamsterviel is a former partner of Jumba Jookiba and seeks to use Jumba's experiments for his own evil purposes. Ambitious and ruthless, Hamsterviel frequently attempts to take control of the galaxy. Despite his small stature, he has a big ego and is known for his over-the-top villainy. His schemes are often foiled by Lilo, Stitch, and their friends.",
+ "autographbulk": [
+  "images/Autographs/DrHampsterviel_Var1.png"
+ ],
+ "otherbulk": [
+  "images/36.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/DrHampsterviel.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Lilo and Stitch"
+ ]
+}

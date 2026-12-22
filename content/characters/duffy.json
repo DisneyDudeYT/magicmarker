@@ -1,0 +1,41 @@
+{
+ "name": "Duffy",
+ "picture": "images/5309862298_aee38bed93_z__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Duffy the Disney Bear originated as a cuddly companion gifted to Mickey Mouse by Minnie Mouse. Quickly gaining popularity, Duffy became a beloved character in Disney parks. Known for his friendly demeanor and cuddly appearance, Duffy has captured the hearts of fans of all ages. His adventures and merchandise offerings have made him a cherished icon, adding warmth and charm to the Disney experience.",
+ "autographbulk": [
+  "images/Autographs/Duffy_Var1.png",
+  "images/Autographs/Duffy_Var2.png"
+ ],
+ "otherbulk": [
+  "images/9a719e7b430de8a74603583a4465e215.jpg",
+  "images/S-l1600__92___1_.png",
+  "images/E947b6072bfcc69b25d60d7b3b39fe61.jpg",
+  "images/525050570.jpg",
+  "images/L1jem9e10yl21.jpg",
+  "images/612485936_18373226602088274_2354529951382823234_n.jpg",
+  "images/607130800_18371788162088274_7832244584870796044_n.jpg",
+  "images/355_big.jpg",
+  "images/77031_kwMD.jpg",
+  "images/589147022_18547605712062253_880439884377167490_n.jpg",
+  "images/118011_PpEz.jpg",
+  "images/S-l1600_-_2026-12-12T124443.237.webp",
+  "images/S-l1200__24_.jpg",
+  "images/99073822_3479006318779663_5321766248441184256_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Duffy.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Duffy and Friends"
+ ]
+}

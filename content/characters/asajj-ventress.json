@@ -1,0 +1,28 @@
+{
+ "name": "Asajj Ventress",
+ "picture": "images/8927285257_99761251e6_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Asajj Ventress is a Dathomirian Nightsister introduced in Star Wars: The Clone Wars. Once a Jedi Padawan, she falls to the dark side after the death of her master. As Count Dooku’s apprentice, she serves the Separatists with her dual red lightsabers and formidable combat skills. Betrayed by Dooku, Ventress returns to her Nightsister clan and later becomes a bounty hunter. Her journey is one of survival, loss, and redemption, making her a complex and compelling figure in the \"Star Wars\" universe.",
+ "autographbulk": [
+  "images/Autographs/AsajjVentress_Var1.png",
+  "images/Autographs/AsajjVentress_Var2.png"
+ ],
+ "otherbulk": [
+  "images/5d25abaea81f20a249d5830961899b00.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/AsajjVentress.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

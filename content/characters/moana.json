@@ -1,0 +1,51 @@
+{
+ "name": "Moana",
+ "picture": "images/31101272595_3771333745_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Moana is the titular character from Disney's 2016 animated film \"Moana.\" She is a brave and adventurous Polynesian teenager who sets out on a daring journey across the ocean to save her island and her people. Guided by her strong sense of duty and connection to the sea, Moana embarks on a quest to find the demigod Maui and restore the heart of Te Fiti, which will bring life back to her homeland. Moana is known for her determination, independence, and deep love for her culture and heritage. Her character represents courage, self-discovery, and the importance of following one's own path.",
+ "autographbulk": [
+  "images/Autographs/Moana_Var1.png",
+  "images/Autographs/Moana_Var2.png",
+  "images/Autographs/Moana_Var3.png",
+  "images/Autographs/Moana_Var4.png",
+  "images/Autographs/Moana_Var5.png",
+  "images/Autographs/Moana_Var6.png",
+  "images/Autographs/Moana_Var7.png",
+  "images/Autographs/Moana_Var8.png"
+ ],
+ "otherbulk": [
+  "images/58330_big.jpg",
+  "images/59945_big.jpg",
+  "images/57017_big.jpg",
+  "images/517177177_24017330857930071_4604402576308341550_n.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/703676222_18587513188006067_3023582675179319409_n.jpg",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/MoanaAUTO.png",
+   "caption": "Moana's MAN SIGNATURE"
+  },
+  {
+   "picture": "images/Autographs/Moana_VarFRENCH.png",
+   "caption": "Moana's FRENCH SIGNATURE"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Moana.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Moana"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Timon",
+ "picture": "images/C9SYzlEU0AA6EwO__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Timon, from Disney's The Lion King (1994), is a witty and carefree meerkat known for his sharp humor and close friendship with Pumbaa. Together, they live by the philosophy of \"Hakuna Matata,\" meaning \"no worries.\" Timon provides comic relief throughout Simba's journey, but he also shows a loyal and brave side when he stands by Simba to reclaim the Pride Lands. His adventurous spirit and quick wit make him a beloved character who learns the value of responsibility and friendship.",
+ "autographbulk": [
+  "images/Autographs/Timon_Var1.png",
+  "images/Autographs/Timon_Var2.png",
+  "images/Autographs/Timon_Var3.png",
+  "images/Autographs/Timon_Var4.png",
+  "images/Autographs/Timon_Var5.png",
+  "images/Autographs/Timon_Var6.png",
+  "images/Autographs/Timon_Var7.png"
+ ],
+ "otherbulk": [
+  "images/Screenshot_2025-01-09_145901.png",
+  "images/New_Project__72_.png",
+  "images/7shdl-lkab_2_ae483e9a-6446-4cef-82c9-70b87a449161.jpg",
+  "images/S-l1200__24_.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Timon.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Lion King"
+ ]
+}

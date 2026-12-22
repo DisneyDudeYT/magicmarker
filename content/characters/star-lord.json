@@ -1,0 +1,29 @@
+{
+ "name": "Star-Lord",
+ "picture": "images/36504948266_fc0cdd3c38_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Star-Lord, also known as Peter Quill, is a character in the Marvel Cinematic Universe and Marvel Comics. He is the leader of the Guardians of the Galaxy. Abducted from Earth as a child, Quill becomes an intergalactic adventurer. He wields a pair of blasters and carries a Walkman with his beloved mixtape. Portrayed by Chris Pratt in the MCU, Star-Lord is known for his charm, wit, and roguish personality. Despite his sometimes reckless behavior, he has a strong sense of loyalty and heroism, often stepping up to protect the galaxy from various threats.",
+ "autographbulk": [
+  "images/Autographs/StarLord_Var1.png",
+  "images/Autographs/StarLord_Var2.png",
+  "images/Autographs/StarLord_Var3.png"
+ ],
+ "otherbulk": [
+  "images/09f8d546036a3900cce2b61626cf54ef.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/StarLord.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

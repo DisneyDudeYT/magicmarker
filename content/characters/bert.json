@@ -1,0 +1,31 @@
+{
+ "name": "Bert",
+ "picture": "images/29352649522_96fc88e348_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland",
+ "notes": "Bert is a character in Disney's \"Mary Poppins\" films. He's a jack-of-all-trades with a heart of gold, often seen as a chimney sweep but also working as a street artist and kite salesman. Bert serves as Mary Poppins' close friend and confidant, joining her on magical adventures with the Banks children. Known for his cheerful demeanor and catchy tunes, Bert adds warmth and whimsy to the story, embodying the spirit of camaraderie and creativity.",
+ "autographbulk": [
+  "images/Autographs/Bert_Var1.png",
+  "images/Autographs/Bert_Var2.png",
+  "images/Autographs/Bert_Var3.png",
+  "images/Autographs/Mary_Bert_Var1.png"
+ ],
+ "otherbulk": [
+  "images/540d9ac5eb0ca22b85fb390eabac9de6.jpg",
+  "images/B2faaca4c0ec7447fc9f76c3883c47f0.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Bert.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mary Poppins"
+ ]
+}

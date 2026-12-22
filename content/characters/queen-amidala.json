@@ -1,0 +1,25 @@
+{
+ "name": "Queen Amidala",
+ "picture": "images/18364069266_c454f48bc7_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Queen Amidala, also known as Padmé Amidala, is a key character in the \"Star Wars\" prequel trilogy, first introduced in \"The Phantom Menace\" (1999). She is the young and determined Queen of Naboo, known for her intelligence, leadership, and courage. Amidala plays a pivotal role in the political landscape of the galaxy, advocating for peace and opposing the rise of the Sith. After her reign as queen, she becomes a senator in the Galactic Republic, working to prevent the growing threat of the Empire. Her secret marriage to Anakin Skywalker, and the birth of their children, Luke and Leia, are crucial to the events of the saga. Amidala's strength and compassion make her a beloved figure in the galaxy's history.",
+ "autographbulk": [
+  "images/Autographs/QueenAmidala_Var1.png",
+  "images/Autographs/QueenAmidala_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/QueenAmidala.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

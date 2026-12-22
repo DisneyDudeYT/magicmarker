@@ -1,0 +1,25 @@
+{
+ "name": "Captain Marvel",
+ "picture": "images/703bdd9de85bbc4ce9ac02ba1c792fdd__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Captain Marvel, also known as Carol Danvers, is a superhero in the Marvel Cinematic Universe and Marvel Comics. She is a former U.S. Air Force pilot who gains superhuman abilities after being exposed to the energy of the Tesseract, transforming her into one of the most powerful heroes in the Marvel universe. Portrayed by Brie Larson in the MCU, Captain Marvel possesses super strength, flight, and the ability to project powerful energy blasts. As a key member of the Avengers, she is known for her determination, bravery, and strong sense of justice, playing a crucial role in protecting Earth and the galaxy from formidable threats.",
+ "autographbulk": [
+  "images/Autographs/CaptainMarvel_Var1.png",
+  "images/Autographs/CaptainMarvel_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/CaptainMarvel.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

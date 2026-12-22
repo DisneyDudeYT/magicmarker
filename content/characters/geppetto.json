@@ -1,0 +1,34 @@
+{
+ "name": "Geppetto",
+ "picture": "images/EdhyYGzXgAUo1DJ__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Geppetto is a kind-hearted woodcarver and Pinocchio's creator in Disney’s \"Pinocchio\" (1940). He is portrayed as a loving, gentle, and somewhat lonely man who longs for a child of his own. When the Blue Fairy brings Pinocchio to life, Geppetto is overjoyed and treats him as his own son, despite Pinocchio being a wooden puppet. Geppetto’s deep love and care for Pinocchio drive him to embark on a dangerous journey to rescue his son when Pinocchio gets into trouble. His character represents the ideals of unconditional love, fatherly devotion, and the dream of family.",
+ "autographbulk": [
+  "images/Autographs/Geppetto_Var1.png",
+  "images/Autographs/Geppetto_Var2.png",
+  "images/Autographs/Geppetto_Var3.png",
+  "images/Autographs/Geppetto_Var4.png"
+ ],
+ "otherbulk": [
+  "images/067fedaed1b41edeed21ee9c23395528.jpg",
+  "images/B0011c91a545f01486eb6ef5a6d0d006.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HKTyZO-b0AAEukG.jpg",
+  "images/1_949b69fa0282ef8b7471826257a52c7d__3_.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Geppetto.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Pinocchio"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "name": "Meeko",
+ "picture": "images/51635250403_842d98dabb_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+ "notes": "Meeko is Pocahontas' mischievous and playful raccoon companion in Disney’s \"Pocahontas\" (1995). Known for his curiosity and love of food, especially biscuits, Meeko often provides comic relief throughout the film with his antics. Though he doesn’t speak, his expressive behavior and clever tricks make him a lovable character. Meeko is loyal to Pocahontas and often gets involved in her adventures, whether he's helping her or getting into trouble. His friendship with Flit, the hummingbird, adds an amusing dynamic, as they frequently bicker. Meeko’s playful nature and unwavering loyalty make him an endearing and important part of Pocahontas' journey.",
+ "autographbulk": [
+  "images/Autographs/Meeko_Var1.png",
+  "images/Autographs/Meeko_Var2.png",
+  "images/Autographs/Meeko_Var3.png",
+  "images/Autographs/Meeko_Var4.png"
+ ],
+ "otherbulk": [
+  "images/B69f0683cd459c8c294d1c4c72a3e999.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Meeko.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Pocahontas"
+ ]
+}

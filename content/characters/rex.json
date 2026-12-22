@@ -1,0 +1,32 @@
+{
+ "name": "Rex",
+ "picture": "images/GIVvSssWEAAZCiT__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Rex is a green, plastic Tyrannosaurus rex toy from the Toy Story franchise. Despite being a fearsome dinosaur in appearance, Rex is very anxious and often doubts his own strength. He is one of Andy's toys and is part of the core group of characters that includes Woody, Buzz, and the others. Rex has a childlike personality, and he is often seen struggling with his self-esteem, especially when comparing himself to other, more confident toys. He is particularly scared of the idea of being replaced or forgotten. Despite his fears, Rex is loyal, friendly, and always willing to help his friends when needed.",
+ "autographbulk": [
+  "images/Autographs/Rex_Var1.png"
+ ],
+ "otherbulk": [
+  "images/PDAS_Card2.png",
+  "images/JollywoodRexCard.jpg",
+  "images/897761705_10165275340075149_4697038875590883522_n.png",
+  "images/23d6878375824f388159d1b878fedb52.jpg",
+  "images/GjZBFJYbQAAKpJM.jpg",
+  "images/Mug-Warmer-Toy-Story-Large-1024x492.webp"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Rex.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Toy Story"
+ ]
+}

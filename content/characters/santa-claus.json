@@ -1,0 +1,25 @@
+{
+ "name": "Santa Claus",
+ "picture": "images/Santa-Disney-World-2020-Featured-Wang__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Santa Claus is the beloved Christmas character who appears at Disney Parks during the holiday season. Recognisable by his traditional red suit, white beard, and warm smile, he welcomes guests for festive meet-and-greet opportunities and photographs. Inspired by the legendary gift-giver, Santa brings the spirit of Christmas to the parks, sharing cheerful greetings and seasonal magic with visitors of all ages. His appearances are often part of special holiday entertainment and celebrations, making him a familiar highlight of Disney’s Christmas festivities.",
+ "autographbulk": [
+  "images/Autographs/SantaClaus_Var1.png",
+  "images/Autographs/SantaClaus_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/SantaClaus.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Holiday"
+ ]
+}

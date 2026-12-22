@@ -1,0 +1,38 @@
+{
+ "name": "Happy",
+ "picture": "images/15105119975_9a2e9b2ee8_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney On Ice",
+ "notes": "Happy is one of the seven dwarfs in Disney’s \"Snow White and the Seven Dwarfs\" (1937), known for his cheerful and upbeat personality. Always smiling and spreading positivity, Happy serves as the group’s optimist, bringing joy to even the most mundane tasks. With his hearty laugh and warm demeanor, he easily lifts the spirits of his fellow dwarfs and Snow White. Happy’s love of life and good-natured humor make him a vital part of the group, balancing out their contrasting personalities. His infectious enthusiasm and kind-heartedness ensure he leaves a lasting impression on everyone he meets.",
+ "autographbulk": [
+  "images/Autographs/Happy_Var1.png",
+  "images/Autographs/Happy_Var2.png"
+ ],
+ "otherbulk": [
+  "images/Where-to-find-the-characters-at-mickey-not-so-scary-halloween-party-39-450x600.jpg.webp",
+  "images/New_Project_-_2026-09-17T083116.972.png",
+  "images/10414529985_89dbc30765_o.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/1_949b69fa0282ef8b7471826257a52c7d__1_.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Happy_VarFRENCH.png",
+   "caption": "Happy's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Happy.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Snow White and The Seven Dwarfs"
+ ]
+}

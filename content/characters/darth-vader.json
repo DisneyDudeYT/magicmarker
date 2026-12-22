@@ -1,0 +1,30 @@
+{
+ "name": "Darth Vader",
+ "picture": "images/FyDRC8eWIAAz5M5.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Darth Vader is a central figure in the \"Star Wars\" saga, first introduced in \"A New Hope\" (1977). Once known as Anakin Skywalker, he becomes a Sith Lord after turning to the dark side, serving the Empire under Emperor Palpatine. Known for his imposing presence and mastery of the Force, Vader is a feared villain throughout the galaxy. Over time, he struggles with his past and ultimately redeems himself, sacrificing his life to save his son, Luke Skywalker, and destroy the Emperor. His story is one of tragedy, redemption, and the battle between light and dark.",
+ "autographbulk": [
+  "images/Autographs/DarthVader_Var1.png",
+  "images/Autographs/DarthVader_Var2.png",
+  "images/Autographs/DarthVader_Var3.png",
+  "images/Autographs/DarthVader_Var4.png"
+ ],
+ "otherbulk": [
+  "images/5d25abaea81f20a249d5830961899b00.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/DarthVader.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "name": "Gamora",
+ "picture": "images/175edf7f1bf7497e77dff5cace60483c__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Gamora is a character in the Marvel Cinematic Universe and Marvel Comics. She is a skilled assassin and the adopted daughter of the intergalactic warlord Thanos. Trained from childhood to be a deadly weapon, Gamora eventually rebels against Thanos and joins the Guardians of the Galaxy. Portrayed by Zoe Saldana in the MCU, Gamora is known for her strength, agility, and complex moral journey. She struggles with her past and seeks redemption while forming deep bonds with her fellow Guardians. Gamora's character embodies themes of redemption, sacrifice, and the search for identity.",
+ "autographbulk": [
+  "images/Autographs/Gamora_Var1.png",
+  "images/Autographs/Gamora_Var2.png"
+ ],
+ "otherbulk": [
+  "images/09f8d546036a3900cce2b61626cf54ef.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Gamora.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

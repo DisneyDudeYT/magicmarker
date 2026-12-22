@@ -1,0 +1,24 @@
+{
+ "name": "Red Guardian",
+ "picture": "images/495306184_18384226726142335_8603491460084483820_n__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort",
+ "notes": "Red Guardian, also known as Alexei Shostakov, is a super-soldier and former Russian hero who returns in Thunderbolts. Once the USSR’s answer to Captain America, Alexei is strong, patriotic, and a little past his prime—but he's eager to prove he's still a hero. Often brash and comedic, he brings heart and muscle to the Thunderbolts team, despite clashing personalities. His bond with Yelena Belova gives him added depth, showing a more protective, fatherly side beneath his rough exterior. In Thunderbolts, Red Guardian aims to redeem his legacy and find his place in a world that's moved on from Cold War heroes.",
+ "autographbulk": [
+  "images/Autographs/RedGuardian_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/RedGuardian.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

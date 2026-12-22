@@ -1,0 +1,26 @@
+{
+ "name": "Luisa",
+ "picture": "images/GWaBu8WW8AARhPT.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Disney On Ice",
+ "notes": "Luisa Madrigal is a character from Disney's \"Encanto.\" She is the middle sister in the Madrigal family, known for her superhuman strength. Despite her powerful abilities, Luisa is gentle, caring, and deeply responsible, often taking on the burdens of the family and the community without complaint. Her song \"Surface Pressure\" reveals the stress she feels from the expectations placed on her, showcasing her vulnerability beneath her tough exterior. Luisa’s character represents the theme of carrying heavy burdens and the importance of recognizing and addressing personal pressures.",
+ "autographbulk": [
+  "images/Autographs/Luisa_Var1.png",
+  "images/Autographs/Luisa_Var2.png",
+  "images/Autographs/Luisa_Var3.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Luisa.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Encanto"
+ ]
+}

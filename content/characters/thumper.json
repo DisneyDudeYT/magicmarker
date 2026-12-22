@@ -1,0 +1,32 @@
+{
+ "name": "Thumper",
+ "picture": "images/6ca2f49147682cdffe11ab3e092f9ac3__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Thumper is a beloved character from Disney's \"Bambi,\" a young rabbit known for his playful personality and habit of thumping his foot. He befriends Bambi and offers him guidance as they navigate the challenges of the forest. Thumper's endearing antics make him a fan favorite, and his friendship with Bambi is central to the story, highlighting themes of loyalty and camaraderie.",
+ "autographbulk": [
+  "images/Autographs/Thumper_Var1.png",
+  "images/Autographs/Thumper_Var2.png",
+  "images/Autographs/Thumper_Var3.png"
+ ],
+ "otherbulk": [
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Thumper.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Bambi"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "name": "Kida",
+ "picture": "images/9087293432_3e93c7614b_b__2_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "Kida is a key character in Disneys \"Atlantis: The Lost Empire.\" As the daughter of the Atlantean King, she becomes pivotal when Milo and his team discover the lost city. Wise and connected to Atlantis's history, Kida forms a bond with Milo as they explore together. Throughout the film, Kida's growth involves discovering her city's past and becoming a symbol of hope. Her portrayal as a strong leader resonates with audiences, making her a beloved character in the story.",
+ "autographbulk": [
+  "images/Autographs/Kida_Var1.png",
+  "images/Autographs/Kida_Var2.png",
+  "images/Autographs/Kida_Var3.png"
+ ],
+ "otherbulk": [
+  "images/814222769_18620732179046384_3739294559026559314_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Kida.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Atlantis The Lost Empire"
+ ]
+}

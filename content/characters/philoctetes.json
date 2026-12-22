@@ -1,0 +1,24 @@
+{
+ "name": "Philoctetes",
+ "picture": "images/8429305682_cc374d550f_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+ "notes": "Philoctetes, commonly known as Phil, is a satyr and legendary trainer of heroes from Disney’s Hercules. Having spent years training aspiring heroes, he dreams of mentoring someone who will finally achieve true greatness and restore his reputation. Gruff, stubborn, and short-tempered, Phil often hides his caring nature behind sarcasm and tough lessons. When he meets Hercules, he initially doubts the young demigod’s potential but eventually agrees to train him, teaching him the skills and discipline needed to become a hero. Despite his demanding approach, Phil becomes a loyal mentor and father figure to Hercules, supporting him throughout his journey.",
+ "autographbulk": [
+  "images/Autographs/Hercules_Phil.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Phil.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Hercules"
+ ]
+}

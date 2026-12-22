@@ -1,0 +1,24 @@
+{
+ "name": "Paploo",
+ "picture": "images/9503025681_92f55c58d8_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Paploo is an adventurous and daring Ewok from the forest moon of Endor in the Star Wars universe. Known for his mischievous streak, he demonstrates his bravery during the Battle of Endor by stealing an Imperial speeder bike to create a diversion, helping the Rebels infiltrate the shield generator. Paploo’s quick thinking and willingness to take risks reflect his resourcefulness and loyalty to his tribe and allies. His actions play a crucial part in the Rebels’ success, showcasing the important role of the Ewoks in the fight against the Empire.",
+ "autographbulk": [
+  "images/Autographs/Chewbacca_Paploo.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Paploo.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

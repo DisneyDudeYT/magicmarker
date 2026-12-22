@@ -1,0 +1,25 @@
+{
+ "name": "The Victorians",
+ "picture": "images/14004741672_9e02fc51f8_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Paris",
+ "notes": "The Victorians greet guests after the Main Street Welcome Show, which operates seasonally at Disneyland Paris. You can meet the likes of Wilbur, Mary Jane, Horace and Doris, and all their friends!",
+ "autographbulk": [
+  "images/Autographs/TheVictorians_Var1.png",
+  "images/Autographs/TheVictorians_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Mickey-Question.webp",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Disney Parks"
+ ]
+}

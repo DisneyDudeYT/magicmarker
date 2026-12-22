@@ -1,0 +1,25 @@
+{
+ "name": "Indiana Jones",
+ "picture": "images/Photos-video-indiana-jones-now-appearing-in-advent__2_.jpeg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort",
+ "notes": "Indiana Jones is a fictional archaeologist created by George Lucas and portrayed by Harrison Ford. He's the main protagonist of the \"Indiana Jones\" franchise, known for his fedora, bullwhip, and leather jacket. Jones travels the world in search of ancient artifacts, facing off against villains and navigating treacherous traps. He's a swashbuckling hero with a sharp wit, deep knowledge of history, and strong moral compass, making him an iconic figure in popular culture.",
+ "autographbulk": [
+  "images/Autographs/IndianaJones_Var1.png",
+  "images/Autographs/IndianaJones_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/IndianaJones.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Indiana Jones"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "name": "Joy",
+ "picture": "images/27298903092_43ce068dd4_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Joy is one of the five main emotions inside Riley’s mind in Disney-Pixar’s \"Inside Out\". Representing happiness, she is energetic, optimistic, and constantly tries to keep Riley smiling. As the leader of Headquarters, Joy works alongside the other emotions to guide Riley through everyday experiences and challenges. Although she initially believes that happiness is the most important emotion, her adventures with Sadness teach her that all emotions have an important role in shaping Riley’s memories and personality.",
+ "autographbulk": [
+  "images/Autographs/Joy_Var1.png",
+  "images/Autographs/Joy_Var2.png",
+  "images/Autographs/Joy_Var3.png",
+  "images/Autographs/Joy_Sadness_Var1.png"
+ ],
+ "otherbulk": [
+  "images/90800_pWUx.jpg",
+  "images/99073822_3479006318779663_5321766248441184256_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Joy.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Inside Out"
+ ]
+}

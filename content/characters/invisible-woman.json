@@ -1,0 +1,25 @@
+{
+ "name": "Invisible Woman",
+ "picture": "images/521835647_18099872497584335_1461736720929549955_n__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Hong Kong Disneyland",
+ "notes": "The Invisible Woman, also known as Sue Storm, is a founding member of the Fantastic Four. Gifted with the power to turn invisible and create powerful force fields, she is both graceful and fiercely protective. As the emotional core of the team, Sue balances strength and compassion, often acting as a leader and mediator. Her intelligence and courage make her a vital hero, always ready to stand up for what's right while caring deeply for her family and friends.",
+ "autographbulk": [
+  "images/Autographs/InvisibleWoman_MisterFantastic_Var1.png",
+  "images/Autographs/InvisibleWoman_MisterFantastic_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/InvisibleWoman.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

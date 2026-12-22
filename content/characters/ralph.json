@@ -1,0 +1,33 @@
+{
+ "name": "Ralph",
+ "picture": "images/45943208634_1f82a35ecb_b__1_.jpg",
+ "handsigns": "No",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Hong Kong Disneyland, Shanghai Disneyland",
+ "notes": "Ralph, also known as Wreck-It Ralph, is the main character in Disney's Wreck-It Ralph and its sequel Ralph Breaks the Internet. He is the villain in a classic arcade game called Fix-It Felix Jr., where he wrecks a building while Felix, the hero, repairs it. However, Ralph is tired of being the bad guy and yearns to be recognized as a hero. In his quest for validation, he embarks on an adventure across various video game worlds. Throughout his journey, Ralph learns valuable lessons about friendship, self-worth, and the importance of accepting who he is. His heart is kind, and despite his appearance as a big, intimidating character, Ralph is a lovable, misunderstood figure.",
+ "autographbulk": [
+  "images/Autographs/Ralph_Vanellope_Var1.png"
+ ],
+ "otherbulk": [
+  "images/IMG_0513.jpg",
+  "images/468550990_10160809419828325_5388667988060103529_n.jpg",
+  "images/801582324_18366848914209822_8196463155315533565_n.jpg",
+  "images/703085355_18108828166929573_2719413387265170074_n.jpg",
+  "images/S-l1200__24_.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Ralph.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Wreck It Ralph"
+ ]
+}

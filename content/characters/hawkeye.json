@@ -1,0 +1,24 @@
+{
+ "name": "Hawkeye",
+ "picture": "images/35626305040_f442a790cf_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Disney Cruise Line",
+ "notes": "Hawkeye, also known as Clint Barton, is a superhero in the Marvel Cinematic Universe and Marvel Comics. He is a master archer and skilled combatant, known for his exceptional accuracy with a bow and arrow. A former S.H.I.E.L.D. agent, Hawkeye becomes a key member of the Avengers. Portrayed by Jeremy Renner in the MCU, his character is valued for his loyalty, tactical skills, and determination, often serving as the grounded, human element within the superhero team.",
+ "autographbulk": [
+  "images/Autographs/Hawkeye_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Hawkeye.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

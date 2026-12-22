@@ -1,0 +1,24 @@
+{
+ "name": "Shaak Ti",
+ "picture": "images/8926891309_fc15dfac3d_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Shaak Ti is a wise and graceful Togruta Jedi Master in the Star Wars universe, recognized for her dedication to peace and her strong connection to the Force. With her striking red skin, white facial markings, and long montrals, she is a symbol of serenity and resolve. As a member of the Jedi Council, Shaak Ti plays a significant role during the Clone Wars, overseeing the training of clone troopers on Kamino and participating in critical battles. Her calm demeanor and exceptional combat skills with a blue lightsaber make her a respected and influential figure within the Jedi Order.",
+ "autographbulk": [
+  "images/Autographs/ShaakTi_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/ShaakTi.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "name": "Dr Teeth",
+ "picture": "images/ON_LOCATION_promot_shot2.JPG",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Walt Disney World",
+ "notes": "Dr. Teeth is the flashy and charismatic leader of the Electric Mayhem, the Muppets' iconic house band. Known for his gold tooth, flamboyant outfits, and smooth-talking charm, he is both a talented keyboardist and a natural showman. With his funky style and laid-back attitude, Dr. Teeth keeps the band grooving while maintaining a close bond with his eclectic bandmates. His love of music and good vibes make him a standout personality in the Muppet ensemble.",
+ "autographbulk": [
+  "images/Autographs/DrTeeth_Var1.png",
+  "images/Autographs/DrTeeth_Var2.png"
+ ],
+ "otherbulk": [
+  "images/80_178_1_med.jpeg",
+  "images/WDWHereComeMuppets-CharacterTraining08.jpg",
+  "images/Rock-n-Roller-Coaster-Starring-Aerosmith_Full_61888.webp",
+  "images/Wdw-dhs-rock-n-roller-coaster-muppets-signed-photo-scaled.jpg",
+  "images/62029_bZBe.jpg",
+  "images/S-l1600_-_2026-10-23T135410.333.webp",
+  "images/773623938_1605847727795074_5730116207387823963_n-768x1024.jpg",
+  "images/Water-bottle.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/DrTeeth.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Muppets"
+ ]
+}

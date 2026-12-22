@@ -1,0 +1,31 @@
+{
+ "name": "Pumpkin People",
+ "picture": "images/10647351793_98d7c09bb4_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Paris",
+ "notes": "Pumpkin People are original seasonal characters created for Disneyland Paris, appearing during the Halloween season. Inspired by autumn harvests and Halloween festivities, they come in a variety of designs and personalities, including Pumpkin Men, Pumpkin Girls, Pumpkin Boys, and Pumpkin Ladies. They have appeared in character meet-and-greets, parades, and seasonal entertainment, becoming a distinctive part of the resort’s Halloween celebrations.",
+ "autographbulk": [
+  "images/Autographs/PumpkinBoy.png",
+  "images/Autographs/PumpkinCop.png",
+  "images/Autographs/PumpkinDoc.png",
+  "images/Autographs/PumpkinGirl.png",
+  "images/Autographs/PumpkinLady.png",
+  "images/Autographs/PumpkinMan.png",
+  "images/Autographs/PumpkinMan_Var1.png",
+  "images/Autographs/PumpkinMum.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Mickey-Question.webp",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Holiday"
+ ]
+}

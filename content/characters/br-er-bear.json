@@ -1,0 +1,39 @@
+{
+ "name": "Br'er Bear",
+ "picture": "images/11877081834_5a91b73861_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Br'er Bear is the bumbling and gullible sidekick to Br'er Fox in Disney’s \"Song of the South\" (1946), based on the Uncle Remus stories. Known for his towering size and brute strength, Br'er Bear often relies on physical power rather than cleverness, making him an easy target for Br'er Rabbit’s tricks. While he tries to assist Br'er Fox in capturing Br'er Rabbit, his lack of intelligence and simple-minded nature usually leads to comedic blunders. Despite his role as an antagonist, Br'er Bear’s humorous missteps and laid-back demeanor make him an endearing and memorable character in the Briar Patch tales.",
+ "autographbulk": [
+  "images/Autographs/BrerBear_Var1.png",
+  "images/Autographs/BrerBear_Var2.png",
+  "images/Autographs/BrerBear_Var3.png"
+ ],
+ "otherbulk": [
+  "images/C61a94b74728cbf20b5c5bd0708a8651.jpg",
+  "images/05f1f2b6ee5e4221010ee5cbd4e1948e.jpg",
+  "images/36.jpg",
+  "images/Screenshot_2024-04-18_164446.png",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/BrerBear_VarFRENCH.png",
+   "caption": "Br'er Bear's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/BrerBear.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Song Of The South"
+ ]
+}

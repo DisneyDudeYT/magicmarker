@@ -1,0 +1,34 @@
+{
+ "name": "Jungle Monkey",
+ "picture": "images/Ek-J7TSUYAACuEu__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "The jungle monkeys in Disney's The Jungle Book (1967) are mischievous and playful creatures that live under the rule of King Louie in the abandoned ruins. They are chaotic and energetic, often seen swinging through the jungle and causing trouble. The monkeys kidnap Mowgli, bringing him to King Louie in hopes of learning the secret of fire. Their antics add humor and excitement to the story, showcasing their wild and unpredictable nature.",
+ "autographbulk": [
+  "images/Autographs/Monkey_Var2.png",
+  "images/Autographs/Monkey_Var1.png"
+ ],
+ "otherbulk": [
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Monkey_VarFRENCH.png",
+   "caption": "Jungle Monkey's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Monkey.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Jungle Book"
+ ]
+}

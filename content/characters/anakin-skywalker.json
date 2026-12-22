@@ -1,0 +1,24 @@
+{
+ "name": "Anakin Skywalker",
+ "picture": "images/30798815171_ddb2a5043f_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Anakin Skywalker is a central character in the \"Star Wars\" saga, first introduced in \"The Phantom Menace\" (1999). A skilled podracer and Force-sensitive child, Anakin is discovered by Jedi Master Qui-Gon Jinn, who believes him to be the Chosen One destined to bring balance to the Force. Over time, Anakin becomes a Jedi Knight and a hero of the Clone Wars, though his fear of losing loved ones and a desire for power lead him to fall to the dark side, becoming Darth Vader. His journey from hero to villain, and ultimately to redemption, is one of the most tragic and pivotal arcs in the \"Star Wars\" saga.",
+ "autographbulk": [
+  "images/Autographs/Anakin_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Anakin.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "name": "Scooter",
+ "picture": "images/Mickey-Question.webp",
+ "handsigns": "Unknown",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Unknown",
+ "notes": "Scooter is the hardworking and dependable backstage manager of the Muppets, best known for his role on The Muppet Show. As the nephew of the theater owner, J.P. Grosse, he often helps organize performances, coordinate acts, and keep the chaotic production running smoothly. Polite, enthusiastic, and eager to please, Scooter frequently finds himself caught between Kermit’s demands and the unpredictable antics of the other Muppets. Despite occasionally being overlooked, he is resourceful, loyal, and dedicated to the show. His signature orange hair, glasses, and friendly personality make him a memorable member of the Muppet ensemble.",
+ "otherbulk": [
+  "images/S-l1600_-_2026-10-23T135410.333.webp",
+  "images/773623938_1605847727795074_5730116207387823963_n-768x1024.jpg",
+  "images/The-Muppets-Studio-Signature-Merch-Collection-10-1024x1024.webp",
+  "images/774594405_18627024637021573_7725036701284240453_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Scooter.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Muppets"
+ ]
+}

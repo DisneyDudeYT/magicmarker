@@ -1,0 +1,36 @@
+{
+ "name": "Flynn Rider",
+ "picture": "images/GgUnTHwbsAAsD_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Flynn Rider, whose real name is Eugene Fitzherbert, is the charming and witty male lead from Disney’s \"Tangled\" (2010). A roguish thief with a knack for finding trouble, Flynn initially helps Rapunzel escape her tower for his own selfish motives. Over time, his adventurous spirit and sharp humor are softened by Rapunzel’s kindness and innocence. As their bond grows, Flynn discovers his true self, leaving his life of crime behind to embrace love and loyalty. His journey is one of transformation, proving that even a self-proclaimed scoundrel can become a hero.",
+ "autographbulk": [
+  "images/Autographs/FlynnRider_Var1.png",
+  "images/Autographs/FlynnRider_Var2.png",
+  "images/Autographs/FlynnRider_Var3.png"
+ ],
+ "otherbulk": [
+  "images/F1a50767a8f53beca4126ba462f51141.jpg",
+  "images/4bd28f9e1fab331d5274de61b34c363b.jpg",
+  "images/B0272b17e679f5efa5e096093ebc27b1.jpg",
+  "images/7b33ce7889a272ea26a76c2d76e74631.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/FlynnRider.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Tangled"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "name": "John Darling",
+ "picture": "images/5842721183_7a7beab85e_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Disneyland Paris, Disney On Ice",
+ "notes": "John Darling is one of the Darling children in Disney’s \"Peter Pan\" (1953). As the middle child and eldest son, John is intellectual, practical, and polite, often acting as a voice of reason among his siblings. He wears glasses and carries an umbrella, which adds to his mature, studious appearance. John is fascinated by adventure and looks up to Peter Pan, eagerly joining the journey to Neverland. Once there, he takes on a leadership role among the Lost Boys, organizing their activities with a sense of order and logic. Throughout his adventure, John learns to balance his curiosity and bravery with responsibility.",
+ "autographbulk": [
+  "images/Autographs/JohnDarling_Var1.png",
+  "images/Autographs/JohnDarling_Var2.png",
+  "images/Autographs/John_Michael.png"
+ ],
+ "otherbulk": [
+  "images/Disneyland-peter-pan-collection-carved-trunk-mug.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/JohnDarling.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Peter Pan"
+ ]
+}

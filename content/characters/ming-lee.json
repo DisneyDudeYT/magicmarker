@@ -1,0 +1,27 @@
+{
+ "name": "Ming Lee",
+ "picture": "images/1aafb4b49eaf291ccaa3b45b47abac92__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort",
+ "notes": "Ming Lee is Meilin Lee's protective and traditional mother in Turning Red. Poised and meticulous, Ming is deeply involved in her daughter's life, sometimes to an overbearing degree. She values family honor and adherence to tradition, which often leads to clashes with Mei as she navigates adolescence. Ming’s love for Mei is unwavering, but her high expectations create tension. Her own hidden struggles, including the ability to transform into a colossal red panda during moments of intense emotion, reveal a more vulnerable side. Ming’s journey highlights the importance of understanding, balance, and letting go as a parent.",
+ "autographbulk": [
+  "images/Autographs/MingLee_Var1.png",
+  "images/Autographs/MingLee_Var2.png",
+  "images/Autographs/MingLee_Var3.png",
+  "images/Autographs/MingLee_Var4.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MingLee.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Turning Red"
+ ]
+}

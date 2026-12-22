@@ -1,0 +1,29 @@
+{
+ "name": "Stormtrooper",
+ "picture": "images/26494555424_69a6f87da2_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Stormtroopers are the elite soldiers of the Galactic Empire, first appearing in \"A New Hope\" (1977). Clad in white armor, they serve as the foot soldiers enforcing the Empire’s rule across the galaxy. Known for their lack of individual identity and precision, stormtroopers are trained to carry out orders without question, often under the leadership of Darth Vader or other Imperial officers. Despite their intimidating appearance, their poor aim and numerous defeats make them a symbol of the Empire's rigidity. They play a key role in the galactic conflict, but many stormtroopers question their allegiance.",
+ "autographbulk": [
+  "images/Autographs/Stormtrooper_Var1.png",
+  "images/Autographs/Stormtrooper_Var2.png",
+  "images/Autographs/Stormtrooper_Var3.png"
+ ],
+ "otherbulk": [
+  "images/5d25abaea81f20a249d5830961899b00.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Stormtrooper.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

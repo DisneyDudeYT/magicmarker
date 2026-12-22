@@ -1,0 +1,36 @@
+{
+ "name": "Jafar",
+ "picture": "images/4574513789_caa5336f04_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Jafar is the cunning antagonist in Disney's \"Aladdin,\" driven by his thirst for power. As the royal vizier of Agrabah, he manipulates others, including Princess Jasmine, to achieve his nefarious goals. With his hypnotic snake staff and dark magic, Jafar presents a formidable challenge to Aladdin and his friends. Voiced by Jonathan Freeman, Jafar's sinister presence and malevolent schemes make him a memorable Disney villain.",
+ "autographbulk": [
+  "images/Autographs/Jafar_Var1.png",
+  "images/Autographs/Jafar_Var2.png",
+  "images/Autographs/Jafar_Var3.png",
+  "images/Autographs/Jafar_Var4.png",
+  "images/Autographs/Jafar_Var6.png",
+  "images/Autographs/Jafar_Var5.png"
+ ],
+ "otherbulk": [
+  "images/9755481311_fd1c22eaf9_z.jpg",
+  "images/36.jpg",
+  "images/S-l1200__24_.jpg",
+  "images/702829972_18108828226929573_3159872489700176956_n.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Jafar.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Aladdin"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "Don Karnage",
+ "picture": "images/D1HqQXwU8AAoylW__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disney On Ice",
+ "notes": "Don Karnage is the flamboyant and cunning air pirate from Disney's \"TaleSpin\" (1990). As the self-proclaimed leader of the notorious pirate crew, he commands the massive airship Iron Vulture and leads daring raids across the skies. Karnage is known for his theatrical personality, exaggerated accent, and humorous malapropisms. Despite his bravado, his plans often fail due to his own arrogance or the cleverness of Baloo and his friends. A mix of menace and comedy, Don Karnage remains a standout antagonist in the series.",
+ "autographbulk": [
+  "images/Autographs/DonKarnage_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/DonKarnage.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "TaleSpin"
+ ]
+}

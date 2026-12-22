@@ -1,0 +1,30 @@
+{
+ "name": "Periwinkle",
+ "picture": "images/66e7f83925475c10a344b29d078ba095__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Periwinkle is a Frost Fairy introduced in Disney's Secret of the Wings. She is Tinker Bell's twin sister, born from the same baby's laugh. Periwinkle lives in the Winter Woods, a frosty and magical part of Pixie Hollow. Her abilities allow her to create ice and frost, and she thrives in cold environments. Curious and adventurous, Periwinkle shares Tinker Bell's inventive and spirited personality. However, her world is different from Tink's, as frost fairies cannot survive warm climates. Periwinkle values creativity, family, and connection, forming a close bond with Tinker Bell after discovering their unique sisterhood. Her love for winter and icy beauty is a central part of her character.",
+ "autographbulk": [
+  "images/Autographs/Periwinkle_Var1.png",
+  "images/Autographs/Periwinkle_Var2.png",
+  "images/Autographs/Periwinkle_Var3.png"
+ ],
+ "otherbulk": [
+  "images/Dsc01255.jpg",
+  "images/51ac4098c4e8607514a7184940adc16b.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Periwinkle.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Tinkerbell"
+ ]
+}

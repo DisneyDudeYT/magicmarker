@@ -1,0 +1,38 @@
+{
+ "name": "Olaf",
+ "picture": "images/DLP-Olaf-773x1024__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Olaf is a cheerful and lovable snowman brought to life by Elsa’s magical ice powers in Disney’s Frozen. Originally created during a childhood snowman-building game between Elsa and Anna, he represents their happy memories together. With his optimistic personality, playful humour, and fascination with the world around him, Olaf dreams of experiencing summer despite being made entirely of snow. He quickly becomes one of Anna’s closest companions during her journey to find Elsa and is known for his innocent outlook, warm-hearted nature, and unwavering belief in the importance of love and friendship.",
+ "autographbulk": [
+  "images/Autographs/Olaf_Var5.png",
+  "images/Autographs/Olaf_Var1.png",
+  "images/Autographs/Olaf_Var2.png",
+  "images/Autographs/Olaf_Var4.png"
+ ],
+ "otherbulk": [
+  "images/20140705-095547-35747414.jpg",
+  "images/Fc964e7c9f0851570c5da1d6b409b761.jpg",
+  "images/I-img1200x1200-1706325583759mqlrto.jpg",
+  "images/S-l1600_-_2026-11-02T143750.752.webp",
+  "images/62545_big.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/New_Project.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Olaf.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Frozen"
+ ]
+}

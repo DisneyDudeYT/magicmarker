@@ -1,0 +1,29 @@
+{
+ "name": "Ron Stoppable",
+ "picture": "images/FuBgiwDWAAApPnB__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Ron Stoppable is a main character in Disney's animated series \"Kim Possible.\" He is Kim Possible's best friend and sidekick. Ron is known for his clumsiness and comedic personality, often providing comic relief. Despite his awkwardness, he is loyal, brave, and resourceful, often helping Kim on her missions. His pet naked mole-rat, Rufus, frequently assists them as well. Ron's character adds humor and heart to the series, highlighting the importance of friendship and courage.",
+ "autographbulk": [
+  "images/Autographs/RonStoppable_Var1.png",
+  "images/Autographs/RonStoppable_Var2.png",
+  "images/Autographs/Kim_Ron_Var1.png",
+  "images/Autographs/Kim_Ron_Var2.png",
+  "images/Autographs/Kim_Ron_Var3.png",
+  "images/Autographs/Kim_Ron_Var4.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/RonStoppable.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Kim Possible"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Mr Penguin",
+ "picture": "images/25717428250_4f0d8e695f_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "In the \"Mary Poppins\" film, there are Penguin Waiters featured in the animated sequence during the song \"Jolly Holiday.\" This whimsical character serves as a waiter in the animated penguin waiter scene where Mary Poppins, Bert, and the children enjoy a fantastical tea party on the carousel horses. The Penguin Waiter adds to the whimsy and charm of the sequence, showcasing the magical and imaginative world of Mary Poppins.",
+ "autographbulk": [
+  "images/Autographs/MrPenguin_Var1.png",
+  "images/Autographs/MrPenguin_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MrPenguin.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mary Poppins"
+ ]
+}

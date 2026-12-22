@@ -1,0 +1,28 @@
+{
+ "name": "Stromboli",
+ "picture": "images/5893025022_14b73b331e_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
+ "notes": "Stromboli is a large, intimidating, and greedy puppet master in Disney’s \"Pinocchio\" (1940). He discovers Pinocchio’s ability to perform without strings and quickly exploits him for profit. Stromboli is flamboyant and theatrical on stage, but behind the scenes, he is ruthless and selfish, caring only about the money Pinocchio can make him. When Pinocchio tries to leave, Stromboli reveals his true nature by locking him in a cage, threatening to keep him captive indefinitely. His character represents the dangers of exploitation and the harsh realities that Pinocchio faces on his journey to becoming a real boy.",
+ "autographbulk": [
+  "images/Autographs/Stromboli_Var1.png",
+  "images/Autographs/Stromboli_Var2.png"
+ ],
+ "otherbulk": [
+  "images/36.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Stromboli.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Pinocchio"
+ ]
+}

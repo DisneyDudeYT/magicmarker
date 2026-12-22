@@ -1,0 +1,29 @@
+{
+ "name": "Wendell",
+ "picture": "images/EO1XG3kXUAEZcUO__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Wendell is a character from Disney's Country Bear Jamboree. He is an animatronic bear with a playful and humorous personality. Wendell is known for his energetic performance and his involvement in the show’s musical numbers. His distinctive features include a plaid shirt and a lively demeanor. In the Country Bear Jamboree attraction, Wendell adds a bit of lighthearted fun and charm to the overall experience.",
+ "autographbulk": [
+  "images/Autographs/Wendell_Var1.png",
+  "images/Autographs/Wendell_Var2.png",
+  "images/Autographs/Wendell_Var3.png"
+ ],
+ "otherbulk": [
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Wendell.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Country Bears"
+ ]
+}

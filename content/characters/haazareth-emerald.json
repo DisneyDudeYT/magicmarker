@@ -1,0 +1,42 @@
+{
+ "name": "Haazareth Emerald",
+ "picture": "images/957934121_18479235601142335_6931306975338629922_n.jpg",
+ "handsigns": "Unknown",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland",
+ "notes": "The Haazareth Three, also known as the Latverian Witches, are a trio of powerful practitioners of ancient magic from Marvel Studios’ Avengers: Doomsday. Hailing from Latveria, they serve Doctor Doom and share his ambitions for the future. The three witches are known as Haazareth Emerald, Haazareth Amethyst, and Haazareth Heliodor, each distinguished by their own coloured robes. As Doom’s loyal followers, they use their magical abilities to help carry out his plans.",
+ "autographbulk": [
+  "images/Autographs/AutoMissing.png"
+ ],
+ "versions": [
+  {
+   "name": "Haazareth Amethyst",
+   "picture": "images/958125448_18479235625142335_3654903564827244434_n.jpg",
+   "handsigns": "Unknown",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland"
+  },
+  {
+   "name": "Haazareth Heliodor",
+   "picture": "images/958292418_18479235571142335_2962592582974505847_n.jpg",
+   "handsigns": "Unknown",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland"
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

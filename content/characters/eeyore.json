@@ -1,0 +1,51 @@
+{
+ "name": "Eeyore",
+ "picture": "images/E4AkqKvVgAQ21_d__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland",
+ "notes": "Eeyore is the gloomy yet endearing donkey from Disney's Winnie the Pooh series. Known for his slow, deep voice and perpetual pessimism, Eeyore often expects the worst but remains a beloved member of the Hundred Acre Wood. Despite his gloomy outlook, he is a loyal friend with a kind heart, and his occasional moments of dry humor add charm to his character. Eeyore is often seen trying to rebuild his stick house or searching for his missing tail, which is usually pinned back by his friends. His understated wisdom and resilience make him a cherished companion to Pooh and the others.",
+ "autographbulk": [
+  "images/Autographs/Eeyore_Var2.png",
+  "images/Autographs/Eeyore_Var4.png",
+  "images/Autographs/Eeyore_Var5.png",
+  "images/Autographs/Eeyore_Var6.png",
+  "images/Autographs/Eeyore_Var7.png",
+  "images/Autographs/Eeyore_Var8.png",
+  "images/Autographs/Eeyore_Var9.png",
+  "images/Autographs/Eeyore_Var10.png"
+ ],
+ "otherbulk": [
+  "images/4d60cf710f1cadd7b291285fc4e67d3b.jpg",
+  "images/OcbERLCAA8BeGortENKeHOSsqAIrQAPJGFVfIg_tplv-tej9nj120t-text-logo_QGl0c3lhZ2lybC5qZXNz_q75.jpeg",
+  "images/F-h8HTOWkAAvJzf__2_.jpg",
+  "images/S-l1600__11_.webp",
+  "images/Screenshot_2025-01-15_080137.png",
+  "images/51D-V9YWElL.jpg",
+  "images/4203056301195-1.webp",
+  "images/4206041520028M.jpg",
+  "images/Eeyore-Tee-Back-2048x1860.jpeg",
+  "images/101725_Tfix.jpg",
+  "images/S-l1600__53_.webp",
+  "images/S-l1200__24_.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Eeyore_VarFRENCH.png",
+   "caption": "Eeyore's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Eeyore.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Winnie The Pooh"
+ ]
+}

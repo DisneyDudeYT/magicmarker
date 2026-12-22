@@ -1,0 +1,27 @@
+{
+ "name": "Captain Gantu",
+ "picture": "images/49ec80ea72eb8520b59000f9d236fc26__1_.jpg",
+ "handsigns": "No",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Captain Gantu is a character from Disney's \"Lilo & Stitch\" franchise. He is a large, humanoid alien who serves as the primary antagonist in the original film. Gantu works for the Galactic Federation and is tasked with capturing Stitch, also known as Experiment 626. Despite his strength and military skills, Gantu's efforts to capture Stitch are repeatedly thwarted. His character is known for his imposing presence and his strict adherence to orders, often leading to comical failures in his mission.",
+ "autographbulk": [
+  "images/Autographs/CaptainGantu_Var1.png"
+ ],
+ "otherbulk": [
+  "images/36.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/CaptainGantu.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Lilo and Stitch"
+ ]
+}

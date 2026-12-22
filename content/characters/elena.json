@@ -1,0 +1,30 @@
+{
+ "name": "Elena",
+ "picture": "images/Tumblr_ow3aix9PJw1s2b8j4o1_1280__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "Elena is the Crown Princess of Avalor in Disney's \"Elena of Avalor.\" Throughout the series, she embarks on adventures to protect her kingdom, showcasing courage, resilience, and leadership. With the help of friends and her magical amulet, Elena learns about responsibility, friendship, and doing what's right. Her character embodies themes of bravery, compassion, and cultural pride, inspiring audiences to embrace diversity and celebrate heritage.",
+ "autographbulk": [
+  "images/Autographs/Elena_Var1.png",
+  "images/Autographs/Elena_Var2.png",
+  "images/Autographs/Elena_Var3.png"
+ ],
+ "otherbulk": [
+  "images/Cp0r57MXYAAqZW9.jpg",
+  "images/Will_you_sign_our_yearbook_.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Elena.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Disney Junior"
+ ]
+}

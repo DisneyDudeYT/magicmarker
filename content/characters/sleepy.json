@@ -1,0 +1,38 @@
+{
+ "name": "Sleepy",
+ "picture": "images/14918570637_2a9416ba79_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney On Ice",
+ "notes": "Sleepy is one of the seven dwarfs in Disney’s \"Snow White and the Seven Dwarfs\" (1937), known for his perpetually drowsy demeanor and half-closed eyes. Always yawning and moving at a slow pace, Sleepy’s relaxed attitude provides a contrast to the more energetic personalities of his fellow dwarfs. Despite his constant tiredness, he remains dependable and kind-hearted, pitching in with tasks when needed. Sleepy’s humorous and laid-back nature adds charm to the group, making him a memorable character. His simple, unhurried approach to life reflects a sense of contentment and calm amidst the dwarfs' lively dynamics.",
+ "autographbulk": [
+  "images/Autographs/Sleepy_Var1.png",
+  "images/Autographs/Sleepy_Var2.png"
+ ],
+ "otherbulk": [
+  "images/Where-to-find-the-characters-at-mickey-not-so-scary-halloween-party-39-450x600.jpg.webp",
+  "images/New_Project_-_2026-09-17T083116.972.png",
+  "images/10414529985_89dbc30765_o.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/1_949b69fa0282ef8b7471826257a52c7d__1_.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Sleepy_VarFRENCH.png",
+   "caption": "Sleepy's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Sleepy.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Snow White and The Seven Dwarfs"
+ ]
+}

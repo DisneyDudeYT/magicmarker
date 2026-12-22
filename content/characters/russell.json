@@ -1,0 +1,35 @@
+{
+ "name": "Russell",
+ "picture": "images/F5gUTFtXMAAPza9__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Russell is a cheerful and determined Wilderness Explorer from Disney and Pixar's Up. With his trademark sash full of merit badges—except for one in \"Assisting the Elderly\"—Russell befriends Carl Fredricksen when he accidentally stows away on Carl's flying house. Despite his youthful enthusiasm and occasional clumsiness, Russell demonstrates incredible bravery, loyalty, and resourcefulness throughout their journey to Paradise Falls. His optimism and kind-hearted nature bring warmth to Carl’s life, helping the grumpy widower rediscover the joy of adventure and friendship. Russell’s bond with Carl becomes a heartwarming highlight of the story, symbolizing family and connection.",
+ "autographbulk": [
+  "images/Autographs/Russell_Var1.png",
+  "images/Autographs/Russell_Var2.png",
+  "images/Autographs/Russell_Var3.png",
+  "images/Autographs/Russell_Var4.png",
+  "images/Autographs/Russell_Var5.png",
+  "images/Autographs/Russell_Var6.png",
+  "images/Autographs/Russell_Var7.png",
+  "images/Autographs/Russell_Dug_Var1.png"
+ ],
+ "otherbulk": [
+  "images/Moonlight-magic-autograph-cards-1024x563.jpg",
+  "images/S-l1600__97_.webp"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Russell.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Up"
+ ]
+}

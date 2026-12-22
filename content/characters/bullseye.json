@@ -1,0 +1,34 @@
+{
+ "name": "Bullseye",
+ "picture": "images/5861103063_b64de255b7_o__1_.jpg",
+ "handsigns": "No",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Bullseye is a loyal and affectionate horse toy from the Toy Story franchise. He is Woody's trusty steed and is known for his boundless energy and enthusiasm. Bullseye doesn't speak but communicates through expressive gestures and excited whinnies. He is highly protective of his friends, particularly Woody, and often shows his loyalty through acts of heroism. Bullseye’s playful and spirited nature brings joy and comic relief to the group, and his deep bond with Woody is one of the key aspects of his character.",
+ "autographbulk": [
+  "images/Autographs/Bullseye_Var1.png",
+  "images/Autographs/Bullseye_Var3.png",
+  "images/Autographs/Bullseye_Var2.png"
+ ],
+ "otherbulk": [
+  "images/New_Project__73_.png",
+  "images/23d6878375824f388159d1b878fedb52.jpg",
+  "images/118661_HqIX.jpg",
+  "images/Woody_T-Shirt_for_Adults_Toy_Story_Disney_Store_UK_Toy_Story_Woody_and_Jesse_Merchandise_Collection_April_2025_front.webp",
+  "images/Jessie_T-Shirt_for_Adults_Toy_Story_Disney_Store_UK_Toy_Story_Woody_and_Jesse_Merchandise_Collection_April_2025_back.webp",
+  "images/Mug-Warmer-Toy-Story-Large-1024x492.webp"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Bullseye.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Toy Story"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Mister Fantastic",
+ "picture": "images/524780183_18396152698184581_1664887388932210789_n__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort",
+ "notes": "Mister Fantastic, or Reed Richards, is the brilliant and elastic leader of the Fantastic Four. Gifted with the ability to stretch his body into any shape, he uses his intelligence and scientific expertise to solve complex problems and protect the world. Calm, logical, and deeply curious, Reed is driven by discovery and innovation. Though often absorbed in his research, he deeply cares for his team and especially his wife, Sue Storm. His leadership and intellect make him a cornerstone of Marvel's superhero universe.",
+ "autographbulk": [
+  "images/Autographs/InvisibleWoman_MisterFantastic_Var1.png",
+  "images/Autographs/InvisibleWoman_MisterFantastic_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MisterFantastic.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Sulley",
+ "picture": "images/12006243996_36b3a3f686_b__1_.jpg",
+ "handsigns": "No",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Yes",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Sulley, full name James P. \"Sulley\" Sullivan, is one of the main characters in Pixar's \"Monsters, Inc.\" and \"Monsters University.\" He is a large, blue, furry monster with purple spots and horns, known for being the top scarer at Monsters, Inc. Despite his intimidating appearance, Sulley is kind-hearted, gentle, and compassionate. He forms a strong bond with a human child named Boo, which ultimately leads to a change in how the monster world views humans. In \"Monsters University,\" his backstory is explored, showing how he initially relied on his natural talent before learning the value of hard work and teamwork. Voiced by John Goodman, Sulley is a beloved character known for his loyalty, bravery, and big heart.",
+ "autographbulk": [
+  "images/Autographs/Sulley_Var1.png",
+  "images/Autographs/Sulley_Var2.png",
+  "images/Autographs/Sulley_Var3.png"
+ ],
+ "otherbulk": [
+  "images/9_Sulley.jpeg",
+  "images/4040531096_0ff050f19a_b.jpg",
+  "images/PDAS_Card1.png",
+  "images/Screenshot_2025-11-01_133201.png",
+  "images/1_949b69fa0282ef8b7471826257a52c7d__1_.jpg",
+  "images/54066__2_.jpg",
+  "images/4203056301210-1.webp",
+  "images/14857_big.jpg",
+  "images/119017_KvF2.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Sulley.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Monsters Inc"
+ ]
+}

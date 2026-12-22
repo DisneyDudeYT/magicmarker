@@ -1,0 +1,30 @@
+{
+ "name": "Terk",
+ "picture": "images/8487784401_d0bf7174bd_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
+ "notes": "Terkina, or Terk, is a lively and loyal gorilla from Disney's \"Tarzan\" (1999). She is Tarzan's best friend and cousin, known for her spunky attitude, sense of humor, and fearless personality. Terk often serves as a supportive figure for Tarzan, encouraging him to embrace his uniqueness while teasing him in a playful, sibling-like way. Her energetic and protective nature makes her a valuable member of Tarzan's jungle family, always ready to join an adventure or stand up for her friends.",
+ "autographbulk": [
+  "images/Autographs/Terk_Var1.png",
+  "images/Autographs/Terk_Var2.png",
+  "images/Autographs/Terk_Var3.png",
+  "images/Autographs/Terk_Var4.png"
+ ],
+ "otherbulk": [
+  "images/C1a85307ff52be9deba34b4b1baf0589.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Terk.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Tarzan"
+ ]
+}

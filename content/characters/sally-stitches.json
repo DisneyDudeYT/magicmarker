@@ -1,0 +1,38 @@
+{
+ "name": "Sally Stitches",
+ "picture": "images/5b0b29935d1dd3c79cf3980b1625ce7b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Sally is a central character in The Nightmare Before Christmas (1993). A ragdoll creation of Dr. Finkelstein, she is made of stitched-together fabric and filled with leaves. Though seemingly fragile, Sally is resourceful and determined, often outsmarting her creator to gain independence. She harbors deep feelings for Jack Skellington and provides wise counsel, cautioning against his misguided obsession with Christmas. Sally’s kind heart and bravery shine as she risks herself to protect both Jack and Christmas Town. Her character is a poignant blend of longing, resilience, and selflessness, embodying a quiet strength that complements Jack's exuberance.",
+ "autographbulk": [
+  "images/Autographs/Sally_Var1.png",
+  "images/Autographs/Sally_Var2.png",
+  "images/Autographs/Sally_Var3.png",
+  "images/Autographs/Sally_Var4.png",
+  "images/Autographs/Jack_Sally.png"
+ ],
+ "otherbulk": [
+  "images/WDW-Disney-World-Magic-Kingdom-Mickeys-Very-Merry-Christmas-jack-sally-nightmare-before-christmas-autograph-2023-1.jpg",
+  "images/3101364f69efbc7dfb19fc840141f2ad.jpg",
+  "images/255485629af33fbe1559e8ed2277a851.jpg",
+  "images/MNSSHP_Jack_SallyCard25.png",
+  "images/400007335530-2.jpg",
+  "images/476334444139-2.jpg",
+  "images/S-l1200__36_.jpg",
+  "images/103352_JYHs.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Sally.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Nightmare Before Christmas"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Asha",
+ "picture": "images/Character-Meet-and-Greets-at-Epcot_Full_53533__1_.webp",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+ "notes": "Asha is the optimistic and determined protagonist of Disney's Wish. Living in the fantastical kingdom of Rosas, she has a strong belief in the power of hope and the magic of wishing. Asha's deep compassion and unwavering courage lead her to make a heartfelt wish upon a star, which brings forth Star, a celestial companion. Together, they embark on a journey to confront the challenges facing her kingdom and inspire others to hold onto their dreams. Asha's journey highlights the importance of belief, resilience, and the transformative power of hope.",
+ "autographbulk": [
+  "images/Autographs/Asha_Var1.png",
+  "images/Autographs/Asha_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Asha.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Wish"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "name": "Maleficent",
+ "picture": "images/Img_1523__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Maleficent is a powerful and sinister sorceress in Disney's \"Sleeping Beauty.\" Known for her horned headdress and dark attire, she curses Princess Aurora to fall into a deep sleep on her 16th birthday. In recent years, especially in the live-action films, Maleficent's character has been portrayed with more depth, revealing her backstory and complex motivations.",
+ "autographbulk": [
+  "images/Autographs/Maleficent_Var1.png",
+  "images/Autographs/Maleficent_Var2.png"
+ ],
+ "otherbulk": [
+  "images/9755481311_fd1c22eaf9_z.jpg",
+  "images/36.jpg",
+  "images/IMG_9260-1024x768.jpg",
+  "images/7642587166_674c603f3b.jpg",
+  "images/2013-Disney-Parks-Runway-Shoe-Ornament-Collection-Villains-Maleficent-Promo-002-730x730.jpg",
+  "images/465068830998-2.jpg",
+  "images/S-l1200.webp",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Maleficent_VarFRENCH.png",
+   "caption": "Maleficent's FRENCH AUTOGRAPH"
+  }
+ ],
+ "versions": [
+  {
+   "name": "Maleficent (Live Action)",
+   "picture": "images/Disney-Parks-Rock-Your-Disney-Side-Maleficent-Meet-Greet-Magic-Kingdom-05-24-14-017__1_.jpg",
+   "handsigns": "Unknown",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Walt Disney World"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Maleficent.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Maleficent"
+ ]
+}

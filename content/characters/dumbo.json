@@ -1,0 +1,29 @@
+{
+ "name": "Dumbo",
+ "picture": "images/EHk-ntjX0AAidWs__1_.jpg",
+ "handsigns": "No",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Disney On Ice",
+ "notes": "Dumbo, the lovable circus elephant from Disney's animated classic, embarks on a heartwarming journey of self-discovery. Born with oversized ears, he faces ridicule but discovers he can fly, becoming a circus sensation. Despite initial challenges, Dumbo's story teaches the power of self-belief and acceptance, resonating with audiences of all ages.",
+ "autographbulk": [
+  "images/Autographs/Dumbo_Var1.png"
+ ],
+ "otherbulk": [
+  "images/S-l1200__5_.webp",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Dumbo.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Dumbo"
+ ]
+}

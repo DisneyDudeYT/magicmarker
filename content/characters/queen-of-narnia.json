@@ -1,0 +1,24 @@
+{
+ "name": "Queen of Narnia",
+ "picture": "images/5340121054_5f6af22874_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "The White Witch (or Queen of Narnia) is a powerful and malevolent sorceress who rules Narnia with an iron fist, bringing eternal winter and despair to the land. She is known for her cold, calculating demeanor and her ability to turn creatures to stone with a single glance. Her primary goal is to maintain control over Narnia and eliminate any threats to her rule, including the arrival of Aslan, the rightful King of Narnia. The White Witch's character represents themes of tyranny, darkness, and the struggle against oppression.",
+ "autographbulk": [
+  "images/Autographs/QueenOfNarnia_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/QueenOfNarnia.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Narnia"
+ ]
+}

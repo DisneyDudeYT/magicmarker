@@ -1,0 +1,45 @@
+{
+ "name": "Rabbit",
+ "picture": "images/E4AkqMTVoAAPBLU__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Rabbit is the practical and often uptight character from Disney's Winnie the Pooh series. Known for his love of gardening, especially his prized carrot patch, Rabbit is meticulous and highly organized, often acting as the voice of reason among his whimsical friends in the Hundred Acre Wood. Though sometimes impatient and easily flustered, particularly by Tigger's antics, Rabbit is caring and deeply values his friends. His dedication to maintaining order contrasts with the carefree attitudes of Pooh and the others, adding a unique dynamic to their adventures. Rabbit’s resourcefulness and determination make him a reliable member of the group.",
+ "autographbulk": [
+  "images/Autographs/Rabbit_Var1.png",
+  "images/Autographs/Rabbit_Var2.png",
+  "images/Autographs/Rabbit_Var3.png",
+  "images/Autographs/Rabbit_Var4.png",
+  "images/Autographs/Rabbit_Var5.png",
+  "images/Autographs/Rabbit_Var6.png"
+ ],
+ "otherbulk": [
+  "images/3463ee71-d5b4-488f-a290-ea97fdf0ec80.webp"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Rabbit_VarFRENCH.png",
+   "caption": "Rabbit's FRENCH AUTOGRAPH"
+  }
+ ],
+ "sources": [
+  {
+   "type": "Other",
+   "picture": "images/S-l1600__53_.webp",
+   "caption": "link="
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Rabbit.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Winnie The Pooh"
+ ]
+}

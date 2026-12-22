@@ -1,0 +1,25 @@
+{
+ "name": "Ant-Man",
+ "picture": "images/GMVeGeCXQAAtoke__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Ant-Man, also known as Scott Lang, is a superhero in the Marvel Cinematic Universe and Marvel Comics. A former thief turned hero, Scott gains the ability to shrink in size and increase in strength thanks to a suit developed by scientist Hank Pym. Portrayed by Paul Rudd in the MCU, Ant-Man is known for his humor, resourcefulness, and dedication to his daughter, Cassie. As Ant-Man, Scott becomes a crucial member of the Avengers, using his unique powers to assist in battles and missions, often with a comedic touch that sets him apart from other heroes.",
+ "autographbulk": [
+  "images/Autographs/AntMan_Var1.png",
+  "images/Autographs/AntMan_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/AntMan.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

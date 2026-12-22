@@ -1,0 +1,33 @@
+{
+ "name": "Oogie Boogie",
+ "picture": "images/EKKo_eMWkAECeG1__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+ "notes": "Oogie Boogie is the main antagonist of The Nightmare Before Christmas (1993). A sinister and flamboyant boogeyman made of burlap and filled with crawling bugs, he thrives on fear and chaos. Living in a dark, gambling-themed lair, Oogie captures Santa Claus and Sally in his twisted plot to sabotage Christmas. His larger-than-life personality is highlighted by his jazzy musical number, where he revels in his villainy. Despite his menacing presence, Oogie's defeat comes when Jack Skellington exposes his true nature, unraveling the burlap to reveal the swarm of insects inside. Oogie Boogie remains an iconic, nightmarish villain with a dark sense of humor.",
+ "autographbulk": [
+  "images/Autographs/OogieBoogie_Var1.png",
+  "images/Autographs/OogieBoogie_Var2.png",
+  "images/Autographs/OogieBoogie_Var3.png",
+  "images/Autographs/OogieBoogie_Var4.png"
+ ],
+ "otherbulk": [
+  "images/9755481311_fd1c22eaf9_z.jpg",
+  "images/36.jpg",
+  "images/G1OM5YWbMAALtd9.jpg",
+  "images/3601044130493-3.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/OogieBoogie.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Nightmare Before Christmas"
+ ]
+}

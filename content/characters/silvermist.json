@@ -1,0 +1,30 @@
+{
+ "name": "Silvermist",
+ "picture": "images/3960362945_c525c77fa0_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disney On Ice",
+ "notes": "Silvermist is a gentle and kind water fairy from Disney's Tinker Bell series. She has the unique ability to manipulate and shape water, often using her talents to create beautiful droplets, guide streams, or assist in maintaining Pixie Hollow’s water systems. Silvermist is known for her easygoing and free-spirited personality, which allows her to connect deeply with her friends and offer comfort when needed. She often provides a calming presence and encouragement, balancing out the more energetic or anxious fairies. Silvermist's serene nature and water magic make her an essential part of the fairy community.",
+ "autographbulk": [
+  "images/Autographs/Silvermist_Var1.png",
+  "images/Autographs/Silvermist_Var2.png",
+  "images/Autographs/Silvermist_Var3.png",
+  "images/Autographs/Silvermist_Var4.png"
+ ],
+ "otherbulk": [
+  "images/Dsc01255.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Silvermist.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Tinkerbell"
+ ]
+}

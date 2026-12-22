@@ -1,0 +1,25 @@
+{
+ "name": "Gus Gus",
+ "picture": "images/B16834351a6f3b0802b60dbab1f62e4e__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney Cruise Line, Disney On Ice",
+ "notes": "Gus Gus is a character in Disney's \"Cinderella,\" a small, kind-hearted mouse and one of Cinderella's closest friends. He provides comic relief with his cheerful personality and clumsy antics, forming a special bond with Cinderella. Despite his size, Gus Gus is brave and loyal, assisting Cinderella and her animal friends in overcoming obstacles. His character embodies themes of friendship and bravery, making him a beloved part of the classic story.",
+ "autographbulk": [
+  "images/Autographs/Gus_Var1.png",
+  "images/Autographs/Gus_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Gus.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Cinderella"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "name": "Terence",
+ "picture": "images/6232289486_e84fb2dac0_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disney On Ice",
+ "notes": "Terence is a Dust Keeper Fairy from Disney's Tinker Bell series. His role in Pixie Hollow is essential, as he carefully distributes pixie dust, which powers all fairies and their abilities. Terence is known for being kind, dependable, and a true friend to Tinker Bell. He has a patient and understanding nature, often balancing out Tink's more impulsive tendencies. Loyal and hardworking, Terence is always willing to lend a hand, and his steady presence makes him a beloved figure among the fairies. His gentle charm and supportive personality are key traits that define him.",
+ "autographbulk": [
+  "images/Autographs/Terence_Var1.png",
+  "images/Autographs/Terence_Var2.png",
+  "images/Autographs/Terence_Var3.png",
+  "images/Autographs/Terence_Var4.png",
+  "images/Autographs/Terence_Var5.png"
+ ],
+ "otherbulk": [
+  "images/Dsc01255.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Terence.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Tinkerbell"
+ ]
+}

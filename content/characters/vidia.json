@@ -1,0 +1,28 @@
+{
+ "name": "Vidia",
+ "picture": "images/6232284770_1c2469facc_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disney On Ice",
+ "notes": "Vidia is a fast-flying fairy from Disney's Tinker Bell series. Known for her incredible speed and mastery of wind manipulation, she is one of the most skilled and confident fairies in Pixie Hollow. Vidia often comes across as proud and a bit aloof, sometimes teasing others for their slower pace or less specialized talents. Despite her seemingly standoffish demeanor, she has a caring side and demonstrates loyalty to her friends when it matters most. Vidia's bold personality and unmatched flying skills make her a fascinating and dynamic member of the fairy community.",
+ "autographbulk": [
+  "images/Autographs/Vidia_Var1.png",
+  "images/Autographs/Vidia_Var2.png"
+ ],
+ "otherbulk": [
+  "images/Dsc01255.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Vidia.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Tinkerbell"
+ ]
+}

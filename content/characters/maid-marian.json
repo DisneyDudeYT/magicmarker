@@ -1,0 +1,27 @@
+{
+ "name": "Maid Marian",
+ "picture": "images/MM__2_.png",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Maid Marian is the kind-hearted and graceful heroine of Disney’s \"Robin Hood\" (1973). As a royal vixen and the niece of Prince John, she is torn between her aristocratic ties and her deep compassion for the oppressed people of Nottingham. Maid Marian is Robin Hood’s longtime love, and their bond is rekindled when he returns to Sherwood Forest. Despite her gentle demeanor, she is spirited and courageous, fully supporting Robin’s mission to fight injustice. Her charm, intelligence, and unwavering belief in Robin’s cause make her a symbol of hope and love in the story. Maid Marian’s character highlights the power of loyalty and kindness, even in the face of adversity.",
+ "autographbulk": [
+  "images/Autographs/MaidMarian_Var1.png"
+ ],
+ "otherbulk": [
+  "images/Screenshot_2024-04-18_164446.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MaidMarian.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Robin Hood"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "name": "Belle",
+ "picture": "images/Belle-full-yellow-ball-gown__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Belle is the protagonist of Disneys \"Beauty and the Beast,\" a young woman known for her love of reading and her independent spirit. When her father is imprisoned by the Beast, she offers to take his place, beginning her transformative journey. Belle sees beyond the Beast's appearance, discovering his kindness and vulnerability. Throughout the film, she learns the importance of inner beauty, empathy, and the power of love. Belle's portrayal as a strong, independent heroine has made her one of Disney's most beloved characters.",
+ "autographbulk": [
+  "images/Autographs/Belle_Var1.png",
+  "images/Autographs/Belle_Var2.png",
+  "images/Autographs/Belle_Var3.png",
+  "images/Autographs/Belle_Var4.png",
+  "images/Autographs/Belle_Var5.png",
+  "images/Autographs/Belle_Var6.png",
+  "images/Autographs/Belle_Beast_Var1.png",
+  "images/Autographs/Belle_Beast_Var2.png",
+  "images/Autographs/Belle_Beast_Var3.png"
+ ],
+ "otherbulk": [
+  "images/S-l1600__4_.jpg",
+  "images/0c3407705df25aeda60bf85ae5735d4a.jpg",
+  "images/S-l1200__5_.webp",
+  "images/2021-reopening-disneyland-grand-californian-hotel-napa-rose-disney-princess-breakfast-adventure-character-dining-38-700x516.jpg",
+  "images/S-l1200__4_.webp",
+  "images/Unnamed__17_.jpg",
+  "images/768ff46a3c3c062cff8f4dbc003c1062.jpg",
+  "images/E0bc9e6376f0fd45b723276cb2653636.jpg",
+  "images/2090d8c8ef6f5b5e43c97702c8826eb7.jpg",
+  "images/64180a93c35fe1d30c7097608f3a3d49.jpg",
+  "images/B81b315487ebfd76c4ca2124618f014f.jpg",
+  "images/4201289977_d418f53efa_c.jpg",
+  "images/Screenshot_2024-04-28_151133.png",
+  "images/41x5jrBar7L.jpg",
+  "images/51psSU3R2KL._AC_UF894_1000_QL80_.jpg",
+  "images/61_E08scf3L.jpg",
+  "images/476285485779-1.jpg",
+  "images/59734_big.jpg",
+  "images/517177177_24017330857930071_4604402576308341550_n.jpg",
+  "images/57017_big.jpg",
+  "images/703907201_18108828094929573_8950973731179506358_n.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HKTyZO-b0AAEukG.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Belle.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Beauty and the Beast"
+ ]
+}

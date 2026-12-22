@@ -1,0 +1,46 @@
+{
+ "name": "Spiderman",
+ "picture": "images/20210518A_RH_040__1_.webp",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise",
+ "notes": "Spider-Man, also known as Peter Parker, is a superhero in the Marvel Cinematic Universe and Marvel Comics. Bitten by a radioactive spider, Peter gains superhuman abilities, including strength, agility, and the ability to cling to walls. He also develops web-shooting gadgets. Known for his witty personality and strong sense of responsibility, Spider-Man is portrayed by Tom Holland in the MCU. As a young hero balancing school and his superhero duties, he embodies the challenges and growth of coming of age while striving to protect his city.",
+ "autographbulk": [
+  "images/Autographs/SpiderMan_Var1.png",
+  "images/Autographs/SpiderMan_Var2.png",
+  "images/Autographs/SpiderMan_Var3.png"
+ ],
+ "sources": [
+  {
+   "type": "Other",
+   "picture": "images/705988636_18394550548088274_5319098024293239765_n.jpg",
+   "caption": "link="
+  }
+ ],
+ "versions": [
+  {
+   "name": "Spidey",
+   "picture": "images/529675895_18520721629039013_5977294957485993906_n.jpg",
+   "handsigns": "Unknown",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/SpiderMan.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

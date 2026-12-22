@@ -1,0 +1,27 @@
+{
+ "name": "Bolt",
+ "picture": "images/6401aaea29012e8498416917b76c3742.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+ "notes": "Bolt is the protagonist in Disney's \"Bolt,\" a white German Shepherd who stars as a superhero dog in a television show. Believing his superpowers are real, Bolt's journey of self-discovery begins when he gets separated from his owner, Penny, and finds himself in the real world. Alongside new friends Mittens and Rhino, he learns valuable lessons about friendship and courage. Bolt's character arc highlights themes of identity and the power of love, resonating with audiences of all ages.",
+ "autographbulk": [
+  "images/Autographs/Bolt_Var1.png"
+ ],
+ "otherbulk": [
+  "images/Ecb68d6aa8af6c5e6bf140af2d74c549.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Bolt.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Bolt"
+ ]
+}

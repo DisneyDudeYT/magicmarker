@@ -1,0 +1,24 @@
+{
+ "name": "Julienissen",
+ "picture": "images/103-epcot-holiday-talent-norway-julenissen-and-sigrid__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Julenissen is the traditional Norwegian Christmas figure, similar to Santa Claus, who appears at EPCOT’s Norway Pavilion during the holiday season. Based on Scandinavian folklore, he is a cheerful gift-giver associated with Christmas traditions and the Norwegian countryside. Guests can meet Julenissen during seasonal celebrations, where he shares stories and welcomes visitors to learn more about Norway’s festive customs. His appearance brings a touch of Norwegian Christmas folklore to the World Showcase, celebrating the country’s unique holiday traditions.",
+ "autographbulk": [
+  "images/Autographs/Sigrid_Julienissen.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Julenissen.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Holiday"
+ ]
+}

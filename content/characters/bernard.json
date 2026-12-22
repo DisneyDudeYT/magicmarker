@@ -1,0 +1,32 @@
+{
+ "name": "Bernard",
+ "picture": "images/12983922133_cf61dcea71_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Bernard is the timid yet resourceful protagonist of Disney's The Rescuers (1977) and its sequel The Rescuers Down Under (1990). As a member of the Rescue Aid Society, Bernard is a brave and dedicated mouse who embarks on daring missions to help those in need. Despite his cautious nature and occasional clumsiness, Bernard proves himself to be clever and determined, especially when paired with the adventurous Miss Bianca. Throughout their adventures, Bernard's loyalty and courage shine, and his blossoming relationship with Bianca adds warmth to his character. His modesty and heart make him a beloved Disney hero.",
+ "autographbulk": [
+  "images/Autographs/Bernard_Var1.png",
+  "images/Autographs/Bernard_Var2.png",
+  "images/Autographs/Bernard_Var3.png",
+  "images/Autographs/Bernard_Bianca_Var1.png"
+ ],
+ "otherbulk": [
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Bernard.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Rescuers"
+ ]
+}

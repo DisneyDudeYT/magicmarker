@@ -1,0 +1,30 @@
+{
+ "name": "Carl Fredricksen",
+ "picture": "images/F5gUTFgWQAAXvys__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Carl Fredricksen is the grumpy yet lovable protagonist of Disney and Pixar's Up. A retired balloon salesman, Carl is a widower who embarks on an adventure to fulfill a lifelong dream shared with his late wife, Ellie, by flying his house to Paradise Falls. Despite his initial reluctance for companionship, Carl's journey is filled with unexpected friendships, particularly with Russell, a young and eager Wilderness Explorer, and Dug, a lovable talking dog. Through his adventure, Carl learns to embrace life’s new opportunities while cherishing the memories of his past. His transformation from a solitary man to a caring friend is at the heart of the story's emotional core.",
+ "autographbulk": [
+  "images/Autographs/Carl_Var1.png",
+  "images/Autographs/Carl_Var2.png",
+  "images/Autographs/Carl_Var3.png"
+ ],
+ "otherbulk": [
+  "images/Moonlight-magic-autograph-cards-1024x563.jpg",
+  "images/S-l1600__97_.webp"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Carl.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Up"
+ ]
+}

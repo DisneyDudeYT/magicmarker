@@ -1,0 +1,21 @@
+{
+ "name": "Miss Fritter",
+ "picture": "images/Mickey-Question.webp",
+ "handsigns": "No",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Unknown",
+ "notes": "Miss Fritter is a character in Disney Pixar's \"Cars 3,\" a menacing school bus known for her wild behavior in demolition derbies. Her intimidating demeanor adds excitement to the racing world, serving as a formidable opponent for Lightning McQueen and others. Miss Fritter's character embodies themes of resilience and determination, fearlessly charging into battle against her opponents. Despite her intimidating exterior, she adds depth and excitement to the franchise.",
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MissFritter.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Cars"
+ ]
+}

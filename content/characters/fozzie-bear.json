@@ -1,0 +1,52 @@
+{
+ "name": "Fozzie Bear",
+ "picture": "images/Here-come-the-muppets_-_Copy.png",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Walt Disney World",
+ "notes": "Fozzie Bear is the lovable, optimistic stand-up comedian of the Muppets, known for his signature catchphrase, \"Wocka Wocka!\" and his never-ending supply of groan-worthy jokes. Despite his constant struggles to get laughs, Fozzie remains dedicated to his craft, always hoping for his next big break. His warm-hearted personality and close friendship with Kermit the Frog make him an essential member of the Muppet family, bringing humor and kindness wherever he goes.",
+ "autographbulk": [
+  "images/Autographs/FozzieBear_Var1.png",
+  "images/Autographs/FozzieBear_Var2.png"
+ ],
+ "otherbulk": [
+  "images/80_178_1_med.jpeg",
+  "images/WDWHereComeMuppets-CharacterTraining08.jpg",
+  "images/Disney-s-all-star-movies.jpg",
+  "images/47310403_3f3d91bb82_c.jpg",
+  "images/Fozzie-Bear-T-Shirt.jpg",
+  "images/3141_big.jpg",
+  "images/S-l1600_-_2026-10-23T135410.333.webp",
+  "images/773623938_1605847727795074_5730116207387823963_n-768x1024.jpg",
+  "images/The-Muppets-Studio-Signature-Merch-Collection-10-1024x1024.webp",
+  "images/773704365_1606257404550686_2578484667354754605_n-1024x768.webp",
+  "images/Download__5_.png",
+  "images/Dlr-muppet-show-50th-medallions-8208-2048x1536.jpg"
+ ],
+ "versions": [
+  {
+   "name": "Fozzie Bear (Puppet)",
+   "picture": "images/36438914135_c77b93b7cb_b.jpg",
+   "handsigns": "No",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Walt Disney World, Disney Cruise Line"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/FozzieBear.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Muppets"
+ ]
+}

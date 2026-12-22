@@ -1,0 +1,30 @@
+{
+ "name": "Sheriff of Nottingham",
+ "picture": "images/FDDbsU4WEAQrU7l__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "The Sheriff of Nottingham is a loyal enforcer of Prince John’s oppressive rule in Disney’s \"Robin Hood\" (1973). A towering wolf with a menacing presence, the Sheriff is charged with collecting taxes from the impoverished people of Nottingham, often resorting to intimidation and cruelty to do so. Though he is cunning and ruthless, he is also bumbling at times, making him a frequent target of Robin Hood’s clever tricks. The Sheriff’s unwavering loyalty to Prince John and his greedy nature contrast sharply with Robin Hood’s bravery and selflessness. As a key antagonist, he represents the harshness of the regime and adds tension and humor to the story.",
+ "autographbulk": [
+  "images/Autographs/SheriffOfNottingham_Var1.png",
+  "images/Autographs/SheriffOfNottingham_Var2.png"
+ ],
+ "otherbulk": [
+  "images/8ccef7f8aa7f8f40732b84bc8ea39bfb.jpg",
+  "images/60cd1b2b73a4b6fa94592e1435d80274.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/SheriffOfNottingham.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Robin Hood"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "name": "Handy Manny",
+ "picture": "images/3924365127_696955dc91_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "Handy Manny is the main character in Disney’s animated series \"Handy Manny.\" Manny Garcia is a friendly, skilled handyman who lives in the multicultural town of Sheetrock Hills. Known for his resourcefulness and problem-solving abilities, Manny helps his neighbors fix and build things with the assistance of his talking tools, each with their own unique personality. Manny is always patient and encouraging, teaching children the value of teamwork, cooperation, and perseverance. The show often incorporates Spanish vocabulary, promoting language learning and cultural diversity. Manny’s can-do attitude and dedication to helping others make him a positive role model for young viewers.",
+ "autographbulk": [
+  "images/Autographs/HandyManny_Var3.png",
+  "images/Autographs/HandyManny_Var1.png",
+  "images/Autographs/HandyManny_Var2.png",
+  "images/Autographs/HandyManny_Var4.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/HandyManny.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Playhouse Disney"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "name": "Ahsoka Tano",
+ "picture": "images/366779180_1306930866619233_4024701711238215601_n-700x1043__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
+ "notes": "Ahsoka Tano is a prominent character in the \"Star Wars\" universe, first appearing in Star Wars: The Clone Wars (2008). A Togruta and former Jedi Padawan to Anakin Skywalker, Ahsoka proves herself as a skilled fighter and leader throughout the Clone Wars. Despite her young age, she rises to prominence, earning respect from allies and enemies alike. After being wrongly accused of a crime, she leaves the Jedi Order, marking a significant turning point in her journey. Ahsoka later appears in Star Wars Rebels as an independent force fighting against the Empire, known for her resilience and strong moral compass.",
+ "autographbulk": [
+  "images/Autographs/Ahsoka_Var1.png",
+  "images/Autographs/Ahsoka_Var2.png",
+  "images/Autographs/Ahsoka_Var3.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Ahsoka.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

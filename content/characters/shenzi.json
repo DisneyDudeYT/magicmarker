@@ -1,0 +1,27 @@
+{
+ "name": "Shenzi",
+ "picture": "images/843f6e44de08c122271a05d27943c349__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World, Disneyland Paris, Disney On Ice",
+ "notes": "Shenzi, from Disney's The Lion King (1994), is the sharp-tongued leader of the hyena trio that serves as Scar's loyal followers. Alongside Banzai and Ed, Shenzi provides comic relief while also playing a significant role in Scar's plot to overthrow Mufasa. Cunning and opportunistic, she thrives on chaos and hunger for power, but her loyalty to Scar falters when his reign begins to crumble. Shenzi's character highlights the hyenas' blend of humor and menace in the story.",
+ "autographbulk": [
+  "images/Autographs/Shenzi_Var1.png"
+ ],
+ "otherbulk": [
+  "images/36.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Shenzi.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Lion King"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "name": "Meg",
+ "picture": "images/49718928871_f207e14659_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Megara, commonly known as Meg, is a witty and independent young woman from Disney’s Hercules. Having once made a deal with Hades to save the life of someone she loved, she finds herself bound to serve the Underworld's ruler. Sarcastic, quick-witted, and fiercely guarded, Meg often hides her vulnerable side behind a confident exterior. She meets Hercules while he is training to become a hero, initially becoming involved with him as part of Hades’ plan to defeat him. However, as she develops genuine feelings for Hercules, Meg must confront her past and decide where her loyalties truly lie.",
+ "autographbulk": [
+  "images/Autographs/Meg_Var1.png",
+  "images/Autographs/Meg_Var2.png",
+  "images/Autographs/Meg_Var3.png",
+  "images/Autographs/Meg_Var4.png",
+  "images/Autographs/Hercules_Meg.png"
+ ],
+ "otherbulk": [
+  "images/10f5732fb927003ffa0340647c371110.jpg",
+  "images/D9d2b1c6a20a87362848cac31b207772.jpg",
+  "images/36.jpg",
+  "images/476335497240-2.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Meg.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Hercules"
+ ]
+}

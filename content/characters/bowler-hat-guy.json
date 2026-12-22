@@ -1,0 +1,29 @@
+{
+ "name": "Bowler Hat Guy",
+ "picture": "images/14092161447_d56c0f44de_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "Bowler Hat Guy, also known as Goob or Michael Yagoobian, is the main antagonist in Disney's \"Meet the Robinsons.\" He is the former roommate of Lewis Robinson and, feeling neglected and bitter, grows up to seek revenge against him. Adopting the name Bowler Hat Guy, he partners with a sentient, villainous bowler hat named Doris. His character is a tragic figure shaped by past misfortunes, and despite his villainous actions, he adds depth and complexity to the story.",
+ "autographbulk": [
+  "images/Autographs/BowlerHatGuy_Var1.png",
+  "images/Autographs/BowlerHatGuy_Var2.png"
+ ],
+ "otherbulk": [
+  "images/9755481311_fd1c22eaf9_z.jpg",
+  "images/36.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/BowlerHatGuy.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Meet The Robinsons"
+ ]
+}

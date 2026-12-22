@@ -1,0 +1,34 @@
+{
+ "name": "Groot",
+ "picture": "images/Fvw6uCAWIAAcs3-__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+ "notes": "Groot is a character in the Marvel Cinematic Universe and Marvel Comics. He is a sentient tree-like creature and a member of the Guardians of the Galaxy. Groot communicates using the phrase \"I am Groot,\" which can convey different meanings depending on his inflection. Despite his limited vocabulary, Groot is fiercely loyal and possesses incredible strength and regenerative abilities. Portrayed by Vin Diesel in the MCU, Groot forms deep bonds with his fellow Guardians and plays a key role in their adventures, often providing comic relief and moments of unexpected heroism.",
+ "versions": [
+  {
+   "name": "Baby Groot",
+   "picture": "images/S-20180504194230.jpg",
+   "handsigns": "Unknown",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Walt Disney World"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Groot.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

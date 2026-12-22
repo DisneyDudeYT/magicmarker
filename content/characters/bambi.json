@@ -1,0 +1,26 @@
+{
+ "name": "Bambi",
+ "picture": "images/Mickey-Question.webp",
+ "handsigns": "Unknown",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Unknown",
+ "notes": "Bambi is the protagonist of Disney's classic film. He's a young white-tailed deer learning about life in the forest. Throughout the story, Bambi experiences the joys and challenges of growing up, facing dangers like hunters and loss. His journey teaches him resilience and courage as he matures into a future leader. Bambi's character embodies themes of growth and the circle of life, resonating with audiences of all ages.",
+ "otherbulk": [
+  "images/S-l1200__5_.webp",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Bambi.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Bambi"
+ ]
+}

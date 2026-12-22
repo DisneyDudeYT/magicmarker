@@ -1,0 +1,27 @@
+{
+ "name": "Aurora's Court",
+ "picture": "images/3353155869_dff76d7803_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Paris",
+ "notes": "Aurora's court used to stay for a few minutes after the short show in Castle Courtyard, in Disneyland Paris. As well as posing for photos, they do all have names and signed autographs too.",
+ "autographbulk": [
+  "images/Autographs/Aurora_sCourt_Var1.png",
+  "images/Autographs/Aurora_sCourt_Var2.png",
+  "images/Autographs/Aurora_sCourt_Var3.png",
+  "images/Autographs/Aurora_sCourt_Var4.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Mickey-Question.webp",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Disney Parks"
+ ]
+}

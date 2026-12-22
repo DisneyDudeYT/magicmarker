@@ -1,0 +1,32 @@
+{
+ "name": "Toulouse",
+ "picture": "images/8473846993_f41397e88b_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland",
+ "notes": "Toulouse is one of the three kittens from Disney's The Aristocats (1970). He is the middle child and is known for his mischievous and playful personality. With his orange fur and a knack for painting, Toulouse is the creative one in the family. He often tries to act tough but has a soft side when it comes to his family. Toulouse adds a sense of fun and energy to the film, and his adventures with his siblings, along with their loyal mother, Duchess, help him grow and learn valuable lessons about bravery and love.",
+ "autographbulk": [
+  "images/Autographs/Toulouse_Var1.png",
+  "images/Autographs/Toulouse_Var2.png"
+ ],
+ "otherbulk": [
+  "images/BDIXm6vCQAArV-f__2_.jpg",
+  "images/98350_hZyY.jpg",
+  "images/702752854_18108828154929573_9063572166771536775_n.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Toulouse.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Aristocats"
+ ]
+}

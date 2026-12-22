@@ -1,0 +1,29 @@
+{
+ "name": "Tweedle-Dum",
+ "picture": "images/14168692401_03f6f4f490_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+ "notes": "Tweedle Dum is one half of the comical duo Tweedle Dee and Tweedle Dum in \"Alice in Wonderland\". They are identical twins known for their nonsensical conversations and love of reciting poems. In the story, Tweedle Dum, like his brother, entertains Alice with their peculiar rhymes and antics. Despite their simple appearance, they offer Alice philosophical insights hidden within their ramblings, adding to the whimsical atmosphere of Wonderland.",
+ "autographbulk": [
+  "images/Autographs/TweedleDum_Var1.png"
+ ],
+ "otherbulk": [
+  "images/1_949b69fa0282ef8b7471826257a52c7d__3_.jpg",
+  "images/S-l1200__5_.webp",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/TweedleDum.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Alice In Wonderland"
+ ]
+}

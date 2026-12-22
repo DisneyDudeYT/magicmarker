@@ -1,0 +1,56 @@
+{
+ "name": "Buzz Lightyear",
+ "picture": "images/52393435780_bf827d7b5e_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Buzz Lightyear is a heroic and loyal Space Ranger from Pixar's Toy Story series. Initially unaware that he is a toy, Buzz believes himself to be a real intergalactic defender, equipped with a laser, wings, and an unshakable sense of duty. His journey begins when he meets Woody and learns the true meaning of teamwork, friendship, and embracing his identity as a toy. Buzz’s iconic catchphrase, \"To infinity and beyond,\" represents his boundless courage and optimism. Over the course of the series, he proves to be a brave leader and a steadfast friend, always ready to face challenges for those he cares about.",
+ "autographbulk": [
+  "images/Autographs/Buzz_Var1.png",
+  "images/Autographs/Buzz_Var2.png",
+  "images/Autographs/Buzz_Var3.png",
+  "images/Autographs/Buzz_Var4.png",
+  "images/Autographs/Buzz_Var5.png",
+  "images/Autographs/Buzz_Var6.png",
+  "images/Autographs/Buzz_Var7.png"
+ ],
+ "otherbulk": [
+  "images/0c39831678d6a0a5996663c84e56bb83.jpg",
+  "images/E41ca3875d4c061142228cc839c53f1b.jpg",
+  "images/IMG_0512.jpg",
+  "images/468405113_18007545362664852_6425864424645275629_n.jpg",
+  "images/23d6878375824f388159d1b878fedb52.jpg",
+  "images/Buzz_Lightyear__x2__-feat_Emperor_Zurg-__Ornament_by_Disney__-ToyStory2.jpg",
+  "images/Wdw-ear-hat-ornaments-0316.jpg",
+  "images/705520867_18393960910088274_5736189860121741085_n.jpg",
+  "images/76408_DEwR.jpg",
+  "images/66128_lyXQ.jpg",
+  "images/S-l1600__54_.webp",
+  "images/2412050290389M.jpg",
+  "images/Mug-Warmer-Toy-Story-Large-1024x492.webp",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HKTyZO-b0AAEukG.jpg",
+  "images/1_949b69fa0282ef8b7471826257a52c7d__1_.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Buzz_VarFRENCH.png",
+   "caption": "Buzz Lightyear's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Buzz.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Toy Story"
+ ]
+}

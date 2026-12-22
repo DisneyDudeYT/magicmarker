@@ -1,0 +1,25 @@
+{
+ "name": "Lady",
+ "picture": "images/Mickey-Question.webp",
+ "handsigns": "No",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Unknown",
+ "notes": "Lady is the main character in Disney's \"Lady and the Tramp.\" She is a refined cocker spaniel living a pampered life with her owners, Jim Dear and Darling. Lady's life changes when she meets Tramp, a street-smart stray, and together they have various adventures. Known for her gentle and loving nature, Lady's story highlights themes of love and loyalty.",
+ "otherbulk": [
+  "images/F7b3701322d81728882799ccd8d67564.jpg",
+  "images/51vDMwSs8LL._AC_UF1000_1000_QL80_.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Lady.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Lady and The Tramp"
+ ]
+}

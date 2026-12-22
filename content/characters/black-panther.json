@@ -1,0 +1,25 @@
+{
+ "name": "Black Panther",
+ "picture": "images/BlackPantherMAG_19-03-e1562971064605__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Black Panther, also known as T'Challa, is a superhero in the Marvel Cinematic Universe and Marvel Comics. He is the king of the fictional African nation of Wakanda, a technologically advanced society hidden from the world. T'Challa inherits the mantle of Black Panther, gaining enhanced abilities from a mystical herb and wearing a suit made of vibranium, the world's strongest metal. Portrayed by Chadwick Boseman in the MCU, Black Panther is known for his leadership, wisdom, and combat prowess. As both a ruler and a hero, T'Challa strives to protect his people while also addressing global issues, symbolizing themes of heritage, responsibility, and justice.",
+ "autographbulk": [
+  "images/Autographs/BlackPanther_Var1.png",
+  "images/Autographs/BlackPanther_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/BlackPanther.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

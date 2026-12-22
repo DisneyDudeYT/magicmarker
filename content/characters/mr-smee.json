@@ -1,0 +1,41 @@
+{
+ "name": "Mr Smee",
+ "picture": "images/14973603335_4aebc8e9b7_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney Cruise Line, Disney On Ice",
+ "notes": "Mr. Smee is Captain Hook’s loyal yet bumbling first mate in Disney’s \"Peter Pan\" (1953). Unlike the other pirates, Smee is gentle, good-natured, and often serves as a comic relief. He is fiercely devoted to Hook, though he doesn’t share his captain’s evil tendencies or obsession with Peter Pan. Smee often finds himself cleaning up after Hook’s schemes, offering well-meaning but often misguided advice. His kindhearted and slightly clumsy demeanor make him a lovable character, contrasting with the more menacing figures aboard the pirate ship. Despite his role as a pirate, Smee is more interested in peace than plunder.",
+ "autographbulk": [
+  "images/Autographs/Smee_Var3.png",
+  "images/Autographs/Smee_Var1.png",
+  "images/Autographs/Smee_Var5.png",
+  "images/Autographs/Smee_Var2.png",
+  "images/Autographs/Smee_Var4.png"
+ ],
+ "otherbulk": [
+  "images/C8fd299b24cc28f6160c7a197b4943d7.jpg",
+  "images/36.jpg",
+  "images/S-l1200__24_.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Smee_VarFRENCH.png",
+   "caption": "Mr Smee's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Smee.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Peter Pan"
+ ]
+}

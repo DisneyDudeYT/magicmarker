@@ -1,0 +1,25 @@
+{
+ "name": "Christmas Elves",
+ "picture": "images/5183578283_f8ff4c3c62_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland",
+ "notes": "Christmas Elves are festive seasonal characters who appear at select Disney Parks during Christmas celebrations. Serving as Santa Claus’s helpers from the North Pole, they assist with holiday preparations and bring plenty of Christmas cheer to the parks. Often dressed in colourful elf costumes, they interact with guests, pose for photographs, and help create a lively festive atmosphere. Their playful personalities and enthusiastic holiday spirit make them a charming part of Disney’s seasonal entertainment, welcoming visitors to celebrate the magic of Christmas.",
+ "autographbulk": [
+  "images/Autographs/Elf_Var1.png",
+  "images/Autographs/Elf_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Elf.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Holiday"
+ ]
+}

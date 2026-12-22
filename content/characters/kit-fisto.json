@@ -1,0 +1,24 @@
+{
+ "name": "Kit Fisto",
+ "picture": "images/13372662705_e91fa37465_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Kit Fisto is a Nautolan Jedi Master known for his calm demeanor, skill in combat, and strong connection to the Force in the Star Wars universe. With green skin, distinctive head-tentacles, and a signature wide smile, he is a memorable figure among the Jedi Order. A master of underwater combat and diplomacy, Kit Fisto plays key roles in the Clone Wars, fighting bravely against the Separatists. His agility and prowess with a green lightsaber make him a formidable warrior and a respected member of the Jedi Council.",
+ "autographbulk": [
+  "images/Autographs/KitFisto_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/KitFisto.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

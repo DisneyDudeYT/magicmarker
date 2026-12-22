@@ -1,0 +1,48 @@
+{
+ "name": "Elsa",
+ "picture": "images/16419664231_d261165145_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Elsa is the Snow Queen from Disney’s Frozen, known for her magical ability to create and control ice and snow. Initially afraid of her powers and the harm they might cause, Elsa isolates herself from others, including her younger sister Anna. After accidentally plunging Arendelle into an eternal winter, she learns to embrace her abilities and accept herself. Though often reserved and thoughtful, Elsa is deeply caring and devoted to her family. Her journey is one of self-discovery, courage, and learning that love can help her overcome fear and bring her powers under control.",
+ "autographbulk": [
+  "images/Autographs/Elsa_Var1.png",
+  "images/Autographs/Elsa_Var2.png",
+  "images/Autographs/Elsa_Var3.png",
+  "images/Autographs/Elsa_Var4.png",
+  "images/Autographs/Elsa_Var5.png",
+  "images/Autographs/Anna_Elsa.png",
+  "images/Autographs/Anna_Elsa_Var1.png",
+  "images/Autographs/Anna_Elsa_Var2.png"
+ ],
+ "otherbulk": [
+  "images/20140705-095547-35747414.jpg",
+  "images/Fc964e7c9f0851570c5da1d6b409b761.jpg",
+  "images/659587420_18324163813270173_6308169229393339644_n.jpg",
+  "images/14209951958_d057bee45f_o.jpg",
+  "images/Disney-frozen-elsa-handbag-ornament.jpg",
+  "images/46500.jpg",
+  "images/682366730_18391118281088274_6541751483229609976_n.jpg",
+  "images/682733402_18391119052088274_2783379676913662909_n.jpg",
+  "images/S-l1600_-_2026-11-02T143750.752.webp",
+  "images/64232_xXf3.jpg",
+  "images/62545_big.jpg",
+  "images/846430679_18627742978046384_674475983037136600_n.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Elsa.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Frozen"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "name": "Anger",
+ "picture": "images/GP0GGTRWYAEU1tW.jpg",
+ "handsigns": "No",
+ "cards": "Unknown",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland",
+ "notes": "Anger is one of the primary emotions in Disney-Pixar's film \"Inside Out.\" He is characterized by his fiery red appearance and short temper, often erupting into flames when upset. Voiced by Lewis Black, Anger is responsible for ensuring that Riley, the film's protagonist, responds appropriately to injustices and stands up for herself. Despite his intense and sometimes explosive nature, Anger ultimately cares deeply about Riley's well-being and works with the other emotions—Joy, Sadness, Fear, and Disgust—to help her navigate the complexities of her life.",
+ "autographbulk": [
+  "images/Autographs/Anger_Var2.png",
+  "images/Autographs/Anger_Var3.png",
+  "images/Autographs/Anger_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Anger.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Inside Out"
+ ]
+}

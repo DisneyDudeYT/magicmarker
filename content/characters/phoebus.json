@@ -1,0 +1,25 @@
+{
+ "name": "Phoebus",
+ "picture": "images/32187404963_3c2519f9b4_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Phoebus is a noble and courageous soldier in Disney's The Hunchback of Notre Dame (1996). Initially assigned to serve under Judge Frollo, he quickly becomes disillusioned by Frollo’s cruel methods. Guided by his strong moral compass, Phoebus defies orders to protect innocent lives. He forms a bond with Esmeralda, admiring her bravery and compassion, and ultimately joins her fight for justice. With his quick wit and bravery, Phoebus becomes a key ally to Quasimodo, proving his loyalty and heroism. His blend of humor, strength, and kindness makes him an essential figure in the story's fight against tyranny.",
+ "autographbulk": [
+  "images/Autographs/Phoebus_Var1.png",
+  "images/Autographs/Phoebus_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Phoebus.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Hunchback Of Notre Dame"
+ ]
+}

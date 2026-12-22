@@ -1,0 +1,35 @@
+{
+ "name": "Cheshire Cat",
+ "picture": "images/F7X92zpXoAALbEB__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland",
+ "notes": "The Cheshire Cat is a mysterious character in \"Alice in Wonderland\". Known for his distinctive grin and ability to appear and disappear at will, he serves as a guide for Alice in the surreal world of Wonderland. Despite his enigmatic nature, the Cheshire Cat offers cryptic advice and insights to Alice as she navigates through her journey. His whimsical personality adds to the surreal atmosphere of the story, making him one of its most memorable characters.",
+ "autographbulk": [
+  "images/Autographs/CheshireCat_Var1.png",
+  "images/Autographs/CheshireCat_Var2.png",
+  "images/Autographs/CheshireCat_Var3.png"
+ ],
+ "otherbulk": [
+  "images/S-l1200__5_.webp",
+  "images/S-l1600_-_2026-10-27T142259.454.webp",
+  "images/S-l1600_-_2026-10-27T142606.825.webp",
+  "images/S-l1200__24_.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/HKTyZO-b0AAEukG.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/CheshireCat.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Alice In Wonderland"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "name": "WALL-E",
+ "picture": "images/MG_2768__1_.jpg",
+ "handsigns": "Unknown",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "WALL-E (Waste Allocation Load Lifter: Earth-Class) is the titular character from Pixar's WALL-E. He is a small, industrious robot tasked with cleaning up Earth's trash after humanity abandons the planet. Over centuries of solitary work, WALL-E develops a curious and endearing personality, collecting trinkets and yearning for companionship. His life changes when he encounters EVE, a sleek, advanced probe sent to search for signs of life. WALL-E's innocence and determination drive him to follow EVE across the galaxy, sparking a journey of love, heroism, and environmental awareness. His charm lies in his expressive eyes and heartfelt actions, making him one of Pixar's most beloved characters.",
+ "autographbulk": [
+  "images/Autographs/WALL-E_EVE_Var1.png"
+ ],
+ "otherbulk": [
+  "images/0e0a01005fec49b217fabe8891702711.jpg",
+  "images/Bj16383.jpg",
+  "images/63911_yXGA.jpg",
+  "images/62442_big.jpg",
+  "images/46416_big.jpg",
+  "images/92717_03YZ.jpg",
+  "images/58313_big.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/WALL-E.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Wall-E"
+ ]
+}

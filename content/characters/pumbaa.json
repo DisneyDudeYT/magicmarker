@@ -1,0 +1,30 @@
+{
+ "name": "Pumbaa",
+ "picture": "images/6900917054_eecfc9e336_b__1_.jpg",
+ "handsigns": "No",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Pumbaa, from Disney's The Lion King (1994), is a kind-hearted and loyal warthog with a carefree attitude. Alongside his best friend Timon, Pumbaa embraces the \"Hakuna Matata\" lifestyle, offering guidance and humor to Simba during his time away from the Pride Lands. Despite his clumsy nature and self-consciousness about his odor, Pumbaa displays courage and compassion, standing by Simba when he faces Scar. His good-natured personality and love for life make him an unforgettable and cherished character.",
+ "autographbulk": [
+  "images/Autographs/Pumbaa_Var1.png"
+ ],
+ "otherbulk": [
+  "images/Screenshot_2025-01-09_145901.png",
+  "images/7shdl-lkab_2_ae483e9a-6446-4cef-82c9-70b87a449161.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Pumbaa.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Lion King"
+ ]
+}

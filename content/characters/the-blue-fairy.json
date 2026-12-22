@@ -1,0 +1,30 @@
+{
+ "name": "The Blue Fairy",
+ "picture": "images/28164356707_00d8146a9a_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney Cruise Line, Disney On Ice",
+ "notes": "The Blue Fairy is a mystical and benevolent character in Disney’s \"Pinocchio\" (1940). She grants Geppetto’s wish by bringing Pinocchio to life and serves as a guiding figure throughout the story. The Blue Fairy is the one who gives Pinocchio the chance to become a real boy, provided he proves himself to be brave, truthful, and unselfish. She embodies kindness, wisdom, and magic, often appearing at crucial moments to offer guidance or help Pinocchio when he goes astray. The Blue Fairy symbolizes hope, transformation, and the belief in second chances, playing a vital role in Pinocchio's journey toward becoming human.",
+ "autographbulk": [
+  "images/Autographs/BlueFairy_Var1.png",
+  "images/Autographs/BlueFairy_Var2.png",
+  "images/Autographs/BlueFairy_Var3.png"
+ ],
+ "otherbulk": [
+  "images/476334444214-2.jpg",
+  "images/HKTyZO-b0AAEukG.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/BlueFairy.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Pinocchio"
+ ]
+}

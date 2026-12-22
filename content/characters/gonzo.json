@@ -1,0 +1,52 @@
+{
+ "name": "Gonzo",
+ "picture": "images/Here-come-the-muppets2_-_Copy.png",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Walt Disney World",
+ "notes": "Gonzo, also known as \"The Great Gonzo,\" is the eccentric and fearless daredevil of the Muppets. Known for his bizarre stunts and unique charm, Gonzo embraces his individuality with pride. Whether he's attempting outlandish performances or philosophizing about being \"whatever,\" Gonzo's adventurous spirit and loyalty to his friends make him a beloved part of the Muppet family. His zany antics and offbeat humor always bring unexpected surprises to the group.",
+ "autographbulk": [
+  "images/Autographs/Gonzo_Var1.png",
+  "images/Autographs/Gonzo_Var2.png"
+ ],
+ "otherbulk": [
+  "images/80_178_1_med.jpeg",
+  "images/WDWHereComeMuppets-CharacterTraining08.jpg",
+  "images/Disney-s-all-star-movies.jpg",
+  "images/47310403_3f3d91bb82_c.jpg",
+  "images/54005_big.jpg",
+  "images/3143_big.jpg",
+  "images/S-l1600_-_2026-10-23T135410.333.webp",
+  "images/773623938_1605847727795074_5730116207387823963_n-768x1024.jpg",
+  "images/The-Muppets-Studio-Signature-Merch-Collection-10-1024x1024.webp",
+  "images/773704365_1606257404550686_2578484667354754605_n-1024x768.webp",
+  "images/774594405_18627024637021573_7725036701284240453_n.jpg",
+  "images/Download__5_.png"
+ ],
+ "versions": [
+  {
+   "name": "Gonzo (Puppet)",
+   "picture": "images/7_Muppets.jpg",
+   "handsigns": "No",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Walt Disney World, Disney Cruise Line"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Gonzo.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Muppets"
+ ]
+}

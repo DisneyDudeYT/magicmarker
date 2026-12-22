@@ -1,0 +1,39 @@
+{
+ "name": "Mary Poppins",
+ "picture": "images/4675f9dd7cce864bd24b23cdadbfb5af__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Mary Poppins is the magical nanny in Disney's \"Mary Poppins\" films. With her prim appearance and flying umbrella, she arrives at the Banks family's London home to care for children Jane and Michael. Mary brings enchantment and teaches valuable life lessons about imagination and family bonds. Her whimsical methods and transformative influence make her a beloved and timeless character.",
+ "autographbulk": [
+  "images/Autographs/MaryPoppins_Var3.png",
+  "images/Autographs/MaryPoppins_Var5.png",
+  "images/Autographs/MaryPoppins_Var4.png",
+  "images/Autographs/MaryPoppins_Var1.png",
+  "images/Autographs/MaryPoppins_Var2.png",
+  "images/Autographs/MaryPoppins_Var6.png",
+  "images/Autographs/Mary_Bert_Var1.png"
+ ],
+ "otherbulk": [
+  "images/540d9ac5eb0ca22b85fb390eabac9de6.jpg",
+  "images/B2faaca4c0ec7447fc9f76c3883c47f0.jpg",
+  "images/Photo-Dec-10-3-54-46-PM.jpg",
+  "images/73958752_o1.png",
+  "images/7509055880003-2.jpg",
+  "images/61672a2.jpg",
+  "images/New_Project.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MaryPoppins.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mary Poppins"
+ ]
+}

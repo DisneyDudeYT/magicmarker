@@ -1,0 +1,39 @@
+{
+ "name": "Mushu",
+ "picture": "images/8492533982_7565ea8220_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney On Ice",
+ "notes": "Mushu is a beloved character from Disney's \"Mulan.\" He is a small, comical dragon who serves as Mulan's guardian and sidekick. Voiced by Eddie Murphy, Mushu is quick-witted, brash, and determined to prove himself after being demoted from his former position as a guardian spirit. Despite his small size and lack of traditional dragon abilities, Mushu is fiercely loyal to Mulan and helps her navigate the challenges she faces while disguised as a soldier. His humor and heart make him a memorable and beloved character in the film.",
+ "autographbulk": [
+  "images/Autographs/Mushu_Var1.png",
+  "images/Autographs/Mushu_Var2.png",
+  "images/Autographs/Mushu_Var3.png"
+ ],
+ "otherbulk": [
+  "images/7babd0a828fb87dd7ccab4c7aca26d27.jpg",
+  "images/476335496748-2.jpg",
+  "images/Images__13_.jpg",
+  "images/77381_pniY.jpg",
+  "images/294c3eb9-c131-5415-9ea2-12ca63a6130c.webp"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Mushu_VarCHINESE.png",
+   "caption": "Mushu's CHINESE SIGNATURE"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Mushu.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mulan"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "Lord Henry Mystic",
+ "picture": "images/701102149_18602543233030040_1285144903359955226_n__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Hong Kong Disneyland",
+ "notes": "Lord Henry Mystic is an eccentric and wealthy adventurer, explorer, and collector who resides in Mystic Manor at Hong Kong Disneyland. A member of the Society of Explorers and Adventurers (S.E.A.), he has travelled the world gathering extraordinary artefacts and unusual treasures, which he displays throughout his magnificent home. Accompanied by his beloved pet monkey, Albert, Henry is fascinated by the history and mysteries behind his collection. His curiosity and passion for discovery are reflected in every room of the manor, where his remarkable discoveries tell stories of faraway lands, ancient civilisations, and the wonders of the world.",
+ "autographbulk": [
+  "images/Autographs/LordHenryMystic_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/LordHenryMystic.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Disney Parks"
+ ]
+}

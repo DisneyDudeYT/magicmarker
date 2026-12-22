@@ -1,0 +1,37 @@
+{
+ "name": "Rafiki",
+ "picture": "images/15944531368_482c8d0763_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Rafiki, from Disney's The Lion King (1994), is a wise and eccentric mandrill who serves as a spiritual guide to the Pride Lands. With his cryptic wisdom and unique sense of humor, Rafiki plays a pivotal role in helping Simba realize his true destiny. Through a memorable ritual, he reveals Simba’s connection to his father, Mufasa, and encourages him to embrace his responsibilities as king. Rafiki’s actions and insights symbolize the importance of self-discovery, tradition, and embracing one's role in the circle of life.",
+ "autographbulk": [
+  "images/Autographs/Rafiki_Var1.png",
+  "images/Autographs/Rafiki_Var2.png",
+  "images/Autographs/Rafiki_Var3.png",
+  "images/Autographs/Rafiki_Var4.png",
+  "images/Autographs/Rafiki_Var5.png",
+  "images/Autographs/Rafiki_Var6.png",
+  "images/Autographs/Rafiki_Var7.png",
+  "images/Autographs/Rafiki_Var8.png"
+ ],
+ "otherbulk": [
+  "images/7shdl-lkab_2_ae483e9a-6446-4cef-82c9-70b87a449161.jpg",
+  "images/Screenshot_2024-04-18_164446.png",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Rafiki.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Lion King"
+ ]
+}

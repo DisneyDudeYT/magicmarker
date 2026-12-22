@@ -1,0 +1,28 @@
+{
+ "name": "Clopin",
+ "picture": "images/GeHqHQwXkAEcaE2__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Clopin is a vibrant and enigmatic character from Disney's The Hunchback of Notre Dame (1996). Serving as the leader and storyteller of the gypsies, Clopin brings a theatrical flair to his every appearance. He narrates the film's story through the \"The Bells of Notre Dame\" and showcases his quick wit and flamboyant personality. Clopin is fiercely protective of his people, guiding them in their hidden sanctuary, the Court of Miracles. His humorous yet mysterious demeanor adds a dynamic energy to the film, balancing its darker themes with a sense of whimsy and resilience.",
+ "autographbulk": [
+  "images/Autographs/Clopin_Var1.png",
+  "images/Autographs/Clopin_Var2.png"
+ ],
+ "otherbulk": [
+  "images/7c9f4ac31a78ca0a27d705cd4d45f84e.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Clopin.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Hunchback Of Notre Dame"
+ ]
+}

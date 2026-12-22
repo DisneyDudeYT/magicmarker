@@ -1,0 +1,30 @@
+{
+ "name": "Clarice",
+ "picture": "images/Cadf25c7439e4ac81f3da7167ba7d9ed__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland",
+ "notes": "Clarice is a lesser-known but beloved Disney character who first appeared in the 1952 short film \"Two Chips and a Miss.\" She is a female chipmunk who caught the eye of both Chip and Dale, leading to a comical rivalry between the two. Clarice is portrayed as charming, elegant, and talented, often seen singing in a nightclub setting in her debut appearance. While she has only made a few appearances in Disney media, Clarice has become a fan-favorite character due to her role in the Chip and Dale cartoons, where she stands out with her distinct personality and style.",
+ "autographbulk": [
+  "images/Autographs/Clarice_Var1.png",
+  "images/Autographs/Clarice_Var2.png",
+  "images/Autographs/Clarice_Var3.png",
+  "images/Autographs/Clarice_Var4.png"
+ ],
+ "otherbulk": [
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Clarice.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mickey and Friends"
+ ]
+}

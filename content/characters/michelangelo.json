@@ -1,0 +1,25 @@
+{
+ "name": "Michelangelo",
+ "picture": "images/003.png",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Michelangelo is the free-spirited and fun-loving member of the Teenage Mutant Ninja Turtles. Armed with nunchaku, he brings a sense of humor and lightheartedness to every situation, often acting as the team's comic relief. Michelangelo has a love for pizza, skateboarding, and all things fun, but he is also a skilled ninja who steps up when the team needs him. His laid-back attitude hides a big heart, and his ability to connect with others makes him an essential part of the group's dynamic.",
+ "autographbulk": [
+  "images/Autographs/Michelangelo_Var2.png",
+  "images/Autographs/Michelangelo_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Michelangelo.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Teenage Mutant Ninja Turtles"
+ ]
+}

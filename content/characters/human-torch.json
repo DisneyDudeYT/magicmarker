@@ -1,0 +1,24 @@
+{
+ "name": "Human Torch",
+ "picture": "images/524126544_18521483905051382_7013422199116744515_n__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort",
+ "notes": "The Human Torch, also known as Johnny Storm, is the fiery and fearless member of the Fantastic Four. With the ability to engulf himself in flames, fly, and project heat, Johnny brings explosive power and a bold attitude to the team. He's known for his confident, thrill-seeking personality and his deep loyalty to his sister Sue Storm and his teammates. Beneath his flashy exterior, Johnny has a strong sense of justice and grows from a cocky hotshot into a true hero.",
+ "autographbulk": [
+  "images/Autographs/HumanTorch_TheThing_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/HumanTorch.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

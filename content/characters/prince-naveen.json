@@ -1,0 +1,33 @@
+{
+ "name": "Prince Naveen",
+ "picture": "images/4320629096_26e21e6640_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Prince Naveen is the charming and carefree prince from The Princess and the Frog (2009). Hailing from the fictional kingdom of Maldonia, Naveen initially lives a life of indulgence, relying on his royal status and charisma. His carefree attitude leads him to New Orleans, where he is transformed into a frog by the scheming Dr. Facilier. As a frog, Naveen meets Tiana, and their adventure through the bayou teaches him the value of hard work, humility, and love. Over time, he grows into a selfless and dependable partner, proving that true royalty comes from character, not just birthright. Naveen's transformation—both literal and figurative—plays a key role in the heartwarming story.",
+ "autographbulk": [
+  "images/Autographs/Naveen_Var1.png",
+  "images/Autographs/Naveen_Var2.png",
+  "images/Autographs/Tiana_Naveen_Var2.png",
+  "images/Autographs/Tiana_Naveen_Var1.png"
+ ],
+ "otherbulk": [
+  "images/A890d8be106177f9803be0c346eec7eb.jpg",
+  "images/906d401bfe8e7d3ddfdee776a5e2ce01.jpg",
+  "images/043b631729fdb171941f6e6e94d631e7.jpg",
+  "images/94c8d37f5d64a3890296cb8766e4d93a.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Naveen.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Princess and The Frog"
+ ]
+}

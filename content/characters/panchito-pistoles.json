@@ -1,0 +1,33 @@
+{
+ "name": "Panchito Pistoles",
+ "picture": "images/23962408153_671cee2314_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Panchito Pistoles is one of the three Caballeros from Disney's The Three Caballeros (1944). A lively and enthusiastic Mexican rooster, Panchito is known for his fiery personality and his love of music, especially the traditional Mexican style. He is often seen wielding a pair of pistols, adding to his adventurous and bold nature. Panchito is a loyal friend to Donald Duck and José Carioca, and together, the trio embarks on exciting adventures throughout the film. His charming and spirited character brings a lot of energy to the story, representing the vibrant culture and spirit of Mexico.",
+ "autographbulk": [
+  "images/Autographs/Panchito_Var1.png",
+  "images/Autographs/Panchito_Var2.png",
+  "images/Autographs/Donald_Var2.png"
+ ],
+ "otherbulk": [
+  "images/E64d7ad2035fc861c894189aad4ca7f9.jpg",
+  "images/Moonlight-magic-autograph-cards-1024x563.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Panchito.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Three Caballeros"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "name": "Besh",
+ "picture": "images/625991290_18115921654529255_5455214657983704184_n.jpg",
+ "handsigns": "No",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney Cruise Line",
+ "notes": "BDX Droids are small, bipedal explorer droids from the Star Wars universe, developed by Disney Imagineering. Designed to assist explorers and researchers, they are capable of walking, scanning their surroundings, and gathering information about their environment. Known for their expressive movements, playful personalities, and curious nature, they have appeared at several Disney Parks, including Disneyland, Walt Disney World, Tokyo Disneyland, and Disneyland Paris. The four droids are named Red, Grek, Oskar, and Besh, each featuring a different colour scheme and personality.",
+ "autographbulk": [
+  "images/Autographs/AutoMissing.png"
+ ],
+ "versions": [
+  {
+   "name": "Grek",
+   "picture": "images/709770837_18125246341715625_507459303490327642_n.jpg",
+   "handsigns": "No",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney Cruise Line"
+  },
+  {
+   "name": "Oskar",
+   "picture": "images/Gn4_qLJbgAA0PUa.jpg",
+   "handsigns": "No",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney Cruise Line"
+  },
+  {
+   "name": "Red",
+   "picture": "images/O1080147215606700927.jpg",
+   "handsigns": "No",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney Cruise Line"
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

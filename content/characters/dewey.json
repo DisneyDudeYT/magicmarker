@@ -1,0 +1,39 @@
+{
+ "name": "Dewey",
+ "picture": "images/5328623591_1c345dc806_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+ "notes": "Dewey is one of Scrooge McDuck's grandnephews, part of the trio known as Huey, Dewey, and Louie. He is distinguished by his blue attire, which includes a blue shirt and cap. Dewey is the middle brother, known for his adventurous spirit and curiosity. He is often portrayed as the most outgoing and adventurous of the three, eager to explore new places and uncover mysteries. Dewey is known for his quick thinking and resourcefulness, often finding creative solutions to the challenges he and his brothers encounter on their adventures with Uncle Scrooge. Despite his mischievous tendencies, Dewey cares deeply for his family and friends and is always ready to lend a helping hand when needed. Over time, he evolves as a character, developing unique interests and talents while navigating the exciting world of adventure alongside his brothers.",
+ "autographbulk": [
+  "images/Autographs/Dewey_Var1.png"
+ ],
+ "otherbulk": [
+  "images/S-l1200__5_.webp",
+  "images/Duck-nephews-wallet-3445-scaled.jpg",
+  "images/ShopDisney-disney-ducks-collection-ducktales-basball-cap.jpg",
+  "images/69585_big.jpg",
+  "images/46507_WsKH.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Dewey_VarFRENCH.png",
+   "caption": "Dewey's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Dewey.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Ducktales"
+ ]
+}

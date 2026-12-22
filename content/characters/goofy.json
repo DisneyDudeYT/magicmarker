@@ -1,0 +1,69 @@
+{
+ "name": "Goofy",
+ "picture": "images/D8e5e9b637b151dae96c6a5262d20555__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Goofy is an iconic Disney character celebrated for his endearing personality and comedic charm. With his tall, anthropomorphic dog appearance, Goofy is known for his clumsiness and trademark laugh, which have endeared him to audiences worldwide. Despite his penchant for mishaps, Goofy's heart of gold shines through in his unwavering loyalty and willingness to help his friends, particularly Mickey Mouse and Donald Duck. Whether he's embarking on adventures or simply enjoying life's simple pleasures, Goofy's infectious optimism and cheerful spirit continue to bring joy to audiences of all ages.",
+ "autographbulk": [
+  "images/Autographs/Goofy_Var1.png",
+  "images/Autographs/Goofy_Var2.png",
+  "images/Autographs/Goofy_Var4.png",
+  "images/Autographs/Goofy_Var5.png",
+  "images/Autographs/Goofy_Var6.png",
+  "images/Autographs/Goofy_Var7.png",
+  "images/Autographs/Goofy_Var8.png",
+  "images/Autographs/Goofy_VarFRENCH1.png"
+ ],
+ "otherbulk": [
+  "images/S-l1200__5_.webp",
+  "images/S-l1200__1_.webp",
+  "images/S-l1200__3_.jpg",
+  "images/New_Project_-_2026-10-19T122742.544.png",
+  "images/S-l1600_-_2026-12-12T123206.752.webp",
+  "images/IMG_5424.jpg",
+  "images/1a964c463862621.jpg",
+  "images/S-l1200__2_.webp",
+  "images/First_visit_ears2.jpg",
+  "images/Wdw-mickey-and-friends-merch-01.2025-0125.jpg",
+  "images/Screenshot_2024-04-28_124521.png",
+  "images/6bc8bd6ddaefa4be3d02b5f2f9e6fc92.jpg",
+  "images/S-l1200__24_.jpg",
+  "images/Bf12246469c976f5846809cc38a8e225.jpg",
+  "images/117982_xlfy.jpg",
+  "images/Thumbnail.jpg",
+  "images/S-l400.jpg",
+  "images/107196_fyip.jpg",
+  "images/81192_1lxk.jpg",
+  "images/48312_V09z.jpg",
+  "images/104509_DAHS.jpg",
+  "images/357_big.jpg",
+  "images/101719_8Uc2.jpg",
+  "images/59250_789M.jpg",
+  "images/118845_qPbE.jpg",
+  "images/99073822_3479006318779663_5321766248441184256_n.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Goofy_VarFRENCH.png",
+   "caption": "Goofy's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Goofy.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mickey and Friends"
+ ]
+}

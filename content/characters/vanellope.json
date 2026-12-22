@@ -1,0 +1,39 @@
+{
+ "name": "Vanellope",
+ "picture": "images/32793293598_286411658c_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Hong Kong Disneyland, Shanghai Disneyland",
+ "notes": "Vanellope von Schweetz is the spunky and independent racer from Wreck-It Ralph. Initially a glitch in the candy-themed game Sugar Rush, she is misunderstood and excluded by the other racers. However, she proves herself to be a skilled driver and a strong, loyal friend to Ralph. Vanellope's personality is characterized by her energetic and witty nature, and she quickly becomes a key figure in the story. Throughout Wreck-It Ralph and Ralph Breaks the Internet, Vanellope grows as she faces challenges, learns about her identity, and forges deep bonds with those around her, especially Ralph.",
+ "autographbulk": [
+  "images/Autographs/Vanellope_Var1.png",
+  "images/Autographs/Vanellope_Var2.png",
+  "images/Autographs/Vanellope_Var3.png",
+  "images/Autographs/Vanellope_Var4.png",
+  "images/Autographs/Vanellope_Var5.png",
+  "images/Autographs/Vanellope_Var6.png",
+  "images/Autographs/Ralph_Vanellope_Var1.png"
+ ],
+ "otherbulk": [
+  "images/468550990_10160809419828325_5388667988060103529_n.jpg",
+  "images/703009358_18108828178929573_7169831189614687618_n.jpg",
+  "images/52065_big.jpg",
+  "images/S-l1200__24_.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/HKTyZO-b0AAEukG.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Vanellope.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Wreck It Ralph"
+ ]
+}

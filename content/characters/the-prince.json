@@ -1,0 +1,32 @@
+{
+ "name": "The Prince",
+ "picture": "images/Aee7e36676b652c41d19e82752edb510__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "The Prince is the charming and romantic hero of Disney’s \"Snow White and the Seven Dwarfs\" (1937). Though his screen time is brief, he plays a pivotal role in Snow White’s story. From the moment he hears her singing at the wishing well, he is captivated by her beauty and voice, professing his love through a heartfelt serenade. Later, when he learns of her fate, the Prince is determined to find her, ultimately breaking the Evil Queen’s spell with true love’s kiss. His unwavering devotion and belief in love’s power make him a key symbol of hope and a perfect match for Snow White’s pure and kind heart.",
+ "autographbulk": [
+  "images/Autographs/SnowPrince_Var1.png",
+  "images/Autographs/SnowPrince_Var2.png",
+  "images/Autographs/SnowWhite_Prince_Var1.png"
+ ],
+ "otherbulk": [
+  "images/D45feff2cb62161320897e827c13f19f.jpg",
+  "images/Dfb2a24508933bf8d3672b9ef09a69c0.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HKTyZO-b0AAEukG.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/SnowPrince.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Snow White and The Seven Dwarfs"
+ ]
+}

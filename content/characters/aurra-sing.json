@@ -1,0 +1,28 @@
+{
+ "name": "Aurra Sing",
+ "picture": "images/Star-Wars-Weekends_Full_10761__1_.webp",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Aurra Sing is a deadly bounty hunter in the Star Wars universe, known for her pale skin, red hair, and a distinctive antenna on her head. Once a Jedi Padawan, she abandoned the Order and turned to a life of crime. Skilled with blasters and a lightsaber, Aurra becomes a feared assassin and mercenary. She is often seen working with notorious criminals and mentoring young Boba Fett. Her cunning, combat prowess, and ruthless nature make her a formidable adversary across the galaxy.",
+ "autographbulk": [
+  "images/Autographs/AurraSing_Var1.png",
+  "images/Autographs/AurraSing_Var2.png"
+ ],
+ "otherbulk": [
+  "images/5d25abaea81f20a249d5830961899b00.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/AurraSing.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "name": "Jack Sparrow",
+ "picture": "images/6211529487_f2c106fe65_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Captain Jack Sparrow is the iconic, eccentric pirate from Disney’s \"Pirates of the Caribbean\" film series. Known for his witty, unpredictable, and often self-serving nature, Jack is a skilled pirate with a unique approach to problem-solving. His charm, cleverness, and knack for talking his way out of trouble often mask his underlying intelligence and cunning. Though he frequently appears cowardly or disinterested in heroism, Jack has moments of bravery and loyalty, especially when it comes to protecting his beloved ship, the Black Pearl. His flamboyant personality, distinct swagger, and unpredictable behavior make him a memorable and beloved character, balancing humor with high-seas adventure.",
+ "autographbulk": [
+  "images/Autographs/JackSparrow_Var4.png",
+  "images/Autographs/JackSparrow_Var2.png",
+  "images/Autographs/JackSparrow_Var1.png",
+  "images/Autographs/JackSparrow_Var3.png"
+ ],
+ "otherbulk": [
+  "images/Ebb0c0f29230f3950b4a77111daeee7e.jpg",
+  "images/DHcay0YXgAAq093.jpg",
+  "images/Pl2.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/JackSparrow.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Pirates Of The Caribbean"
+ ]
+}

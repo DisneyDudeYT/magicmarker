@@ -1,0 +1,32 @@
+{
+ "name": "Hiro",
+ "picture": "images/419991059_2139936492843183_5655330665496140051_n__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Hiro Hamada is the protagonist of Disney's \"Big Hero 6,\" a young robotics prodigy living in San Fransokyo. After a personal tragedy, he forms a bond with Baymax, a healthcare robot created by his brother. Initially motivated by revenge, Hiro learns the importance of teamwork and using his skills for good. With his friends, he becomes a true hero, protecting the city from danger. Hiro's journey teaches him valuable lessons about empathy and perseverance, resonating with audiences of all ages.",
+ "autographbulk": [
+  "images/Autographs/Hiro_Var1.png",
+  "images/Autographs/Hiro_Baymax.png",
+  "images/Autographs/Hiro_Baymax_Var1.png",
+  "images/Autographs/Hiro_Baymax_Var3.png"
+ ],
+ "otherbulk": [
+  "images/B18OxWzIYAAfuW3.jpg",
+  "images/4cfb41da571a7ff334e4f1501f173c67.jpg",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Hiro.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Big Hero 6"
+ ]
+}

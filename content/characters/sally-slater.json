@@ -1,0 +1,26 @@
+{
+ "name": "Sally Slater",
+ "picture": "images/43467784570_95e1a4d761_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Sally Slater, also known as the Tightrope Walker, is a hauntingly elegant figure from Disney's The Haunted Mansion. She is depicted as a graceful young woman balancing delicately on a tightrope above a hungry alligator in the stretching room portrait gallery. Her serene expression and poise contrast sharply with the peril below, embodying the mansion's mix of elegance and dark humor. Sally Slater's image has become one of the most iconic and memorable parts of the attraction.",
+ "autographbulk": [
+  "images/Autographs/SallySlater_Var1.png",
+  "images/Autographs/SallySlater_Var2.png",
+  "images/Autographs/SallySlater_Var3.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/SallySlater.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Haunted Mansion"
+ ]
+}

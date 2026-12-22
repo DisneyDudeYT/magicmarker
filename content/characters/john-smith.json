@@ -1,0 +1,28 @@
+{
+ "name": "John Smith",
+ "picture": "images/25478428833_73bd3be817_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+ "notes": "John Smith is a key character in Disney's \"Pocahontas\" (1995). He is an English explorer and soldier, known for his bravery, adventurous spirit, and leadership. When he arrives in the New World with the Virginia Company, John initially views the land and its inhabitants through the lens of conquest and exploration. However, after meeting Pocahontas, his perspective shifts as he learns from her about the importance of harmony, respect for nature, and understanding different cultures. Over the course of the film, John Smith's character transforms from a bold adventurer to a more thoughtful and compassionate individual, willing to stand up for peace and mutual respect between his people and Pocahontas' tribe. His relationship with Pocahontas is central to his personal growth, making him a more empathetic and open-minded character.",
+ "autographbulk": [
+  "images/Autographs/JohnSmith_Var2.png",
+  "images/Autographs/JohnSmith_Var1.png"
+ ],
+ "otherbulk": [
+  "images/B69f0683cd459c8c294d1c4c72a3e999.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/JohnSmith.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Pocahontas"
+ ]
+}

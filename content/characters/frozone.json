@@ -1,0 +1,30 @@
+{
+ "name": "Frozone",
+ "picture": "images/2023-wdw-dhs-hollywood-studios-frozone-meet-and-greet2__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Frozone, whose real name is Lucius Best, is a charismatic and cool-headed superhero from Disney and Pixar's The Incredibles (2004). With the power to create and manipulate ice, Frozone is a loyal friend and ally to the Parr family, often assisting them in their heroic endeavors. His quick wit and calm demeanor make him a standout character, as does his humorous dynamic with his wife, who hilariously disapproves of his superhero antics. Frozone's icy abilities and unwavering loyalty cement his place as a fan-favorite.",
+ "autographbulk": [
+  "images/Autographs/Frozone_Var1.png",
+  "images/Autographs/Frozone_Var2.png",
+  "images/Autographs/Frozone_Var3.png",
+  "images/Autographs/Frozone_Var4.png"
+ ],
+ "otherbulk": [
+  "images/Abbba0cb7a736c5a55edd5ed1b09243b.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Frozone.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Incredibles"
+ ]
+}

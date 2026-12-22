@@ -1,0 +1,35 @@
+{
+ "name": "Hercules",
+ "picture": "images/404ceab5ca4c80df3f386e1e9816ad59__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shangai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Hercules is the legendary hero and son of Zeus and Hera from Disney’s Hercules. Born with extraordinary strength, he is taken from Mount Olympus as a baby and raised among mortals after Hades attempts to remove him from the gods’ world. Determined to discover where he truly belongs, Hercules trains under the satyr Philoctetes and sets out to become a true hero. Despite his incredible strength, he is kind-hearted, humble, and sometimes awkward, often struggling to understand his own abilities. Through his adventures, he learns that being a hero is not about fame or strength, but the courage to put others before himself.",
+ "autographbulk": [
+  "images/Autographs/Hercules_Var1.png",
+  "images/Autographs/Hercules_Var2.png",
+  "images/Autographs/Hercules_Var3.png",
+  "images/Autographs/Hercules_Meg.png"
+ ],
+ "otherbulk": [
+  "images/10f5732fb927003ffa0340647c371110.jpg",
+  "images/Screenshot_2024-05-06_171010.png",
+  "images/Dhs-disney-animation-hercules-pegasus-1024x768.webp",
+  "images/812903741_18634463488010063_8225663611238595556_n.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Hercules.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Hercules"
+ ]
+}

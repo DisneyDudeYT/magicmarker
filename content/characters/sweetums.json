@@ -1,0 +1,29 @@
+{
+ "name": "Sweetums",
+ "picture": "images/43476092_10156615707785690_3804204743413202944_n__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disney Cruise Line",
+ "notes": "Sweetums is a large, furry Muppet known for his imposing appearance but gentle nature. Despite his monstrous look, he’s a soft-hearted character who often plays the role of the lovable brute. He’s known for his loud voice, enthusiasm, and occasional mischief. Sweetums is also noted for his physical comedy, often getting involved in slapstick moments or chasing after characters in the Muppet productions, bringing a mix of comedy and warmth to his scenes.",
+ "autographbulk": [
+  "images/Autographs/Sweetums_Var3.png",
+  "images/Autographs/Sweetums_Var1.png",
+  "images/Autographs/Sweetums_Var2.png"
+ ],
+ "otherbulk": [
+  "images/Unnamed__80_.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Sweetums.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Muppets"
+ ]
+}

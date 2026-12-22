@@ -1,0 +1,29 @@
+{
+ "name": "Miguel",
+ "picture": "images/51787238636_7a8005ce0e_z__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Miguel is the protagonist of Disney Pixar's \"Coco,\" a young boy with a passion for music. He embarks on a journey to uncover family secrets and pursue his dream despite obstacles. Through his adventures in the Land of the Dead, Miguel learns about the importance of family, identity, and following his passion. Miguel's story resonates with audiences for its themes of love, heritage, and pursuing dreams.",
+ "autographbulk": [
+  "images/Autographs/Miguel_Var1.png",
+  "images/Autographs/Miguel_Var2.png",
+  "images/Autographs/Miguel_Var3.png"
+ ],
+ "otherbulk": [
+  "images/HKTyZO-b0AAEukG.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Miguel.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "CoCo"
+ ]
+}

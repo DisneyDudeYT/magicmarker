@@ -1,0 +1,28 @@
+{
+ "name": "Koda",
+ "picture": "images/Koda-walt-disney-theme-parks-41424010-682-1024__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+ "notes": "Koda is a character in Disney's \"Brother Bear,\" a spirited young bear who befriends the protagonist, Kenai. He's playful and curious but also carries a sense of loneliness for his lost mother. Throughout the film, Koda's friendship with Kenai teaches them both valuable lessons about acceptance and family. Koda's infectious enthusiasm and loyalty make him a beloved character in \"Brother Bear.\"",
+ "autographbulk": [
+  "images/Autographs/Koda_Var1.png",
+  "images/Autographs/Koda_Var2.png"
+ ],
+ "otherbulk": [
+  "images/DVC-Moonlight-Magic-Character-Cards-1024x768__1_.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Koda.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Brother Bear"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "Rosetta",
+ "picture": "images/A3edd0cc8564b63a8c87426d365e915a__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disney On Ice",
+ "notes": "Rosetta is a charming and elegant garden fairy from Disney's Tinker Bell series. She is known for her love of beauty and her dedication to nurturing and caring for plants and flowers in Pixie Hollow. Rosetta has a sweet Southern accent and a refined sense of style, often offering advice to her friends on appearance and manners. Despite her delicate demeanor, she is brave and resourceful, always willing to lend a helping hand in adventures. Rosetta's cheerful personality and devotion to her craft make her a beloved member of Tinker Bell's circle of fairy friends.",
+ "autographbulk": [
+  "images/Autographs/Rosetta_Var1.png",
+  "images/Autographs/Rosetta_Var2.png",
+  "images/Autographs/Rosetta_Var3.png",
+  "images/Autographs/Rosetta_Var4.png"
+ ],
+ "otherbulk": [
+  "images/Dsc01255.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Rosetta.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Tinkerbell"
+ ]
+}

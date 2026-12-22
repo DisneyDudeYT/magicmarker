@@ -1,0 +1,28 @@
+{
+ "name": "Nala",
+ "picture": "images/1110792506_d3cf865a7e_o__1_.jpg",
+ "handsigns": "No",
+ "cards": "Unknown",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney On Ice",
+ "notes": "Nala, from Disney's The Lion King (1994), is Simba's childhood friend and eventual queen of the Pride Lands. Brave, intelligent, and resourceful, Nala is instrumental in inspiring Simba to confront his past and reclaim his rightful place as king. After growing up under Scar’s oppressive rule, Nala leaves the Pride Lands to seek help and reunites with Simba in the jungle. Her strength and determination not only aid in overthrowing Scar but also symbolize the enduring loyalty and love that help restore the Pride Lands to their former glory.",
+ "autographbulk": [
+  "images/Autographs/Nala_Var1.png"
+ ],
+ "otherbulk": [
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Nala.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Lion King"
+ ]
+}

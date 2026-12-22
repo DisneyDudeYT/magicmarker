@@ -1,0 +1,24 @@
+{
+ "name": "Logray",
+ "picture": "images/9466030069_22d95a6f95_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Logray is the wise and mystical shaman of the Ewok tribe on the forest moon of Endor in the Star Wars universe. Recognized for his ceremonial headdress and staff, he serves as a spiritual leader, using his knowledge of ancient traditions and natural remedies to guide his people. Logray initially views the Rebels with suspicion but later aids them in their fight against the Empire. His deep connection to the forest and his tribe’s heritage highlights the Ewoks' bond with their environment and their role in the Galactic Civil War.",
+ "autographbulk": [
+  "images/Autographs/Logray_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Logray.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

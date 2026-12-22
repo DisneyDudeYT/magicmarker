@@ -1,0 +1,28 @@
+{
+ "name": "Darth Maul",
+ "picture": "images/30851050646_c0cf33deb4_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
+ "notes": "Darth Maul is a fearsome Sith Lord introduced in \"The Phantom Menace\" (1999). Known for his menacing red and black face paint, double-bladed lightsaber, and martial prowess, Maul serves as the apprentice to Darth Sidious. He is tasked with eliminating Jedi and serving the Sith's goal of galactic domination. Maul first battles Qui-Gon Jinn and Obi-Wan Kenobi in a duel on Naboo, where he is ultimately defeated and presumed dead. However, Maul survives, returning in \"Star Wars: The Clone Wars\" and \"Star Wars: Rebels,\" where he seeks revenge against both the Jedi and Sith. His quest for power, vengeance, and his complex character arc make him one of the most iconic villains in the \"Star Wars\" saga.",
+ "autographbulk": [
+  "images/Autographs/DarthMaul_Var1.png",
+  "images/Autographs/DarthMaul_Var2.png"
+ ],
+ "otherbulk": [
+  "images/5d25abaea81f20a249d5830961899b00.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/DarthMaul.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

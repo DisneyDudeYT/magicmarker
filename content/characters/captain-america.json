@@ -1,0 +1,29 @@
+{
+ "name": "Captain America",
+ "picture": "images/Bhm06k8CMAACzZK__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Captain America, also known as Steve Rogers, is a superhero in the Marvel Cinematic Universe and Marvel Comics. Originally a frail young man, he is transformed into a super-soldier during World War II. He wields a vibranium shield and embodies courage and patriotism. Portrayed by Chris Evans in the MCU, Captain America is a key member of the Avengers, known for his strong sense of justice and leadership.",
+ "autographbulk": [
+  "images/Autographs/CaptainAmerica_Var1.png",
+  "images/Autographs/CaptainAmerica_Var2.png",
+  "images/Autographs/CaptainAmerica_Var3.png"
+ ],
+ "otherbulk": [
+  "images/705988636_18394550548088274_5319098024293239765_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/CaptainAmerica.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "Darkwing Duck",
+ "picture": "images/EEHKMBhVAAMnbOM__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "Darkwing Duck is the alter ego of Drake Mallard, a superhero crimefighter in the animated series of the same name. With his sidekick Launchpad McQuack and daughter Gosalyn, Darkwing battles villains in St. Canard, using his wit and catchphrase, \"Let's get dangerous!\" Despite his occasional bumbling, Darkwing Duck embodies themes of heroism and justice, standing up for what's right in Disney's animated universe.",
+ "autographbulk": [
+  "images/Autographs/DarkwingDuck_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/DarkwingDuck.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Darkwing Duck"
+ ]
+}

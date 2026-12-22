@@ -1,0 +1,25 @@
+{
+ "name": "Leonardo",
+ "picture": "images/25079630883_13e87f0aa0_o-transformed.jpeg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Leonardo is the disciplined and focused leader of the Teenage Mutant Ninja Turtles. Wielding dual katanas, he is dedicated to mastering his ninja skills and upholding the teachings of his sensei, Master Splinter. Often acting as the moral compass of the group, Leonardo strives to keep his brothers united and on the path of righteousness. While his commitment to leadership sometimes causes tension within the team, his unwavering sense of duty and bravery make him a steadfast protector of justice.",
+ "autographbulk": [
+  "images/Autographs/Leonardo_Var2.png",
+  "images/Autographs/Leonardo_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Leonardo.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Teenage Mutant Ninja Turtles"
+ ]
+}

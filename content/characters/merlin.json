@@ -1,0 +1,29 @@
+{
+ "name": "Merlin",
+ "picture": "images/52393870271_e6ff0864c0_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+ "notes": "Merlin, the legendary wizard in Disney's The Sword in the Stone (1963), is a wise and eccentric sorcerer tasked with guiding young Arthur toward his destiny as king. With his long white beard and blue robes, Merlin is known for his magical powers and his humorous, often unpredictable nature. He uses his magic to teach Arthur life lessons, often transforming both of them into different animals to explore the world. Despite his vast knowledge and abilities, Merlin's approach is playful, focusing on teaching Arthur to think for himself and be kind and courageous. He remains a key figure in Arthur's growth into a wise and just ruler.",
+ "autographbulk": [
+  "images/Autographs/Merlin_Var1.png"
+ ],
+ "otherbulk": [
+  "images/Ec02307361da25ea79324ac8011dac20.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Merlin.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Sword In The Stone"
+ ]
+}

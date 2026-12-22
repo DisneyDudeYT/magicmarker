@@ -1,0 +1,35 @@
+{
+ "name": "Prince Eric",
+ "picture": "images/33171562826_f41cff4392_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Prince Eric is the charming and kind-hearted prince in Disney’s The Little Mermaid. A seafaring adventurer, he dreams of finding true love and is captivated by the mysterious girl who saves him after a shipwreck. Unaware that Ariel is the one who rescued him, Eric is drawn to her when she appears on land. His bravery and loyalty shine as he helps Ariel confront Ursula and restore peace to the sea. Eric’s bond with Ariel grows into a lasting love, and together they unite their two worlds in a timeless fairy tale romance.",
+ "autographbulk": [
+  "images/Autographs/Eric_Var1.png",
+  "images/Autographs/Eric_Var2.png",
+  "images/Autographs/Eric_Var3.png",
+  "images/Autographs/Eric_Max.png",
+  "images/Autographs/Eric_Max_Var1.png"
+ ],
+ "otherbulk": [
+  "images/6bdca55b644dc7168f0f76308d53c712.jpg",
+  "images/30c4ef8db573ffed059cf28eb02e6230.jpg",
+  "images/B0272b17e679f5efa5e096093ebc27b1.jpg",
+  "images/116281_hNwd.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Eric.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Little Mermaid"
+ ]
+}

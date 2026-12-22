@@ -1,0 +1,31 @@
+{
+ "name": "Sofia The First",
+ "picture": "images/43c932ffbcad9b2bc35b347f19086f73__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
+ "notes": "Sofia the First is the main character of the Disney Junior animated series. Overnight, she becomes a princess when her mother marries the king. Throughout the series, Sofia learns about kindness, friendship, and courage while navigating royal life. With the help of her magical amulet, she receives guidance from Disney Princesses and other magical creatures. Sofia embodies themes of kindness, resilience, and staying true to oneself, teaching young viewers valuable lessons about empathy and embracing uniqueness.",
+ "autographbulk": [
+  "images/Autographs/SofiaTheFirst_Var1.png",
+  "images/Autographs/SofiaTheFirst_Var2.png",
+  "images/Autographs/SofiaTheFirst_Var3.png",
+  "images/Autographs/SofiaTheFirst_Var4.png"
+ ],
+ "otherbulk": [
+  "images/Princess-sofia-disney-junior-signature.jpg",
+  "images/Will_you_sign_our_yearbook_.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/SofiaTheFirst.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Disney Junior"
+ ]
+}

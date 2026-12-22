@@ -1,0 +1,32 @@
+{
+ "name": "Bean Bunny",
+ "picture": "images/Here-come-the-muppets.png",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Walt Disney World",
+ "notes": "Bean Bunny is a small, energetic Muppet character from \"The Muppet Babies\" and various Muppet specials. Known for his large ears and shy, often nervous personality, Bean is portrayed as a cute and determined little bunny. Despite his small size, he’s brave and eager to help others, often showing great enthusiasm for adventures, though sometimes finding himself in humorous situations because of his nerves. Bean's innocent and lovable nature made him a memorable Muppet, especially in his role as a supporting character in the larger Muppet ensemble.",
+ "autographbulk": [
+  "images/Autographs/BeanBunny_Var1.png"
+ ],
+ "otherbulk": [
+  "images/80_178_1_med.jpeg",
+  "images/WDWHereComeMuppets-CharacterTraining08.jpg",
+  "images/S-l1600_-_2026-10-23T135410.333.webp",
+  "images/773623938_1605847727795074_5730116207387823963_n-768x1024.jpg",
+  "images/The-Muppets-Studio-Signature-Merch-Collection-10-1024x1024.webp",
+  "images/774594405_18627024637021573_7725036701284240453_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/BeanBunny.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Muppets"
+ ]
+}

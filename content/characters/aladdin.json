@@ -1,0 +1,64 @@
+{
+ "name": "Aladdin",
+ "picture": "images/F59d460bdf5af6b3f4d11830ad0dddbb__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Aladdin, the beloved protagonist of Disney's animated classic, hails from the bustling city of Agrabah. His fate takes a remarkable turn when he chances upon a mystical lamp containing a powerful genie. Empowered by his newfound ally, Aladdin embarks on a quest to win the heart of Princess Jasmine and thwart the sinister schemes of the villainous Jafar. With courage, resourcefulness, and a heart full of love, Aladdin's story unfolds as a captivating adventure of self-discovery and triumph.",
+ "autographbulk": [
+  "images/Autographs/Aladdin_Var1.png",
+  "images/Autographs/Aladdin_Var2.png",
+  "images/Autographs/Aladdin_Var3.png",
+  "images/Autographs/Aladdin_Var4.png",
+  "images/Autographs/Prince_Ali_Var1.png"
+ ],
+ "otherbulk": [
+  "images/1900-Park-Fare-Autograph-Card.jpg",
+  "images/E9892ba11e522385d2d1646dbfb45aae.jpg",
+  "images/55789b9bdd1a599128af87df279b7387.jpg",
+  "images/S-l1200__5_.webp",
+  "images/IMG_5418.jpg",
+  "images/Screenshot_2024-04-28_124558.png",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Prince Ali.png",
+   "caption": "Prince Ali VARIANT"
+  }
+ ],
+ "versions": [
+  {
+   "name": "Prince Ali",
+   "picture": "images/C511317b1683edf103440bf049b6a81c.jpg",
+   "handsigns": "Yes",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+   "mainautographs": [
+    {
+     "picture": "images/Autographs/Prince Ali.png",
+     "caption": ""
+    }
+   ]
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Aladdin.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Aladdin"
+ ]
+}

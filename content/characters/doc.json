@@ -1,0 +1,39 @@
+{
+ "name": "Doc",
+ "picture": "images/98cd7fd32b0715d066113f05237b665e__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney On Ice",
+ "notes": "Doc is the leader of the seven dwarfs in Disney’s \"Snow White and the Seven Dwarfs\" (1937). Recognized by his glasses and slightly flustered speech, Doc is wise, kind-hearted, and often takes charge of the group. Though he occasionally mixes up his words in his eagerness to speak, his intelligence and thoughtfulness shine through as he guides the dwarfs in their decisions. Doc is the first to suggest helping Snow White and ensuring her safety, showing his caring and protective nature. As the most level-headed of the group, he balances the dwarfs' contrasting personalities, embodying a sense of responsibility and warm-hearted leadership.",
+ "autographbulk": [
+  "images/Autographs/Doc_Var1.png",
+  "images/Autographs/Doc_Var2.png"
+ ],
+ "otherbulk": [
+  "images/S-l1200__5_.webp",
+  "images/Where-to-find-the-characters-at-mickey-not-so-scary-halloween-party-39-450x600.jpg.webp",
+  "images/New_Project_-_2026-09-17T083116.972.png",
+  "images/10414529985_89dbc30765_o.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/1_949b69fa0282ef8b7471826257a52c7d__3_.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Doc_VarFRENCH.png",
+   "caption": "Doc's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Doc.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Snow White and The Seven Dwarfs"
+ ]
+}

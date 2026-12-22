@@ -1,0 +1,25 @@
+{
+ "name": "April O'Neil",
+ "picture": "images/Found-some-pics-of-my-grandparents-meeting-april-and-the-v0-u39un6tact2b1__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "April O'Neil is the trusted human ally and friend of the Teenage Mutant Ninja Turtles. A resourceful and fearless reporter, she often finds herself caught up in the Turtles' adventures, helping them navigate the human world and uncovering dangerous plots. April’s intelligence, quick thinking, and determination make her a valuable member of the team. She shares a special bond with the Turtles, especially Donatello, and her bravery and loyalty never waver in the face of danger.",
+ "autographbulk": [
+  "images/Autographs/AprilONeil_Var1.png",
+  "images/Autographs/AprilONeil_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/AprilONeil.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Teenage Mutant Ninja Turtles"
+ ]
+}

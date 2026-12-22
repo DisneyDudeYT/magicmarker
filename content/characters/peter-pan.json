@@ -1,0 +1,47 @@
+{
+ "name": "Peter Pan",
+ "picture": "images/6480083293_e27147612b_z__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Peter Pan is the adventurous and mischievous boy who never grows up, from Disney’s \"Peter Pan\" (1953), based on J.M. Barrie's novel. He lives in Neverland, a magical island where he leads the Lost Boys and spends his time battling pirates, particularly Captain Hook. Brave, carefree, and playful, Peter values fun and freedom above all. His ability to fly and his eternal youth make him a symbol of childhood wonder and imagination. Though Peter avoids responsibility and maturity, his loyalty to his friends, especially Wendy and Tinker Bell, shows his caring side.",
+ "autographbulk": [
+  "images/Autographs/PeterPan_Var6.png",
+  "images/Autographs/PeterPan_Var7.png",
+  "images/Autographs/PeterPan_Var1.png",
+  "images/Autographs/PeterPan_Var3.png",
+  "images/Autographs/PeterPan_Var5.png",
+  "images/Autographs/PeterPan_Var2.png",
+  "images/Autographs/PeterPan_Var4.png",
+  "images/Autographs/Peter_Wendy_Var1.png",
+  "images/Autographs/Peter_Wendy_Var2.png",
+  "images/Autographs/Peter_Wendy_Var3.png"
+ ],
+ "otherbulk": [
+  "images/C8fd299b24cc28f6160c7a197b4943d7.jpg",
+  "images/Photo-Dec-10-3-55-44-PM.jpg",
+  "images/00dfcdcade324b330221ec290d37f4a5.jpg",
+  "images/Screenshot_2024-09-12_134643.png",
+  "images/S-l1200__5_.webp",
+  "images/Disneyland-peter-pan-collection-carved-trunk-mug.jpg",
+  "images/36224_big.jpg",
+  "images/805853972_1508926401262140_8366737873581625254_n.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/PeterPan.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Peter Pan"
+ ]
+}

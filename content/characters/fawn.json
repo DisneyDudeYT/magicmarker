@@ -1,0 +1,29 @@
+{
+ "name": "Fawn",
+ "picture": "images/4045713692_c2c3a9d796_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disney On Ice",
+ "notes": "Fawn is a warm and spirited animal fairy featured in Disney's Tinker Bell series. Known for her deep love and understanding of animals, Fawn possesses the ability to communicate with and care for creatures of all shapes and sizes, often acting as their protector. Her playful and adventurous personality sometimes lands her in tricky situations, but her kind heart and unwavering belief in the good of others shine through. In Tinker Bell and the Legend of the NeverBeast, Fawn forms a touching bond with Gruff, a mysterious and misunderstood creature, showcasing her bravery and compassion as she works to prove his true nature and save Pixie Hollow from impending danger. Her story highlights the importance of trust, understanding, and embracing differences.",
+ "autographbulk": [
+  "images/Autographs/Fawn_Var1.png",
+  "images/Autographs/Fawn_Var2.png",
+  "images/Autographs/Fawn_Var3.png"
+ ],
+ "otherbulk": [
+  "images/Dsc01255.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Fawn.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Tinkerbell"
+ ]
+}

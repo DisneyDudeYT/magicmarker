@@ -1,0 +1,30 @@
+{
+ "name": "Jaq",
+ "picture": "images/E8eeb91bf2bcca2bed43ebc2e3711a24__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney Cruise Line, Disney On Ice",
+ "notes": "Jaq is a character in Disney's \"Cinderella,\" a small, brave mouse and one of Cinderella's closest friends. He displays courage and resourcefulness, often leading the other mice in their efforts to help Cinderella. Jaq's character embodies themes of loyalty and bravery, proving to be a valuable ally to Cinderella in her journey to find happiness.",
+ "autographbulk": [
+  "images/Autographs/Jaq_VarFRENCH_1.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Jaq_VarFRENCH.png",
+   "caption": "Jaq's FRENCH SIGNATURE"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Jaq.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Cinderella"
+ ]
+}

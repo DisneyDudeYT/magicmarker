@@ -1,0 +1,33 @@
+{
+ "name": "Thor",
+ "picture": "images/Caxumvt3oms81__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Thor is a superhero in the Marvel Cinematic Universe and Marvel Comics, based on the Norse god of thunder. He is the Asgardian prince and god of thunder, wielding the enchanted hammer Mjolnir, which grants him the power to control lightning and fly. Portrayed by Chris Hemsworth in the MCU, Thor is a founding member of the Avengers. Known for his strength, nobility, and evolving wisdom, Thor's journey explores themes of heroism, leadership, and self-discovery as he protects both Earth and the realms of Asgard.",
+ "autographbulk": [
+  "images/Autographs/Thor_Var1.png",
+  "images/Autographs/Thor_Var2.png",
+  "images/Autographs/Thor_Var3.png"
+ ],
+ "sources": [
+  {
+   "type": "Other",
+   "picture": "images/705988636_18394550548088274_5319098024293239765_n.jpg",
+   "caption": "link="
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Thor.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "Kala",
+ "picture": "images/32731542998_149fcedb2c_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Kala is Tarzan's adoptive mother in Disney's \"Tarzan\" (1999). A kind and nurturing gorilla, she rescues Tarzan as an infant and raises him as her own despite the differences between them. Kala's deep love and unwavering support help Tarzan grow into a compassionate and resourceful individual. She teaches him the importance of family, acceptance, and belonging, forming the emotional core of the story. Her wisdom and gentle strength make her a beloved maternal figure in the jungle.",
+ "autographbulk": [
+  "images/Autographs/Kala_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Kala.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Tarzan"
+ ]
+}

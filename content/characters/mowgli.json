@@ -1,0 +1,30 @@
+{
+ "name": "Mowgli",
+ "picture": "images/48324352131_54778a7a9d_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
+ "notes": "Mowgli is the adventurous and spirited protagonist of Disney's The Jungle Book (1967). Raised by wolves in the Indian jungle, Mowgli is curious, resourceful, and determined. Guided by his loyal friends Bagheera, the wise panther, and Baloo, the carefree bear, Mowgli embarks on a journey to find a human village while avoiding the dangerous tiger, Shere Khan. Throughout his adventures, Mowgli learns about friendship, trust, and his place in the world, blending his love for the jungle with his connection to humanity.",
+ "autographbulk": [
+  "images/Autographs/Mowgli_Var1.png"
+ ],
+ "otherbulk": [
+  "images/Moonlight-magic-autograph-cards-1024x563.jpg",
+  "images/703414872_18108828124929573_6100981248564922915_n.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Mowgli.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Jungle Book"
+ ]
+}

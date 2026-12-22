@@ -1,0 +1,32 @@
+{
+ "name": "Shaker",
+ "picture": "images/EO1XG3rX0AAwk22__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Shaker is one of the characters from Disney's Country Bear Jamboree. He is a large, bear-shaped animatronic known for his distinctive role in the show. Shaker is a member of the Country Bears band, adding his own flair to the musical performances. He’s often seen as one of the more energetic and enthusiastic characters, contributing to the lively atmosphere of the jamboree with his playful antics and upbeat presence.",
+ "autographbulk": [
+  "images/Autographs/Shaker_Var1.png",
+  "images/Autographs/Shaker_Var2.png"
+ ],
+ "sources": [
+  {
+   "type": "Other",
+   "picture": "images/CWixlUHWUAIsg7p.png",
+   "caption": "link="
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Shaker.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Country Bears"
+ ]
+}

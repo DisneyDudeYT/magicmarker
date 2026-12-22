@@ -1,0 +1,25 @@
+{
+ "name": "Chewbacca",
+ "picture": "images/FXgapHNXEAA_Y1R__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+ "notes": "Chewbacca, also known as \"Chewie,\" is a beloved character in the \"Star Wars\" saga. First introduced in \"A New Hope\" (1977), Chewbacca is a Wookiee from the planet Kashyyyk and the loyal companion of Han Solo. Known for his immense strength, bravery, and distinctive growls, Chewie is a skilled pilot and mechanic. Throughout the series, he fights alongside the Rebel Alliance, assisting in key battles against the Galactic Empire. His deep bond with Han Solo and his dedication to his friends make him a symbol of loyalty and courage.",
+ "autographbulk": [
+  "images/Autographs/Chewbacca_Var1.png",
+  "images/Autographs/Chewbacca_Paploo.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Chewbacca.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

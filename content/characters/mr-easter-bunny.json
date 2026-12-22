@@ -1,0 +1,28 @@
+{
+ "name": "Mr Easter Bunny",
+ "picture": "images/Ex-XFVWWYAEbhST__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Mr. Easter Bunny is a seasonal character who appears at various Disney Parks during Easter celebrations. Dressed in a colourful waistcoat and often accompanied by Mrs. Easter Bunny, he welcomes guests for special meet-and-greet opportunities and festive photographs. As a cheerful ambassador of the Easter season, he celebrates the holiday with his playful personality and traditional Easter charm. His appearances are typically limited to seasonal events, where he brings a touch of springtime magic to the parks alongside other Easter-themed characters.",
+ "autographbulk": [
+  "images/Autographs/MrEasterBunny_Var1.png"
+ ],
+ "otherbulk": [
+  "images/GJcIlzsWcAArE9V.jpg",
+  "images/12674583_10153318793175981_1581956071_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MrEasterBunny.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Holiday"
+ ]
+}

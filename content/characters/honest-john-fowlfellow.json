@@ -1,0 +1,31 @@
+{
+ "name": "Honest John (Fowlfellow)",
+ "picture": "images/47990833911_0a51a69002_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
+ "notes": "Honest John, also known as J. Worthington Foulfellow, is a sly and manipulative character in Disney’s \"Pinocchio\" (1940). He is a con artist fox who, along with his sidekick Gideon the cat, tricks Pinocchio into abandoning school in favor of more tempting and deceptive pursuits. Despite his name, \"Honest John\" is anything but honest, using his charm and persuasive nature to lead Pinocchio into trouble for his own gain. He represents the dangers of temptation and dishonesty, playing a key role in Pinocchio’s early missteps as the puppet learns the importance of making wise and truthful decisions.",
+ "autographbulk": [
+  "images/Autographs/FoulFellow_Var1.png",
+  "images/Autographs/FoulFellow_Var2.png",
+  "images/Autographs/FoulFellow_Var3.png"
+ ],
+ "otherbulk": [
+  "images/36.jpg",
+  "images/067fedaed1b41edeed21ee9c23395528.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/FoulFellow.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Pinocchio"
+ ]
+}

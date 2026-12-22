@@ -1,0 +1,43 @@
+{
+ "name": "Queen Of Hearts",
+ "picture": "images/453352970a40d4820c39914649908924__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "The Queen of Hearts is a commanding character in \"Alice in Wonderland\". Known for her short temper and obsession with order, she rules Wonderland with an iron fist, often shouting \"Off with their heads!\" to maintain her authority. Despite her tyrannical nature, she adds a touch of absurdity to the story with her over-the-top reactions. Throughout Alice's journey, the Queen of Hearts serves as a formidable adversary, challenging Alice's understanding of justice and authority in Wonderland.",
+ "autographbulk": [
+  "images/Autographs/QueenOfHearts_Var1.png",
+  "images/Autographs/QueenOfHearts_Var5.png",
+  "images/Autographs/QueenOfHearts_Var2.png",
+  "images/Autographs/QueenOfHearts_Var3.png",
+  "images/Autographs/QueenOfHearts_Var4.png"
+ ],
+ "otherbulk": [
+  "images/36.jpg",
+  "images/IMG_9260-1024x768.jpg",
+  "images/S-l1200__24_.jpg",
+  "images/71XI6SbYfLL.jpg",
+  "images/S-l1600_-_2026-10-27T142839.414.webp",
+  "images/476285486196-1.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/QueenOfHearts_VarFRENCH.png",
+   "caption": "Queen Of Hearts FRENCH SIGNATURE"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/QueenOfHearts.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Alice In Wonderland"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "name": "Banzai",
+ "picture": "images/9353c90b311d32dadcb07dccb65877cd__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World, Disneyland Paris, Disney On Ice",
+ "notes": "Banzai, from Disney's The Lion King (1994), is one of the three hyenas who serve Scar, alongside Shenzi and Ed. Known for his brash and short-tempered personality, Banzai often provides comedic moments with his sarcastic remarks and clumsy antics. While loyal to Scar's scheme to take over the Pride Lands, Banzai is primarily motivated by his desire for food and self-preservation. His dynamic with the other hyenas adds humor to their otherwise menacing presence in the story.",
+ "autographbulk": [
+  "images/Autographs/Banzai_Var1.png"
+ ],
+ "otherbulk": [
+  "images/36.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Banzai.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Lion King"
+ ]
+}

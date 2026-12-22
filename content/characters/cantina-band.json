@@ -1,0 +1,24 @@
+{
+ "name": "Cantina Band",
+ "picture": "images/22812382858_aa8c120f3f_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "The Cantina Band, also known as Figrin D'an and the Modal Nodes, is a group of Bith musicians featured in Star Wars. Known for their lively and upbeat jizz music, they perform at Chalmun's Cantina in Mos Eisley on Tatooine. Their iconic performance adds to the chaotic and eclectic atmosphere of the cantina, making them memorable characters in the Star Wars saga. The band’s music, characterized by its catchy rhythms and alien charm, has become one of the franchise’s most recognizable tunes.",
+ "autographbulk": [
+  "images/Autographs/CantinaBand_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/CantinaBand.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

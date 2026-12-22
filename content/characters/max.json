@@ -1,0 +1,33 @@
+{
+ "name": "Max",
+ "picture": "images/30282465034_0ace64979e_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Max is the son of the beloved Disney character Goofy, featured prominently in various Disney productions. He's portrayed as a relatable teenager navigating the ups and downs of adolescence. Despite sometimes being embarrassed by his father's goofiness, Max shares a strong bond with him. Through adventures in series like \"Goof Troop\" and movies like \"A Goofy Movie\" and \"An Extremely Goofy Movie,\" Max's character undergoes growth and self-discovery, highlighting themes of family, friendship, and the journey to adulthood.",
+ "autographbulk": [
+  "images/Autographs/Max_Var1.png",
+  "images/Autographs/Max_Var2.png",
+  "images/Autographs/Max_Var3.png"
+ ],
+ "otherbulk": [
+  "images/S-l1600__92___2_.png",
+  "images/897761705_10165275340075149_4697038875590883522_n.png",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HXQaZUBbsAAMpx9.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Max.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mickey and Friends",
+  "The Little Mermaid"
+ ]
+}

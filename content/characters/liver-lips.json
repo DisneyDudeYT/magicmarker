@@ -1,0 +1,59 @@
+{
+ "name": "Liver Lips",
+ "picture": "images/EO1XG35WsAIDI1s__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Liver Lips McGraw is another character from Disney's Country Bear Jamboree. He is a large, blue bear known for his deep voice and his love of music. Liver Lips is a member of the Country Bears band and often takes center stage with his big, expressive mouth (hence the name \"Liver Lips\"). He adds charm to the show with his over-the-top personality and musical performances, often playing the piano or contributing to the group's lively, humorous atmosphere. His unique style and demeanor make him a memorable part of the jamboree.",
+ "autographbulk": [
+  "images/Autographs/Liverlips_Var1.png",
+  "images/Autographs/Liverlips_Var2.png",
+  "images/Autographs/RomeoMcGrowl_Var1.png",
+  "images/Autographs/RomeoMcGrowl_Var2.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/RomeoMcGrowl.png",
+   "caption": "Romeo McGrowl VARIANT"
+  }
+ ],
+ "sources": [
+  {
+   "type": "Other",
+   "picture": "images/CWixlUHWUAIsg7p.png",
+   "caption": "link="
+  }
+ ],
+ "versions": [
+  {
+   "name": "Romeo McGrowl",
+   "picture": "images/Bear3.jpg",
+   "handsigns": "Yes",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Walt Disney World",
+   "mainautographs": [
+    {
+     "picture": "images/Autographs/RomeoMcGrowl.png",
+     "caption": ""
+    }
+   ]
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Liverlips.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Country Bears"
+ ]
+}

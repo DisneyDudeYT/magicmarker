@@ -1,0 +1,43 @@
+{
+ "name": "Fairy Godmother",
+ "picture": "images/DLFSTp7WAAAhSpS__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "The Fairy Godmother is a character in Disney's \"Cinderella,\" a magical being who aids Cinderella by transforming her life. She grants Cinderella's wish to attend the royal ball by creating a beautiful gown, glass slippers, and a carriage. The Fairy Godmother embodies themes of kindness, generosity, and the power of magic, symbolizing hope and the possibility of miracles in the story.",
+ "autographbulk": [
+  "images/Autographs/FairyGodmother_Var1.png",
+  "images/Autographs/FairyGodmother_Var2.png",
+  "images/Autographs/FairyGodmother_Var3.png"
+ ],
+ "otherbulk": [
+  "images/Babb1cc0db6d08e60bfcf50b8dac9f18.jpg",
+  "images/FairyGodmotherAutoCard.jpg",
+  "images/S-l960__2_.webp",
+  "images/S-l1600.jpg",
+  "images/61rPPnmXDoL.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/New_Project.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/FairyGodmother_VarFRENCH.png",
+   "caption": "Fairy Godmother's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/FairyGodmother.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Cinderella"
+ ]
+}

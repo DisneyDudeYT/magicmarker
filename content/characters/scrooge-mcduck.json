@@ -1,0 +1,41 @@
+{
+ "name": "Scrooge McDuck",
+ "picture": "images/EdZSf8iWoAAzih5__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+ "notes": "Scrooge McDuck is a fictional character created by Carl Barks for Disney comics. He's an incredibly wealthy and miserly duck known for his love of money and business acumen. Despite his immense wealth, he often portrays himself as frugal and is famously depicted diving into his vast money bin. Over time, he evolves from a strict, penny-pinching character to one who values family and friends, thanks to his interactions with his grandnephews Huey, Dewey, and Louie, as well as his relationship with Donald Duck. Scrooge is known for his adventurous spirit, traveling the world in search of treasure and excitement, all while protecting his vast fortune.",
+ "autographbulk": [
+  "images/Autographs/Scrooge_Var1.png",
+  "images/Autographs/Scrooge_Var2.png",
+  "images/Autographs/Scrooge_Var3.png",
+  "images/Autographs/Scrooge_VarFRENCH2.png"
+ ],
+ "otherbulk": [
+  "images/8bdf135983b6c66e82ec6928ac8bf4b9.jpg",
+  "images/O1080080915554499047.jpg",
+  "images/Donald-daisy-scrooge-christmas-party-autograph-card-signatures.jpg",
+  "images/897761705_10165275340075149_4697038875590883522_n.png",
+  "images/34908131_1.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Scrooge_VarFRENCH.png",
+   "caption": "Scrooge McDuck's FRENCH SIGNATURE"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Scrooge.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Ducktales"
+ ]
+}

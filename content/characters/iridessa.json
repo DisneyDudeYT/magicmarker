@@ -1,0 +1,30 @@
+{
+ "name": "Iridessa",
+ "picture": "images/6181116315_fecc008330_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disney On Ice",
+ "notes": "Iridessa is a bright and optimistic light fairy from Disney's Tinker Bell series. She is responsible for creating and managing light in Pixie Hollow, often using her skills to guide fireflies or enhance the glow of lanterns. Iridessa is known for her practicality and cautious nature, often serving as the voice of reason among her fairy friends. While she can be a bit of a perfectionist, her hardworking and supportive personality makes her a dependable and loyal friend. Iridessa's radiant abilities and determination play a vital role in the adventures she shares with Tinker Bell and the other fairies.",
+ "autographbulk": [
+  "images/Autographs/Iridessa_Var1.png",
+  "images/Autographs/Iridessa_Var2.png",
+  "images/Autographs/Iridessa_Var3.png",
+  "images/Autographs/Iridessa_Var4.png"
+ ],
+ "otherbulk": [
+  "images/Dsc01255.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Iridessa.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Tinkerbell"
+ ]
+}

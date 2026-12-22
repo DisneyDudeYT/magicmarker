@@ -1,0 +1,29 @@
+{
+ "name": "Bruno",
+ "picture": "images/52394347853_77e28a8c1a_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disney Cruise Line, Disney On Ice",
+ "notes": "Bruno is a character from Disney's \"Encanto,\" part of the Madrigal family. He is known as the family's enigmatic uncle who mysteriously disappeared years ago. Bruno's absence casts a shadow over the family, and his return becomes a central mystery in the story. As the plot unfolds, his past actions and motivations are revealed, impacting the fate of the Madrigal family and their magical house. Bruno's character adds depth and intrigue to the narrative, highlighting themes of family dynamics, forgiveness, and redemption.",
+ "autographbulk": [
+  "images/Autographs/Bruno_Var1.png",
+  "images/Autographs/Bruno_Var2.png",
+  "images/Autographs/Bruno_Var3.png"
+ ],
+ "otherbulk": [
+  "images/Dhs-disney-animation-bruno-1024x768.webp"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Bruno.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Encanto"
+ ]
+}

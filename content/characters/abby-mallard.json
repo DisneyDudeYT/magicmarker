@@ -1,0 +1,28 @@
+{
+ "name": "Abby Mallard",
+ "picture": "images/8522777219_56dfb1a6e6_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "Abby Mallard, also known as the Ugly Duckling, is a character in Disney's \"Chicken Little.\" She is Chicken Little's loyal and quirky friend, known for her optimistic outlook on life. Despite facing ridicule, Abby remains confident and embraces her uniqueness. Throughout the film, she provides encouragement and comic relief, playing a crucial role in helping Chicken Little and their friends save the town from an alien invasion. Abby's character embodies themes of friendship, acceptance, and self-confidence, making her beloved by audiences.",
+ "autographbulk": [
+  "images/Autographs/AbbyMallard_Var1.png",
+  "images/Autographs/AbbyMallard_Var2.png"
+ ],
+ "otherbulk": [
+  "images/IMG_6797.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/AbbyMallard.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Chicken Little"
+ ]
+}

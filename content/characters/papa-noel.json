@@ -1,0 +1,24 @@
+{
+ "name": "Papa Noel",
+ "picture": "images/3221177427_414d4832a3_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Papa Noël is a traditional French-Canadian Christmas character who appears at EPCOT’s Canada Pavilion during the holiday season. Representing the Christmas traditions of French-speaking Canada, he shares stories about the history, folklore, and customs surrounding the holiday. Dressed in traditional winter attire, Papa Noël welcomes guests and introduces them to the festive celebrations of Québec and other French-Canadian communities. His appearance highlights the diverse cultural traditions found throughout Canada, bringing a touch of French-Canadian Christmas folklore to the World Showcase.",
+ "autographbulk": [
+  "images/Autographs/PapaNoel_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/PapaNoel.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Holiday"
+ ]
+}

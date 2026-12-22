@@ -1,0 +1,39 @@
+{
+ "name": "Huey",
+ "picture": "images/5334249609_4a4963be8b_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+ "notes": "Huey is one of Scrooge McDuck's grandnephews and a prominent character in Disney's Duck universe. He, along with his brothers Dewey and Louie, are known collectively as the \"Huey, Dewey, and Louie\" trio. Huey is the eldest of the three brothers, easily distinguished by his red attire, which includes a red shirt and cap. He is often depicted as the most responsible and organized of the trio, taking on a leadership role when necessary. Huey is known for his intelligence, resourcefulness, and strong sense of justice. Alongside his brothers, he frequently accompanies Uncle Scrooge on his adventures around the world, facing various challenges and villains while also learning important life lessons along the way.",
+ "autographbulk": [
+  "images/Autographs/Huey_Var1.png"
+ ],
+ "otherbulk": [
+  "images/S-l1200__5_.webp",
+  "images/Duck-nephews-wallet-3445-scaled.jpg",
+  "images/ShopDisney-disney-ducks-collection-ducktales-basball-cap.jpg",
+  "images/69585_big.jpg",
+  "images/46507_WsKH.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Huey_VarFRENCH.png",
+   "caption": "Huey's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Huey.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Ducktales"
+ ]
+}

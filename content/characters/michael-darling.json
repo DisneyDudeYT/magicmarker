@@ -1,0 +1,30 @@
+{
+ "name": "Michael Darling",
+ "picture": "images/Michael_Darling_at_Disneyland_Parade__1_.jpg",
+ "handsigns": "Unknown",
+ "cards": "Unknown",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Disney On Ice",
+ "notes": "Michael Darling is the youngest of the Darling children in Disney’s \"Peter Pan\" (1953). Sweet-natured and innocent, Michael is full of childlike wonder and imagination. He carries a teddy bear wherever he goes, which symbolizes his youthful innocence. Michael looks up to his older siblings, John and Wendy, and is excited to join them on the adventure to Neverland. Although he is the smallest, Michael shows surprising bravery during their encounters with pirates and other dangers. His wide-eyed curiosity and playful spirit bring a sense of joy and lightheartedness to the journey, representing the purest form of childhood.",
+ "autographbulk": [
+  "images/Autographs/MichaelDarling_Var1.png",
+  "images/Autographs/John_Michael.png"
+ ],
+ "otherbulk": [
+  "images/Disneyland-peter-pan-collection-carved-trunk-mug.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/MichaelDarling.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Peter Pan"
+ ]
+}

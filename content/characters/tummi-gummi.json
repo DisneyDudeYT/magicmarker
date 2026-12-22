@@ -1,0 +1,24 @@
+{
+ "name": "Tummi Gummi",
+ "picture": "images/5df1fcf771c27d2af03e73e3ee56883c__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "Tummi Gummi is the easygoing and good-natured member of Disney's Adventures of the Gummi Bears. Known for his love of food and relaxed demeanor, Tummi often prefers a peaceful life over the Gummis' adventurous escapades. Despite his laid-back attitude, he proves to be loyal and dependable when his friends need him. Tummi has a talent for gardening and sailing, and his kind-hearted nature often helps to diffuse tension within the group. Though he may seem slow to act at times, his resourcefulness and strength make him an essential member of the Gummi Glen family.",
+ "autographbulk": [
+  "images/Autographs/TummiGummi_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/TummiGummi.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Adventures of the Gummi Bears"
+ ]
+}

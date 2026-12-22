@@ -1,0 +1,29 @@
+{
+ "name": "Tusken Raider",
+ "picture": "images/13373133844_5543cbf4c2_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disney Cruise Line",
+ "notes": "Tusken Raiders, also known as Sand People, are fierce nomadic inhabitants of the deserts of Tatooine in the Star Wars universe. Recognized by their distinctive robes, masks, and gaffi sticks, they are highly territorial and often attack anyone who ventures into their lands. Living in tribal groups, Tusken Raiders have a deep connection to the harsh desert environment, surviving through hunting and scavenging. Their mysterious culture and fearsome reputation make them a significant presence in Tatooine's unforgiving landscape.",
+ "autographbulk": [
+  "images/Autographs/TuskenRaider_Var1.png",
+  "images/Autographs/TuskenRaider_Var2.png",
+  "images/Autographs/TuskenRaider_Var3.png"
+ ],
+ "otherbulk": [
+  "images/5d25abaea81f20a249d5830961899b00.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/TuskenRaider.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

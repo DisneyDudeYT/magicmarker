@@ -1,0 +1,33 @@
+{
+ "name": "EVE",
+ "picture": "images/ESdGSqwU0AAnd1K__1_.jpg",
+ "handsigns": "Unknown",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort",
+ "notes": "EVE (Extraterrestrial Vegetation Evaluator) is a futuristic and advanced robot from Pixar's WALL-E. Sent by the Axiom spaceship to Earth, her mission is to search for signs of sustainable plant life, indicating the planet’s potential for human habitation. Sleek and powerful, EVE is equipped with advanced technology, including a plasma cannon for defense. Initially focused solely on her directive, EVE softens after meeting WALL-E, whose curiosity and kindness intrigue her. As their bond deepens, EVE discovers emotions and becomes a key figure in the mission to save Earth. Her journey reflects themes of love, purpose, and ecological responsibility.",
+ "autographbulk": [
+  "images/Autographs/WALL-E_EVE_Var1.png"
+ ],
+ "otherbulk": [
+  "images/0e0a01005fec49b217fabe8891702711.jpg",
+  "images/Bj16383.jpg",
+  "images/63911_yXGA.jpg",
+  "images/62442_big.jpg",
+  "images/46416_big.jpg",
+  "images/92717_03YZ.jpg",
+  "images/58313_big.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/EVE.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Wall-E"
+ ]
+}

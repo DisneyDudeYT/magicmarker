@@ -1,0 +1,31 @@
+{
+ "name": "Iron Man",
+ "picture": "images/Fpq04elXsAEbmlM__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Iron Man, also known as Tony Stark, is a superhero in the Marvel Cinematic Universe and Marvel Comics. He is a genius inventor and billionaire industrialist who creates a powered suit of armor to save his life and fight evil. Portrayed by Robert Downey Jr. in the MCU, Iron Man is a founding member of the Avengers. Known for his sharp wit, intelligence, and evolving character, Tony Stark's journey explores themes of redemption, responsibility, and heroism.",
+ "autographbulk": [
+  "images/Autographs/IronMan_Var1.png"
+ ],
+ "sources": [
+  {
+   "type": "Other",
+   "picture": "images/705988636_18394550548088274_5319098024293239765_n.jpg",
+   "caption": "link="
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/IronMan.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

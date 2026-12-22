@@ -1,0 +1,30 @@
+{
+ "name": "Chicken Little",
+ "picture": "images/46820939622_5ff33fa6af_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+ "notes": "Chicken Little is the protagonist of Disney's film of the same name, a young chicken who becomes the town laughingstock after a misunderstanding about the sky falling. With the help of friends, he embarks on a journey to regain his reputation and learns valuable lessons about courage and friendship along the way. Chicken Little's story embodies themes of perseverance and the importance of believing in oneself. Despite his small stature, he proves that even the most unlikely hero can make a big difference.",
+ "autographbulk": [
+  "images/Autographs/ChickenLittle_Var1.png",
+  "images/Autographs/ChickenLittle_Var2.png",
+  "images/Autographs/ChickenLittle_Var3.png"
+ ],
+ "otherbulk": [
+  "images/IMG_6797.jpg",
+  "images/702903081_18108828115929573_1790796378115244482_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/ChickenLittle.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Chicken Little"
+ ]
+}

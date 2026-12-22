@@ -1,0 +1,38 @@
+{
+ "name": "Br'er Rabbit",
+ "picture": "images/4112112235_7516a50732_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Br'er Rabbit is the clever and resourceful protagonist from Disney’s \"Song of the South\" (1946), based on the classic Uncle Remus stories. Known for his quick wit and adventurous spirit, Br'er Rabbit often outsmarts his adversaries, Br'er Fox and Br'er Bear, using cunning plans and a mischievous sense of humor. Despite his playful nature, he has a kind heart and a strong sense of resilience, always finding a way to overcome challenges. His escapades, including the famous \"Tar Baby\" tale, showcase his ability to think on his feet. Br'er Rabbit’s charm, intelligence, and lively personality make him a beloved figure in folklore and animation.",
+ "autographbulk": [
+  "images/Autographs/BrerRabbit_Var1.png",
+  "images/Autographs/BrerRabbit_Var2.png",
+  "images/Autographs/BrerRabbit_Var3.png"
+ ],
+ "otherbulk": [
+  "images/C61a94b74728cbf20b5c5bd0708a8651.jpg",
+  "images/05f1f2b6ee5e4221010ee5cbd4e1948e.jpg",
+  "images/Screenshot_2024-04-18_164446.png",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/BrerRabbit_VarFRENCH.png",
+   "caption": "Br'er Rabbit's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/BrerRabbit.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Song Of The South"
+ ]
+}

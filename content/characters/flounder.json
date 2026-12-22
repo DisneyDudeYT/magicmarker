@@ -1,0 +1,24 @@
+{
+ "name": "Flounder",
+ "picture": "images/4830f56d49e8c845c20ed36807854d1b__1_.jpg",
+ "handsigns": "No",
+ "cards": "Yes",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World, Disney On Ice",
+ "notes": "Flounder is Ariel’s best friend in Disney’s The Little Mermaid. A bright yellow and blue tropical fish, he is shy and easily frightened but always loyal to Ariel. Despite his timid nature, Flounder often shows courage when it matters most, accompanying Ariel on her daring adventures, including exploring shipwrecks and meeting humans. His playful and kind-hearted personality makes him a beloved companion, always ready to support Ariel’s dreams, even when they lead to unexpected challenges.",
+ "autographbulk": [
+  "images/Autographs/Flounder_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Flounder.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Little Mermaid"
+ ]
+}

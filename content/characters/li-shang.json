@@ -1,0 +1,26 @@
+{
+ "name": "Li Shang",
+ "picture": "images/9133248751_a621bbdb09_z__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+ "notes": "Li Shang is a key character in Disney's \"Mulan.\" He is the skilled and disciplined captain of the Chinese army, tasked with training new recruits, including Mulan, who is disguised as a man named Ping. Initially strict and focused on proving himself to his father and superiors, Shang grows to respect Mulan's bravery and resourcefulness, even before learning her true identity. His character embodies leadership, honor, and loyalty, and he plays a significant role in helping to defeat the Huns. Shang's relationship with Mulan deepens as the story progresses, highlighting themes of trust and mutual respect.",
+ "autographbulk": [
+  "images/Autographs/Shang_Var1.png",
+  "images/Autographs/Shang_Var2.png",
+  "images/Autographs/Shang_Var3.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Shang.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mulan"
+ ]
+}

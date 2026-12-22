@@ -1,0 +1,48 @@
+{
+ "name": "Piglet",
+ "picture": "images/6629427347_0c409234db_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland",
+ "notes": "Piglet is the timid and gentle pink pig from Disney's Winnie the Pooh series. Known for his small size and shy personality, Piglet is a loyal friend to Pooh and the other residents of the Hundred Acre Wood. Despite his fear of the unknown, he often finds the courage to help his friends when they need it most. Piglet’s kind-hearted nature and willingness to face challenges, even when nervous, make him an endearing character. His love and devotion to his friends, especially Pooh, are central to his character, and he is always ready to lend a hand, even if it means overcoming his own fears.",
+ "autographbulk": [
+  "images/Autographs/Piglet_Var1.png",
+  "images/Autographs/Piglet_Var2.png",
+  "images/Autographs/Piglet_Var3.png",
+  "images/Autographs/Piglet_Var4.png",
+  "images/Autographs/Piglet_Var5.png",
+  "images/Autographs/Piglet_Var6.png"
+ ],
+ "otherbulk": [
+  "images/4d60cf710f1cadd7b291285fc4e67d3b.jpg",
+  "images/OcbERLCAA8BeGortENKeHOSsqAIrQAPJGFVfIg_tplv-tej9nj120t-text-logo_QGl0c3lhZ2lybC5qZXNz_q75.jpeg",
+  "images/F-h8HTOWkAAvJzf__2_.jpg",
+  "images/S-l1600__11_.webp",
+  "images/3463ee71-d5b4-488f-a290-ea97fdf0ec80.webp",
+  "images/41PoKOjppdL._AC_UF894_1000_QL80_.jpg",
+  "images/Piglet-Tee-Back-Signature-2048x1596.jpeg",
+  "images/4206041520029M.jpg",
+  "images/101723_H2eg.jpg",
+  "images/S-l1600__53_.webp",
+  "images/Dhs-disney-animation-pooh-piglet-1024x768.webp"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Piglet_VarFRENCH.png",
+   "caption": "Piglet's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Piglet.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Winnie The Pooh"
+ ]
+}

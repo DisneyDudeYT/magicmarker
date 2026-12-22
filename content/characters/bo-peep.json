@@ -1,0 +1,32 @@
+{
+ "name": "Bo Peep",
+ "picture": "images/20200109DSC_2191__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Bo Peep is a kind and resourceful porcelain shepherdess figure from the Toy Story series. Originally Woody's love interest, Bo is gentle, caring, and has a strong sense of leadership. In the first film, she is seen as Andy's toy, but by the fourth film, she has transformed into a confident, independent character after being lost and living on her own for years. Bo becomes a fearless leader of a group of lost toys, helping them navigate the world and stand up for themselves. She is brave, witty, and no longer relies on being the \"damsel in distress,\" making her a more empowered and dynamic character.",
+ "autographbulk": [
+  "images/Autographs/BoPeep_Var1.png",
+  "images/Autographs/BoPeep_Var2.png",
+  "images/Autographs/BoPeep_Var4.png",
+  "images/Autographs/BoPeep_Var3.png"
+ ],
+ "otherbulk": [
+  "images/468405113_18007545362664852_6425864424645275629_n.jpg",
+  "images/Mug-Warmer-Toy-Story-Large-1024x492.webp",
+  "images/S-l1600__54_.webp"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/BoPeep.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Toy Story"
+ ]
+}

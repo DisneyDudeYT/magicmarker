@@ -1,0 +1,31 @@
+{
+ "name": "Roo",
+ "picture": "images/8290660141_b1dbb1b5fb_b__3_.jpg",
+ "handsigns": "No",
+ "cards": "Unknown",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Roo is the playful and curious young kangaroo from Disney’s Winnie the Pooh series. As Kanga’s son, he’s full of boundless energy and a zest for life, often seeking out adventure in the Hundred Acre Wood. Roo is best friends with Tigger, whom he admires for his fun-loving and bouncy nature. Despite his small size, Roo is brave and eager to explore the world around him, often learning valuable life lessons along the way. His innocence, enthusiasm, and affectionate personality make him a cherished member of the group and a source of joy for his friends.",
+ "autographbulk": [
+  "images/Autographs/Roo_Var1.png"
+ ],
+ "sources": [
+  {
+   "type": "Other",
+   "picture": "images/S-l1600__53_.webp",
+   "caption": "link="
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Roo.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Winnie The Pooh"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "name": "Animal",
+ "picture": "images/On_location_011__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Walt Disney World",
+ "notes": "Animal is the wild and untamed drummer of Dr. Teeth and the Electric Mayhem, the Muppets' house band. Known for his frenetic energy and love of percussion, Animal's chaotic personality often steals the spotlight. While his vocabulary may be limited to growls and shouts, his drumming talent is unmatched. Loyal to his bandmates and friends, Animal brings a raw, unfiltered enthusiasm that adds excitement and unpredictability to the Muppet crew.",
+ "autographbulk": [
+  "images/Autographs/Animal_Var1.png"
+ ],
+ "otherbulk": [
+  "images/80_178_1_med.jpeg",
+  "images/WDWHereComeMuppets-CharacterTraining08.jpg",
+  "images/Disney-s-all-star-movies.jpg",
+  "images/47310403_3f3d91bb82_c.jpg",
+  "images/Rock-n-Roller-Coaster-Starring-Aerosmith_Full_61888.webp",
+  "images/Wdw-dhs-rock-n-roller-coaster-muppets-signed-photo-scaled.jpg",
+  "images/62026_KmYu.jpg",
+  "images/3147_big.jpg",
+  "images/S-l1600_-_2026-10-23T135410.333.webp",
+  "images/773623938_1605847727795074_5730116207387823963_n-768x1024.jpg",
+  "images/The-Muppets-Studio-Signature-Merch-Collection-10-1024x1024.webp",
+  "images/773704365_1606257404550686_2578484667354754605_n-1024x768.webp",
+  "images/774594405_18627024637021573_7725036701284240453_n.jpg",
+  "images/Download__5_.png",
+  "images/Water-bottle.jpg",
+  "images/Dlr-muppet-show-50th-medallions-8208-2048x1536.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Animal.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Muppets"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "name": "Gelatoni",
+ "picture": "images/F64fb1b604a884a01c78fb7d1c7f7463__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Tokyo Disney Resort, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Gelatoni is an artistic cat character from the Duffy and Friends franchise at Disney Parks, originating in Tokyo DisneySea. Known for his love of painting, Gelatoni carries his paintbrush and palette wherever he goes. He's a friend of Duffy and ShellieMay, adding creativity to their adventures and capturing the hearts of fans worldwide.",
+ "autographbulk": [
+  "images/Autographs/Gelatoni_Var2.png",
+  "images/Autographs/Gelatoni_Var1.png"
+ ],
+ "otherbulk": [
+  "images/33744_big.jpg",
+  "images/607130800_18371788162088274_7832244584870796044_n.jpg",
+  "images/589147022_18547605712062253_880439884377167490_n.jpg",
+  "images/118011_PpEz.jpg",
+  "images/S-l1600_-_2026-12-12T124443.237.webp"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Gelatoni.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Duffy and Friends"
+ ]
+}

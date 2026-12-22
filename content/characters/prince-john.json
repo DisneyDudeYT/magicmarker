@@ -1,0 +1,35 @@
+{
+ "name": "Prince John",
+ "picture": "images/EWjD3-ZX0AARxON__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Prince John is the primary antagonist in Disney’s \"Robin Hood\" (1973). A selfish and greedy lion, he rules over Nottingham in the absence of his brother, King Richard, and exploits his power to hoard wealth through excessive taxation. Immature and petulant, Prince John is prone to tantrums, often sucking his thumb when things don’t go his way. Despite his royal status, he is insecure and easily manipulated, particularly by his sycophantic advisor, Sir Hiss. His vanity and obsession with riches make him a perfect foil for Robin Hood’s selfless heroism. Though he tries to outsmart Robin, Prince John’s foolishness and arrogance often lead to his own downfall, providing humor and driving the story’s conflict.",
+ "autographbulk": [
+  "images/Autographs/PrinceJohn_Var1.png"
+ ],
+ "otherbulk": [
+  "images/8ccef7f8aa7f8f40732b84bc8ea39bfb.jpg",
+  "images/60cd1b2b73a4b6fa94592e1435d80274.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/PrinceJohn_VarFRENCH.png",
+   "caption": "Prince John's FRENCH SIGNATURE"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/PrinceJohn.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Robin Hood"
+ ]
+}

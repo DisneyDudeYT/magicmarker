@@ -1,0 +1,58 @@
+{
+ "name": "Mulan",
+ "picture": "images/Mulan-magic-kingdom-5__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Mulan is the protagonist of Disney's animated film \"Mulan\" (1998) and its live-action adaptation (2020). She is a brave and determined young woman who disguises herself as a man to take her father's place in the Chinese army, defying traditional gender roles. Mulan is resourceful, intelligent, and skilled in combat, ultimately saving China from the Huns and earning the respect of her peers and leaders. Her story is one of courage, honor, and self-discovery, making her one of Disney's most iconic and inspirational heroines.",
+ "autographbulk": [
+  "images/Autographs/Mulan_Var1.png",
+  "images/Autographs/Mulan_Var2.png",
+  "images/Autographs/Mulan_Var3.png",
+  "images/Autographs/Mulan_Var4.png",
+  "images/Autographs/Mulan_Var5.png",
+  "images/Autographs/Mulan_Var6.png"
+ ],
+ "otherbulk": [
+  "images/7babd0a828fb87dd7ccab4c7aca26d27.jpg",
+  "images/Screenshot_2026-11-13_131808.png",
+  "images/S-l1200__4_.webp",
+  "images/2021-reopening-disneyland-grand-californian-hotel-napa-rose-disney-princess-breakfast-adventure-character-dining-38-700x516.jpg",
+  "images/4201289977_d418f53efa_c.jpg",
+  "images/476335496663-2.jpg",
+  "images/Mulan-crossbody-front-e1529945733921.jpeg",
+  "images/59737_big.jpg",
+  "images/72422_KXzf.jpg",
+  "images/57017_big.jpg",
+  "images/517177177_24017330857930071_4604402576308341550_n.jpg",
+  "images/802717751_1680368533452224_1267337408367555477_n.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg"
+ ],
+ "versions": [
+  {
+   "name": "Ping",
+   "picture": "images/D1HY2PGVYAIGVOP.jpg",
+   "handsigns": "Unknown",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Mulan.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mulan"
+ ]
+}

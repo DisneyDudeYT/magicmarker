@@ -1,0 +1,39 @@
+{
+ "name": "Drizella",
+ "picture": "images/28213074789_2130095b29_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Drizella is one of Cinderella's stepsisters in Disney's \"Cinderella.\" She, like her mother, mistreats Cinderella but occasionally shows moments of vulnerability and remorse. Drizella's character represents themes of insecurity and the desire for acceptance, with potential for growth and redemption.",
+ "autographbulk": [
+  "images/Autographs/Drizella_Var1.png",
+  "images/Autographs/Drizella_Var2.png",
+  "images/Autographs/Drizella_Var3.png",
+  "images/Autographs/Drizella_Var4.png",
+  "images/Autographs/Drizella_Var5.png",
+  "images/Autographs/Anastasia_Drizella_Var1.png"
+ ],
+ "otherbulk": [
+  "images/36.jpg",
+  "images/Unnamed2.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Drizella_VarFRENCH.png",
+   "caption": "Drizella's FRENCH SIGNATURE"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Drizella.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Cinderella"
+ ]
+}

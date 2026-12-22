@@ -1,0 +1,32 @@
+{
+ "name": "Black Widow",
+ "picture": "images/312b6d2aa610e4877d87f175990efce8__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+ "notes": "Black Widow, also known as Natasha Romanoff, is a superhero in the Marvel Cinematic Universe and Marvel Comics. She is a highly skilled spy and assassin with expertise in hand-to-hand combat, espionage, and weaponry. A former Russian agent, she defects to join S.H.I.E.L.D. and becomes a key member of the Avengers. Portrayed by Scarlett Johansson in the MCU, Black Widow is known for her agility, intelligence, and complex backstory.",
+ "autographbulk": [
+  "images/Autographs/BlackWidow_Var1.png",
+  "images/Autographs/BlackWidow_Var2.png"
+ ],
+ "sources": [
+  {
+   "type": "Other",
+   "picture": "images/705988636_18394550548088274_5319098024293239765_n.jpg",
+   "caption": "link="
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/BlackWidow.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Lilo",
+ "picture": "images/4710014292_79a3ec4992_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Lilo is the main character in Disney's \"Lilo & Stitch.\" She is a young Hawaiian girl known for her strong-willed and quirky personality. Lilo has a deep love for her family and an interest in Elvis Presley and photography. Her life changes when she adopts Stitch, an alien experiment posing as a dog. Together, they form an unlikely bond, teaching each other about family, love, and acceptance. Lilo is celebrated for her individuality and big heart.",
+ "autographbulk": [
+  "images/Autographs/Lilo_Var1.png",
+  "images/Autographs/Lilo_Var2.png",
+  "images/Autographs/Lilo_Var3.png",
+  "images/Autographs/Lilo_Stitch.png"
+ ],
+ "otherbulk": [
+  "images/Screenshot_2024-05-21_153351.png",
+  "images/2022-wdw-polynesian-village-resort-ohana-best-friends-breakfast-character-dining-autograph-card-1-700x481.jpg",
+  "images/S-l1200__24_.jpg",
+  "images/55915_oAe3.jpg",
+  "images/802070251_1680368520118892_7690257228956738158_n.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HKTyZO-b0AAEukG.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Lilo.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Lilo and Stitch"
+ ]
+}

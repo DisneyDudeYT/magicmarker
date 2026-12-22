@@ -1,0 +1,38 @@
+{
+ "name": "Jiminy Cricket",
+ "picture": "images/6938228172_8154494b0f_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Jiminy Cricket is a key character in Disney’s \"Pinocchio\" (1940), serving as Pinocchio's conscience and moral guide. Wise, kind-hearted, and sometimes a bit humorous, Jiminy is tasked by the Blue Fairy to help Pinocchio stay on the right path and make good choices. Though small in size, Jiminy plays a big role in guiding Pinocchio through his adventures, offering advice and encouragement, even when Pinocchio doesn’t always listen. Dressed in his signature top hat and carrying an umbrella, Jiminy represents wisdom and integrity. His famous song, \"When You Wish Upon a Star,\" has become a symbol of hope and dreams in Disney’s legacy.",
+ "autographbulk": [
+  "images/Autographs/JiminyCricket_Var4.png",
+  "images/Autographs/JiminyCricket_Var3.png",
+  "images/Autographs/JiminyCricket_Var2.png",
+  "images/Autographs/JiminyCricket_Var1.png"
+ ],
+ "otherbulk": [
+  "images/067fedaed1b41edeed21ee9c23395528.jpg",
+  "images/B0011c91a545f01486eb6ef5a6d0d006.jpg",
+  "images/S-l400__9_.jpg",
+  "images/Images__15_.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HKTyZO-b0AAEukG.jpg",
+  "images/1_949b69fa0282ef8b7471826257a52c7d__3_.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/JiminyCricket.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Pinocchio"
+ ]
+}

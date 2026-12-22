@@ -1,0 +1,28 @@
+{
+ "name": "Tarzan",
+ "picture": "images/25590695065_702a715f9a_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Tarzan is the titular character of Disney's \"Tarzan\" (1999), a man raised by gorillas in the African jungle after being orphaned as a baby. Growing up among the animals, Tarzan develops extraordinary strength, agility, and a deep bond with the natural world. His life changes when he encounters Jane Porter, a spirited explorer, and her father, leading him to discover his human heritage. Torn between two worlds, Tarzan must choose where he truly belongs. His journey highlights themes of identity, family, and the importance of understanding and embracing differences.",
+ "autographbulk": [
+  "images/Autographs/Tarzan_Var1.png",
+  "images/Autographs/Tarzan_Var2.png"
+ ],
+ "otherbulk": [
+  "images/C1a85307ff52be9deba34b4b1baf0589.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Tarzan.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Tarzan"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "Redd",
+ "picture": "images/Redd-in-Disneyland-redhead__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort",
+ "notes": "Redd is a bold and rebellious pirate featured in Disney’s \"Pirates of the Caribbean\" theme park attraction and later introduced as a character in various stories and media. Originally depicted as a \"wench\" in the ride’s auction scene, she was reimagined as a strong, independent pirate who seizes control of her own fate. Redd is known for her fiery personality, quick wit, and love for treasure, declaring herself as a pirate who trades rum for riches. With her iconic red hair and commanding presence, Redd represents a shift toward empowering female characters within the pirate lore, bringing a sense of adventure and autonomy to her story.",
+ "autographbulk": [
+  "images/Autographs/Redd_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Redd.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Pirates Of The Caribbean"
+ ]
+}

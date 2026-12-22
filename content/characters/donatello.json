@@ -1,0 +1,26 @@
+{
+ "name": "Donatello",
+ "picture": "images/Donatello-one-of-the-mutant-hero-turtles-at-mgm-in-florida-at-the-AARRAD.png",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Donatello is the tech-savvy genius of the Teenage Mutant Ninja Turtles. Armed with his trusty bo staff, he uses his intelligence and engineering skills to invent gadgets and solve problems for the team. Donatello is thoughtful, analytical, and curious, often diving into complex projects and scientific pursuits. While he may prefer brains over brawn, he is a capable fighter when the situation calls for it. His calm demeanor and resourcefulness make him the team's go-to problem solver.",
+ "autographbulk": [
+  "images/Autographs/Donatello_Var3.png",
+  "images/Autographs/Donatello_Var1.png",
+  "images/Autographs/Donatello_Var2.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Donatello.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Teenage Mutant Ninja Turtles"
+ ]
+}

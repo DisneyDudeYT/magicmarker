@@ -1,0 +1,31 @@
+{
+ "name": "Vampirina",
+ "picture": "images/031b24db539799f52455077fb9d71bfa__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
+ "notes": "Vampirina is the main character of Disney Junior's \"Vampirina.\" She's a young vampire girl who moves from Transylvania to Pennsylvania, learning to adapt to human life while embracing her unique identity. Throughout the series, Vampirina navigates challenges, makes new friends, and has adventures while teaching valuable lessons about friendship, acceptance, and being true to oneself. She embodies themes of diversity and individuality, teaching young viewers about inclusivity and celebrating uniqueness.",
+ "autographbulk": [
+  "images/Autographs/Vampirina_Var1.png",
+  "images/Autographs/Vampirina_Var2.png",
+  "images/Autographs/Vampirina_Var3.png"
+ ],
+ "otherbulk": [
+  "images/C61C037C-62C2-4E23-A4CA-394A947A14FD-718x1024__2_.jpeg",
+  "images/New_Project__72_.png",
+  "images/Will_you_sign_our_yearbook_.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Vampirina.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Disney Junior"
+ ]
+}

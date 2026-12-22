@@ -1,0 +1,33 @@
+{
+ "name": "Oswald",
+ "picture": "images/Ef998e0eaf361aaa83e5efbdb656dd72__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland",
+ "notes": "Oswald the Lucky Rabbit is one of Walt Disney's earliest and most significant creations, debuting in the 1927 short film \"Trolley Troubles.\" Oswald is an anthropomorphic rabbit known for his mischievous and playful personality. He was one of the first cartoon characters to exhibit a distinct personality, which helped set the stage for later characters like Mickey Mouse. Oswald was a pioneering figure in animation during the silent film era and was highly popular in the late 1920s. However, Disney lost the rights to the character in 1928, which led to the creation of Mickey Mouse. Oswald's rights were eventually regained by Disney in 2006, and he has since been reintroduced to audiences as a beloved part of Disney's history.",
+ "autographbulk": [
+  "images/Autographs/Oswald_Var1.png",
+  "images/Autographs/Oswald_Var2.png",
+  "images/Autographs/Oswald_Var3.png",
+  "images/Autographs/Oswald_Var4.png",
+  "images/Autographs/Oswald_Var5.png"
+ ],
+ "otherbulk": [
+  "images/S-l1200__31_.jpg",
+  "images/8746d07f2bf78453baef67df87b87e11.jpg",
+  "images/703120635_18108828037929573_3878080223354015771_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Oswald.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Mickey and Friends"
+ ]
+}

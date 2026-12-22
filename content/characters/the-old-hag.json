@@ -1,0 +1,38 @@
+{
+ "name": "The Old Hag",
+ "picture": "images/4063897816_cbab4f1c91_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+ "notes": "The Old Hag is the disguised form of the Evil Queen in Disney’s \"Snow White and the Seven Dwarfs\" (1937). Using her dark magic, the Queen transforms herself into this decrepit and sinister figure to carry out her plan to eliminate Snow White. With her hunched posture, tattered cloak, and haunting voice, the Old Hag exudes menace as she tricks Snow White into eating the poisoned apple under the guise of granting her a \"wishing apple.\" Though her appearance is frail and unassuming, her actions reveal her cunning and malicious intent. The Old Hag is a chilling representation of the Queen’s determination and the lengths she will go to in order to achieve her wicked goals.",
+ "autographbulk": [
+  "images/Autographs/WickedWitch_Var1.png",
+  "images/Autographs/WickedWitch_Var2.png",
+  "images/Autographs/WickedWitch_Var3.png",
+  "images/Autographs/WickedWitch_Var4.png",
+  "images/Autographs/SnowWhite_Witch.png",
+  "images/Autographs/WickedWitch_VarFRENCH2.png"
+ ],
+ "otherbulk": [
+  "images/36.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/WickedWitch_VarFRENCH1.png",
+   "caption": "The Old Hag's FRENCH AUTOGRAPH"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/WickedWitch.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Snow White and The Seven Dwarfs"
+ ]
+}

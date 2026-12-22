@@ -1,0 +1,29 @@
+{
+ "name": "Roger Rabbit",
+ "picture": "images/Bca_6PBCcAIUme1__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
+ "notes": "Roger Rabbit is the zany and lovable animated star of Who Framed Roger Rabbit. A charismatic toon with boundless energy, Roger is known for his exaggerated antics, slapstick humor, and heartfelt devotion to his wife, Jessica Rabbit. Framed for a crime he didn’t commit, Roger teams up with detective Eddie Valiant to clear his name and uncover a sinister plot against Toontown. Despite his chaotic nature, Roger's optimism, loyalty, and unique talent for making people laugh showcase his big heart. His blend of cartoon absurdity and emotional depth makes him an enduring and iconic character.",
+ "autographbulk": [
+  "images/Autographs/RogerRabbit_Var1.png",
+  "images/Autographs/RogerRabbit_Var2.png",
+  "images/Autographs/RogerRabbit_Var3.png",
+  "images/Autographs/RogerRabbit_Var4.png",
+  "images/Autographs/RogerRabbit_Var5.png",
+  "images/Autographs/RogerRabbit_Var6.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/RogerRabbit.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Who Framed Roger Rabbit"
+ ]
+}

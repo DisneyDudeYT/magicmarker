@@ -1,0 +1,30 @@
+{
+ "name": "Edna Mode",
+ "picture": "images/43066310981_f4bc0733f3_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Edna Mode is the eccentric and brilliant fashion designer for superheroes in Disney and Pixar's The Incredibles (2004). Known for her bold personality and uncompromising standards, Edna creates iconic, functional, and often indestructible superhero suits tailored to her clients' powers. Her signature line, \"No capes!\", reflects her meticulous attention to safety and practicality. Despite her small stature, Edna commands attention with her wit, confidence, and sharp humor, making her one of the most memorable characters in the series.",
+ "autographbulk": [
+  "images/Autographs/Edna_Var1.png",
+  "images/Autographs/Edna_Var2.png",
+  "images/Autographs/Edna_Var3.png",
+  "images/Autographs/Edna_Var4.png"
+ ],
+ "otherbulk": [
+  "images/476335496908-2.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Edna.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Incredibles"
+ ]
+}

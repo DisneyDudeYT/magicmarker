@@ -1,0 +1,25 @@
+{
+ "name": "Raphael",
+ "picture": "images/Found-some-pics-of-my-grandparents-meeting-april-and-the-v0-tte797tact2b1__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Walt Disney World",
+ "notes": "Raphael is the hot-headed and fiercely loyal member of the Teenage Mutant Ninja Turtles. Wielding twin sai, he is the team's muscle, often charging headfirst into battles with unmatched determination. Despite his tough exterior and tendency for sarcasm, Raphael cares deeply for his brothers and will do anything to protect them. His fiery personality sometimes leads to clashes with Leonardo, but his bravery and passion make him an indispensable member of the team.",
+ "autographbulk": [
+  "images/Autographs/Raphael_Var2.png",
+  "images/Autographs/Raphael_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Raphael.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Teenage Mutant Ninja Turtles"
+ ]
+}

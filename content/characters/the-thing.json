@@ -1,0 +1,28 @@
+{
+ "name": "The Thing",
+ "picture": "images/522671839_17966156174941787_988044100368897667_n__1_.jpg",
+ "handsigns": "Unknown",
+ "cards": "Unknown",
+ "help": "Yes",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland",
+ "notes": "The Thing is a member of the Fantastic Four, known for his rocky orange exterior and immense strength. Formerly Ben Grimm, a tough yet kind-hearted pilot, he was transformed by cosmic radiation. Despite his gruff voice and intimidating appearance, The Thing has a deep sense of loyalty and compassion. His iconic catchphrase, “It’s clobberin’ time!” signals his readiness to protect others. Beneath his tough shell is a hero who values friendship, justice, and heart.",
+ "autographbulk": [
+  "images/Autographs/TheThing_Var1.png",
+  "images/Autographs/TheThing_Var2.png",
+  "images/Autographs/TheThing_Var3.png",
+  "images/Autographs/TheThing_Var4.png",
+  "images/Autographs/HumanTorch_TheThing_Var1.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/TheThing.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Marvel"
+ ]
+}

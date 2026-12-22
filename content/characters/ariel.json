@@ -1,0 +1,108 @@
+{
+ "name": "Ariel",
+ "picture": "images/Fa1w2rgXEAA69Pg__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Yes",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Ariel is the adventurous and curious protagonist of Disney’s The Little Mermaid. A spirited young mermaid, she dreams of exploring the human world despite her father King Triton’s warnings. Ariel’s fascination with humans leads her to make a dangerous deal with the sea witch Ursula, trading her voice for a chance to live on land. With the help of her friends Flounder, Sebastian, and Scuttle, she discovers the importance of love, courage, and staying true to herself. Ariel’s determination and iconic songs, like “Part of Your World,” have made her a beloved Disney princess.",
+ "autographbulk": [
+  "images/Autographs/Ariel_Var1.png",
+  "images/Autographs/Ariel_Var2.png",
+  "images/Autographs/Ariel_Var3.png",
+  "images/Autographs/Ariel_Var4.png",
+  "images/Autographs/Ariel_Var5.png",
+  "images/Autographs/Ariel_Var6.png",
+  "images/Autographs/Ariel_Var7.png",
+  "images/Autographs/Ariel_Var8.png",
+  "images/Autographs/Ariel_Var9.png",
+  "images/Autographs/Ariel_Var11.png",
+  "images/Autographs/Ariel_Var12.png",
+  "images/Autographs/Ariel_Var13.png",
+  "images/Autographs/Ariel_Var14.png",
+  "images/Autographs/Ariel_VarLA1.png"
+ ],
+ "otherbulk": [
+  "images/72f35675fdb8b455309b2682f6278b29.jpg",
+  "images/6bdca55b644dc7168f0f76308d53c712.jpg",
+  "images/30c4ef8db573ffed059cf28eb02e6230.jpg",
+  "images/S-l1200__4_.webp",
+  "images/Wdw-2023-mk-magic-kingdom-cinderellas-royal-table-character-meal-restaurant-autograph-postcard.jpg",
+  "images/2021-reopening-disneyland-grand-californian-hotel-napa-rose-disney-princess-breakfast-adventure-character-dining-38-700x516.jpg",
+  "images/2090d8c8ef6f5b5e43c97702c8826eb7.jpg",
+  "images/4201289977_d418f53efa_c.jpg",
+  "images/Screenshot_2026-12-07_100356.png",
+  "images/7642468236_4025001129.jpg",
+  "images/7509055880121-2.jpg",
+  "images/465068829848-4.jpg",
+  "images/476285485519-1.jpg",
+  "images/6351056520137.webp",
+  "images/63049e.jpg",
+  "images/S-l1600_-_2026-12-07T101525.106.webp",
+  "images/Images__16_.jpg",
+  "images/Ariel_2000x.jpg",
+  "images/WDW-DHS-Cakeworthy-the-little-mermaid-collection-button-down1.jpg",
+  "images/Ariel-dooney-and-bourke-disney-springs2-1200x900.jpg",
+  "images/93173_wmJx.jpg",
+  "images/Disney-Princess-T-Shirts-Crewneck-Sweatshirt-Disney-Style-Disney-Springs-09.jpg",
+  "images/76904_3VqE.jpg",
+  "images/59736_big__1_.jpg",
+  "images/117418_iUFl.jpg",
+  "images/21640_nI6O.jpg",
+  "images/517177177_24017330857930071_4604402576308341550_n.jpg",
+  "images/57017_big.jpg",
+  "images/TOS-L-animation-01.webp",
+  "images/CharacterAutoTumbler.jpg",
+  "images/99073822_3479006318779663_5321766248441184256_n.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/Ariel_VarLA.png",
+   "caption": "Ariel (Live Action) VARIANT"
+  }
+ ],
+ "versions": [
+  {
+   "name": "Ariel (Live Action)",
+   "picture": "images/Live-action-ariel-is-in-the-parks-v0-w8t0xjvzn92b1.webp",
+   "handsigns": "Yes",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+   "mainautographs": [
+    {
+     "picture": "images/Autographs/Ariel_VarLA.png",
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "name": "Ariel (Disney Junior)",
+   "picture": "images/39542571adf80dc9be14ca5b4b855076.jpg",
+   "handsigns": "Unknown",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Unknown",
+   "places": "Disneyland Resort"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Ariel.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Little Mermaid"
+ ]
+}

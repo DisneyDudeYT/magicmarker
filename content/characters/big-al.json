@@ -1,0 +1,29 @@
+{
+ "name": "Big Al",
+ "picture": "images/EO1XG3zXkAMWJmE__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Big Al is a character from Disney’s Country Bear Jamboree, an animatronic stage show that originally debuted in 1971 at Disneyland. He is a bear with a deep voice and a fondness for playing the guitar. Big Al is known for his sad, melancholic songs, often reflecting on his broken heart and past relationships. His personality is a mix of humorous, laid-back, and a bit lonely, making him a lovable character in the Country Bear Jamboree lineup.",
+ "autographbulk": [
+  "images/Autographs/BigAl_Var1.png",
+  "images/Autographs/BigAl_Var2.png"
+ ],
+ "otherbulk": [
+  "images/CWixlUHWUAIsg7p.png",
+  "images/New_Project.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/BigAl.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Country Bears"
+ ]
+}

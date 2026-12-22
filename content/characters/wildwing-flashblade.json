@@ -1,0 +1,32 @@
+{
+ "name": "Wildwing Flashblade",
+ "picture": "images/8be57ec464bf9335702fd22b0ce537c6__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort",
+ "notes": "Wildwing Flashblade is the courageous leader of the Mighty Ducks in Mighty Ducks: The Animated Series. A skilled hockey player and fearless warrior, Wildwing balances his responsibilities as team captain with his role as a protector of Earth. Wielding the high-tech mask of Drake DuCaine, he strategizes against the evil Saurians with bravery and determination, inspiring his teammates to stand united in their fight for justice.",
+ "autographbulk": [
+  "images/Autographs/Wildwing_Var1.png",
+  "images/Autographs/Wildwing_Var2.png",
+  "images/Autographs/Wildwing_Var3.png",
+  "images/Autographs/Wildwing_Var4.png"
+ ],
+ "otherbulk": [
+  "images/463400537_879588690941493_7162515342643784450_n.jpg",
+  "images/337110946_231215989319145_6688768665127258662_n.jpg",
+  "images/279147351_580618590328637_6298948634312741119_n.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Wildwing.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Mighty Ducks"
+ ]
+}

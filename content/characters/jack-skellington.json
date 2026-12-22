@@ -1,0 +1,68 @@
+{
+ "name": "Jack Skellington",
+ "picture": "images/6214695632_68e90d71dc_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Jack Skellington is the main character in Tim Burton's The Nightmare Before Christmas (1993). Known as the \"Pumpkin King\" of Halloween Town, Jack is a skeleton with a passion for Halloween. However, he becomes bored with his usual routine and stumbles upon Christmas Town. Inspired by the holiday, Jack decides to take over Christmas, leading to humorous and chaotic results. Despite his good intentions, his efforts inadvertently cause trouble. In the end, Jack learns that he is happiest embracing who he truly is and that each holiday has its own special magic.",
+ "autographbulk": [
+  "images/Autographs/JackSkellington_Var1.png",
+  "images/Autographs/JackSkellington_Var2.png",
+  "images/Autographs/JackSkellington_Var3.png",
+  "images/Autographs/JackSkellington_Var4.png",
+  "images/Autographs/JackSkellington_Var5.png",
+  "images/Autographs/Jack_Sally.png"
+ ],
+ "otherbulk": [
+  "images/41b47658670b0bf301b1e003fd44bb35.jpg",
+  "images/WDW-Disney-World-Magic-Kingdom-Mickeys-Very-Merry-Christmas-jack-sally-nightmare-before-christmas-autograph-2023-1.jpg",
+  "images/3101364f69efbc7dfb19fc840141f2ad.jpg",
+  "images/255485629af33fbe1559e8ed2277a851.jpg",
+  "images/MNSSHP_Jack_SallyCard25.png",
+  "images/565883378_18529635487036150_649838726683164154_n.jpg",
+  "images/61BNumlMDxL._AC_UF894_1000_QL80_.jpg",
+  "images/61EEB8FrXIL._AC_UF894_1000_QL80_.jpg",
+  "images/Jack_shoe.jpg",
+  "images/Jack-skellington-mug2-7018505-1200x900.jpg",
+  "images/94022_ysr8.jpg",
+  "images/103352_JYHs.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/SandyClaws.png",
+   "caption": "Sandy Claws VARIANT"
+  }
+ ],
+ "versions": [
+  {
+   "name": "Sandy Claws",
+   "picture": "images/IMG_8366-e1731943647667-623x1024.jpeg",
+   "handsigns": "Unknown",
+   "cards": "Unknown",
+   "help": "Unknown",
+   "stamp": "Unknown",
+   "photopass": "Unknown",
+   "merch": "Yes",
+   "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+   "mainautographs": [
+    {
+     "picture": "images/Autographs/SandyClaws.png",
+     "caption": ""
+    }
+   ]
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/JackSkellington.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Nightmare Before Christmas"
+ ]
+}

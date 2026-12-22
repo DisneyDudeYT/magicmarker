@@ -1,0 +1,28 @@
+{
+ "name": "Zam Wesell",
+ "picture": "images/8723810315_4e32a1b237_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disney Cruise Line",
+ "notes": "Zam Wesell is a bounty hunter introduced in Star Wars: Episode II – Attack of the Clones (2002). A skilled shapeshifter and assassin from the planet Zolan, she is hired by Count Dooku to assassinate Padmé Amidala. Wesell's mission is thwarted by Jedi Anakin Skywalker and Obi-Wan Kenobi, but she later attempts to carry out a second attempt on Padmé’s life. She is eventually captured and interrogated by the Jedi, revealing that she was working under orders from Dooku. Afterward, she is killed by a mysterious assassin using a poison dart to prevent her from revealing further information. Zam Wesell's short but significant role showcases her as a highly competent, albeit ultimately doomed, assassin in the Star Wars galaxy.",
+ "autographbulk": [
+  "images/Autographs/ZamWesell_Var1.png",
+  "images/Autographs/ZamWesell_Var2.png"
+ ],
+ "otherbulk": [
+  "images/5d25abaea81f20a249d5830961899b00.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/ZamWesell.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

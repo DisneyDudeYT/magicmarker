@@ -1,0 +1,31 @@
+{
+ "name": "Kristoff",
+ "picture": "images/0f0acd013cd22d747f8b7ef31f72049a__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "No",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "Kristoff is a rugged mountain man and ice harvester from Disney’s Frozen. Raised among a family of trolls after being separated from his human companions as a child, he grew up alongside his loyal reindeer Sven, who became his closest friend. Initially independent and somewhat socially awkward, Kristoff prefers the quiet of the mountains to the busy life of Arendelle. His life changes when he encounters Anna during her search for Elsa, agreeing to guide her through the snowy wilderness. Beneath his gruff exterior, Kristoff is kind-hearted, dependable, and deeply loyal to those he cares about.",
+ "autographbulk": [
+  "images/Autographs/Kristoff_Var1.png",
+  "images/Autographs/Kristoff_Var2.png"
+ ],
+ "otherbulk": [
+  "images/20140705-095547-35747414.jpg",
+  "images/Fc964e7c9f0851570c5da1d6b409b761.jpg",
+  "images/L1jem9e10yl21.jpg",
+  "images/S-l1600_-_2026-11-02T143750.752.webp"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Kristoff.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Frozen"
+ ]
+}

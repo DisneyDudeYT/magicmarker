@@ -1,0 +1,43 @@
+{
+ "name": "Green Army Man",
+ "picture": "images/27292004243_480550680d_o__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Yes",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+ "notes": "The Green Army Men are a group of toy soldiers from the Toy Story franchise, known for their strict discipline and military-like demeanor. Led by the Sarge, they are often seen carrying out various missions in the toy world, including surveillance and reconnaissance. The Green Army Men are notable for their green plastic design, which mimics classic toy soldiers, and their iconic poses, such as crouching or kneeling. While they don’t have major speaking roles, they are reliable and show great camaraderie and loyalty to their fellow toys, often providing support when needed.",
+ "autographbulk": [
+  "images/Autographs/GreenArmyMan_Var1.png",
+  "images/Autographs/GreenArmyMan_Var2.png",
+  "images/Autographs/GreenArmyMan_Var3.png",
+  "images/Autographs/GreenArmyMan_Var4.png",
+  "images/Autographs/GreenArmyMan_SOLDIERVar3.png"
+ ],
+ "otherbulk": [
+  "images/21e7c4b6b657d83ca4da1343f7725791.jpg",
+  "images/CWixlUHWUAIsg7p.png",
+  "images/HKTyZO-b0AAEukG.jpg"
+ ],
+ "autographs": [
+  {
+   "picture": "images/Autographs/GreenArmyMan_SOLDIERVar1.png",
+   "caption": "Green Army Soldier VARIANT"
+  },
+  {
+   "picture": "images/Autographs/GreenArmyMan_SOLDIERVar2.png",
+   "caption": "Toy Soldier VARIANT"
+  }
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/GreenArmyMan.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Toy Story"
+ ]
+}

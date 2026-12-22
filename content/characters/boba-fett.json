@@ -1,0 +1,29 @@
+{
+ "name": "Boba Fett",
+ "picture": "images/18427601572_85edeef5d2_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
+ "notes": "Boba Fett is a renowned bounty hunter in the \"Star Wars\" saga, first introduced in \"The Empire Strikes Back\" (1980). A clone of his father, Jango Fett, Boba is raised as a solitary figure after his father's death. He becomes infamous for his skills, determination, and iconic Mandalorian armor. Throughout the series, Boba works for various criminal syndicates and individuals, including Jabba the Hutt, capturing Han Solo and delivering him to Jabba in \"Return of the Jedi\" (1983). Despite his apparent demise in the Sarlacc pit, Boba Fett survives and returns in \"The Mandalorian\" and his own spin-off series, further cementing his legacy as one of the galaxy's most feared bounty hunters.",
+ "autographbulk": [
+  "images/Autographs/BobaFett_Var1.png",
+  "images/Autographs/BobaFett_Var2.png",
+  "images/Autographs/BobaFett_Var3.png"
+ ],
+ "otherbulk": [
+  "images/5d25abaea81f20a249d5830961899b00.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/BobaFett.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}

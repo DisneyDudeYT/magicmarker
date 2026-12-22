@@ -1,0 +1,34 @@
+{
+ "name": "Jose Carioca",
+ "picture": "images/24480898832_6f6290d1f0_b__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "José Carioca is a charismatic Brazilian parrot from Disney's The Three Caballeros (1944). He is known for his smooth-talking and stylish personality, often seen wearing a colorful hat and playing the samba. José introduces Donald Duck to the vibrant culture of Brazil, particularly through its music and dance. With his love for fun and his infectious enthusiasm, he serves as a guide to the wonders of his homeland, making him an essential part of the trio of the Caballeros alongside Panchito Pistoles and Donald. José is a symbol of Brazil's lively spirit and rich cultural heritage.",
+ "autographbulk": [
+  "images/Autographs/Jose_Var1.png",
+  "images/Autographs/Jose_Var2.png",
+  "images/Autographs/Donald_Var2.png"
+ ],
+ "otherbulk": [
+  "images/E64d7ad2035fc861c894189aad4ca7f9.jpg",
+  "images/Moonlight-magic-autograph-cards-1024x563.jpg",
+  "images/S-l1200__24_.jpg",
+  "images/CharacterAutoTumbler.jpg",
+  "images/Wdw-pressed-penny-book-0659.jpg",
+  "images/CWixlUHWUAIsg7p.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Jose.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "The Three Caballeros"
+ ]
+}

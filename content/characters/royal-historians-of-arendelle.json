@@ -1,0 +1,24 @@
+{
+ "name": "Royal Historians Of Arendelle",
+ "picture": "images/16476803375_400fb612d4_b.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "The Royal Historians Of Arendelle appear in the \"For The First Time In Forever: A Frozen Sing-Along Celebration\" at Disneyland and Walt Disney World.",
+ "autographbulk": [
+  "images/Autographs/RoyalHistoriansOfArendelle.png"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Mickey-Question.webp",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Disney Parks"
+ ]
+}

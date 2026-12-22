@@ -1,0 +1,27 @@
+{
+ "name": "Mira",
+ "picture": "images/Mira-royal-detective-6__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Mira is the protagonist of Disney Junior's \"Mira, Royal Detective.\" Living in Jalpur, she solves mysteries using her intelligence and observation skills. Throughout the series, Mira showcases teamwork, problem-solving, and empathy, teaching valuable lessons about perseverance and using one's talents to help others. As Disney's first South Asian protagonist, Mira promotes diversity and representation, celebrating her cultural heritage while embracing her role as a detective.",
+ "autographbulk": [
+  "images/Autographs/Mira_Var1.png"
+ ],
+ "otherbulk": [
+  "images/Will_you_sign_our_yearbook_.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/Mira.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Disney Junior"
+ ]
+}

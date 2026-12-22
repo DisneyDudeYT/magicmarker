@@ -1,0 +1,28 @@
+{
+ "name": "Ludwig Von Drake",
+ "picture": "images/FWZm3P_WIAAAAZu__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Yes",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Unknown",
+ "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+ "notes": "Ludwig Von Drake is a quirky and knowledgeable character in Disney's Duck universe. With his distinct German accent and eccentric personality, he's known for his expertise across various academic fields. Whether lecturing on history, psychology, or technology, Ludwig's passion for education shines through. Despite his long-winded explanations, he's beloved by fans for his wit and charm. Introduced in the 1961 television special \"An Adventure in Color,\" Ludwig has become a beloved figure in Disney media.",
+ "autographbulk": [
+  "images/Autographs/LudwigVonDrake_Var1.png",
+  "images/Autographs/LudwigVonDrake_Var2.png"
+ ],
+ "otherbulk": [
+  "images/8bdf135983b6c66e82ec6928ac8bf4b9.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/LudwigVonDrake.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Ducktales"
+ ]
+}

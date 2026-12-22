@@ -1,0 +1,29 @@
+{
+ "name": "Princess Leia",
+ "picture": "images/Tumblr_novmbcYAAX1tq9mepo1_1280__1_.jpg",
+ "handsigns": "Yes",
+ "cards": "Unknown",
+ "help": "Unknown",
+ "stamp": "Unknown",
+ "photopass": "Unknown",
+ "merch": "Yes",
+ "places": "Disneyland Resort, Walt Disney World",
+ "notes": "Princess Leia is a key character in the \"Star Wars\" saga, first appearing in \"A New Hope\" (1977). As a leader of the Rebel Alliance, she is known for her courage, intelligence, and determination. Despite her royal status, Leia fights alongside the Rebellion to defeat the Galactic Empire. Over the course of her journey, she forms strong alliances with Han Solo and Luke Skywalker. Her leadership and unwavering commitment to justice make her a symbol of hope in the galaxy’s fight for freedom.",
+ "autographbulk": [
+  "images/Autographs/PrincessLeia_Var1.png",
+  "images/Autographs/PrincessLeia_Var3.png",
+  "images/Autographs/PrincessLeia_Var2.png"
+ ],
+ "otherbulk": [
+  "images/Princess-leia-dress_135748-7178117-1200x900.jpg"
+ ],
+ "mainautographs": [
+  {
+   "picture": "images/Autographs/PrincessLeia.png",
+   "caption": ""
+  }
+ ],
+ "films": [
+  "Star Wars"
+ ]
+}
