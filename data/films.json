@@ -1540,6 +1540,9 @@
   },
   {
     "name": "Brother Bear",
+    "banner": "images/Disneyland-After-Dark-Star-Wars-Nite.webp",
+    "logo": "images/Logos/mhVGwD2fRgtmPF5cnxODVZUw2Zi.png",
+    "colour": "Orange",
     "characters": [
       {
         "name": "Kenai",
@@ -1586,6 +1589,9 @@
   },
   {
     "name": "Captain EO",
+    "banner": "images/Capteoc.jpg",
+    "logo": "images/Logos/p5kPRM1x6Xt2irBIdzwU14qNzLh.png",
+    "colour": "Purple",
     "characters": [
       {
         "name": "Hooter",
@@ -1636,6 +1642,9 @@
   },
   {
     "name": "Cars",
+    "banner": "images/1180w-600h_060817_cars-3-cars-in-disney-parks.jpg",
+    "logo": "images/Logos/42wamhnoKqfLBpaXm5gNthHuOLm.png",
+    "colour": "Red",
     "characters": [
       {
         "name": "Cruz Ramirez",
@@ -1776,6 +1785,9 @@
   },
   {
     "name": "Chicken Little",
+    "banner": "images/32997571768_5f261b1fb0_b.jpg",
+    "logo": "images/Logos/yH8lHnzfxBH5yDH8y4CunoImEjs.png",
+    "colour": "Green",
     "characters": [
       {
         "name": "Abby Mallard",
@@ -1823,6 +1835,9 @@
   },
   {
     "name": "Chip n Dale Rescue Rangers",
+    "banner": "images/images (22).jpg",
+    "logo": "images/Logos/7o0cRgan6tDdl0D9mIQAPzTm5RI.png",
+    "colour": "Orange",
     "characters": [
       {
         "name": "Fat Cat",
@@ -1869,6 +1884,9 @@
   },
   {
     "name": "Cinderella",
+    "banner": "images/793999cdfa3f4e4748547fd6c704ab4e.jpg",
+    "logo": "images/Logos/f8OZACDcoMygqTUn4Gz5IYliwCy.png",
+    "colour": "Blue",
     "characters": [
       {
         "name": "Anastasia",
@@ -2167,6 +2185,9 @@
   },
   {
     "name": "CoCo",
+    "banner": "images/Rencontre avec Miguel.jpg",
+    "logo": "images/Logos/pLlaM6lXpKbwVCUdsqJ7axwb5UF.png",
+    "colour": "Orange",
     "characters": [
       {
         "name": "Ernesto De La Cruz",
@@ -2238,6 +2259,9 @@
   },
   {
     "name": "Darkwing Duck",
+    "banner": "images/Jim-Cummings-Drops-a-Major-Darkwing-Duck-Reboot-Update-and-Gosalyn-Has-Grown-Up-1.jpg",
+    "logo": "images/Logos/2wbPeqDkrrbnkRinMNmxejSPNIg.png",
+    "colour": "Purple",
     "characters": [
       {
         "name": "Darkwing Duck",
@@ -2281,6 +2305,9 @@
   },
   {
     "name": "Dick Tracy",
+    "banner": "images/Screenshot-2023-02-15-at-18-15-05-Dick-Tracy-Starring-in-Diamond-Double-Cross.png",
+    "logo": "images/Logos/xNKZ25BDRFwptipVk0181velFD4.png",
+    "colour": "Gold",
     "characters": [
       {
         "name": "Big Boy Caprice",
@@ -2361,6 +2388,9 @@
   },
   {
     "name": "Disney Junior",
+    "banner": "images/one-of-these-people-with-die-on-february-14-2013-v0-4f05a4y1ae0h1.webp",
+    "logo": "images/Logos/Disney_Junior_Logo.webp",
+    "colour": "Red",
     "characters": [
       {
         "name": "Bitsy",
