@@ -1,18 +1,21 @@
 {
- "name": "Ants",
- "colour": "Teal",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort",
- "notes": "In \"A Bug's Life,\" the ants are led by Princess Atta and the Queen. They work diligently to gather food for the oppressive grasshoppers. When Flik, a young ant, inadvertently disrupts their offering, he recruits a group of misfit circus bugs to help defend the colony. Throughout the film, the ants display resilience and unity, ultimately triumphing through teamwork and ingenuity.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "A Bug's Life"
- ]
+  "name": "Ants",
+  "films": [
+    "A Bug's Life"
+  ],
+  "colour": "Teal",
+  "picture": "images/4952762307_c6593367a4_b__1_.jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://charactercentral.net/",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort",
+  "notes": "In \"A Bug's Life,\" the ants are led by Princess Atta and the Queen. They work diligently to gather food for the oppressive grasshoppers. When Flik, a young ant, inadvertently disrupts their offering, he recruits a group of misfit circus bugs to help defend the colony. Throughout the film, the ants display resilience and unity, ultimately triumphing through teamwork and ingenuity.",
+  "autographbulk": [
+    "images/Autographs/AutoMissing.png"
+  ]
 }
