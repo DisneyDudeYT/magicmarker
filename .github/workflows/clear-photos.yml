@@ -1,0 +1,25 @@
+name: Remove character photos
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove picture links
+        run: |
+          node <<'EOF'
+          const fs=require('fs');let n=0;
+          for(const f of fs.readdirSync('content/characters')){
+            const p='content/characters/'+f,c=JSON.parse(fs.readFileSync(p,'utf8'));
+            if(c.picture)n++;delete c.picture;(c.versions||[]).forEach(v=>delete v.picture);
+            fs.writeFileSync(p,JSON.stringify(c,null,1));
+          }
+          console.log('cleared '+n+' characters');
+          EOF
+      - run: |
+          git config user.name "cleanup"
+          git config user.email "cleanup@users.noreply.github.com"
+          git add content
+          git diff --cached --quiet || (git commit -m "Remove imported character photos" && git push)
