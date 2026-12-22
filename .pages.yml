@@ -2,30 +2,86 @@ media:
   input: images
   output: images
 content:
-  - name: films
-    label: Films
-    type: file
-    path: data/films.json
-    list: { collapsible: { collapsed: true, summary: "{fields.name}" } }
+  - name: characters
+    label: Characters
+    type: collection
+    path: content/characters
+    filename: '{primary}.json'
+    large: true
+    view:
+      fields: [name, films, handsigns, cards]
+      primary: name
+      search: [name, places, notes]
+      sort: [name]
+      default: { sort: name, order: asc }
     fields:
-      - { name: name, label: Film name, type: string, required: true }
-      - { name: banner, label: Banner picture, type: image }
-      - { name: bannercaption, label: Banner caption, type: string }
-      - { name: logo, label: Film logo, type: image }
+      - { name: name, label: Name, type: string, required: true }
+      - { name: films, label: Films, type: reference, list: true, options: { collection: films, value: "{name}", label: "{name}", search: name } }
       - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
       - { name: customcolour, label: "Custom tile colour (like #6f3fbd, overrides the choice above)", type: string }
-      - name: characters
-        label: Characters
+      - { name: picture, label: Character picture, type: image }
+      - { name: picturecaption, label: Picture caption, type: string }
+      - { name: picturecredit, label: Photo credit (name), type: string }
+      - { name: picturecreditlink, label: Photo credit link, type: string }
+      - name: mainautographs
+        label: Main Autographs (add a second for characters with two)
+        type: object
+        list: { max: 2, collapsible: { collapsed: false, summary: "{fields.label}" } }
+        fields:
+          - { name: picture, label: Autograph picture, type: image }
+          - { name: label, label: Label (like Olaf summer), type: string }
+          - { name: caption, label: Caption, type: string }
+          - { name: credit, label: Photo credit, type: string }
+      - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: cards, label: Signed cards, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: help, label: Needs help to sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: stamp, label: Stamp autograph, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: photopass, label: On PhotoPass, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: merch, label: On merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: places, label: Appeared at, type: string }
+      - { name: notes, label: Notes, type: text }
+      - name: autographs
+        label: Additional autographs (with captions)
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{fields.caption}" } }
+        fields:
+          - { name: picture, type: image }
+          - { name: caption, type: string }
+          - { name: credit, label: Photo credit, type: string }
+      - name: sources
+        label: Sources (with captions)
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{fields.title}" } }
+        fields:
+          - { name: title, type: string }
+          - { name: type, label: Kind of source, type: select, options: { values: [Signed card, Merchandise, PhotoPass, Book, Pin, Other] } }
+          - { name: picture, type: image }
+          - { name: caption, type: string }
+          - { name: credit, label: Photo credit, type: string }
+          - { name: link, label: Web link, type: string }
+      - { name: autographbulk, label: "Additional autographs (bulk upload)", type: image, options: { multiple: true } }
+      - { name: cardbulk, label: "Signed cards (bulk upload)", type: image, options: { multiple: true } }
+      - { name: merchbulk, label: "Merchandise (bulk upload)", type: image, options: { multiple: true } }
+      - { name: otherbulk, label: "Other sources (bulk upload)", type: image, options: { multiple: true } }
+      - name: versions
+        label: Other versions (like Prince Ali)
         type: object
         list: { collapsible: { collapsed: true, summary: "{fields.name}" } }
         fields:
-          - { name: name, label: Name, type: string, required: true }
-          - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
-          - { name: customcolour, label: "Custom tile colour (like #6f3fbd, overrides the choice above)", type: string }
+          - { name: name, label: Version name, type: string, required: true }
           - { name: picture, label: Character picture, type: image }
-          - { name: picturecaption, label: Character picture caption, type: string }
-          - { name: signature, label: Autograph picture, type: image }
-          - { name: signaturecaption, label: Autograph caption, type: string }
+          - { name: picturecaption, label: Picture caption, type: string }
+          - { name: picturecredit, label: Photo credit (name), type: string }
+          - { name: picturecreditlink, label: Photo credit link, type: string }
+          - name: mainautographs
+            label: Main Autographs (add a second for characters with two)
+            type: object
+            list: { max: 2, collapsible: { collapsed: false, summary: "{fields.label}" } }
+            fields:
+              - { name: picture, label: Autograph picture, type: image }
+              - { name: label, label: Label (like Olaf summer), type: string }
+              - { name: caption, label: Caption, type: string }
+              - { name: credit, label: Photo credit, type: string }
           - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: cards, label: Signed cards, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: help, label: Needs help to sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
@@ -34,66 +90,55 @@ content:
           - { name: merch, label: On merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: places, label: Appeared at, type: string }
           - { name: notes, label: Notes, type: text }
-          - { name: autographbulk, label: Additional autographs (bulk upload), type: image, options: { multiple: true } }
-          - { name: cardbulk, label: Signed cards (bulk upload), type: image, options: { multiple: true } }
-          - { name: merchbulk, label: Merchandise (bulk upload), type: image, options: { multiple: true } }
-          - { name: otherbulk, label: Other sources (bulk upload), type: image, options: { multiple: true } }
           - name: autographs
-            label: Additional autographs
+            label: Additional autographs (with captions)
             type: object
             list: { collapsible: { collapsed: true, summary: "{fields.caption}" } }
             fields:
-              - { name: picture, label: Autograph picture, type: image }
-              - { name: caption, label: Caption, type: string }
+              - { name: picture, type: image }
+              - { name: caption, type: string }
+              - { name: credit, label: Photo credit, type: string }
           - name: sources
-            label: Sources
+            label: Sources (with captions)
             type: object
             list: { collapsible: { collapsed: true, summary: "{fields.title}" } }
             fields:
-              - { name: title, label: Title, type: string }
+              - { name: title, type: string }
               - { name: type, label: Kind of source, type: select, options: { values: [Signed card, Merchandise, PhotoPass, Book, Pin, Other] } }
-              - { name: picture, label: Picture, type: image }
-              - { name: caption, label: Caption, type: string }
+              - { name: picture, type: image }
+              - { name: caption, type: string }
+              - { name: credit, label: Photo credit, type: string }
               - { name: link, label: Web link, type: string }
-          - name: versions
-            label: Other versions
-            type: object
-            list: { collapsible: { collapsed: true, summary: "{fields.name}" } }
-            fields:
-              - { name: name, label: Version name, type: string, required: true }
-              - { name: picture, label: Character picture, type: image }
-              - { name: picturecaption, label: Character picture caption, type: string }
-              - { name: signature, label: Autograph picture, type: image }
-              - { name: signaturecaption, label: Autograph caption, type: string }
-              - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-              - { name: cards, label: Signed cards, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-              - { name: help, label: Needs help to sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-              - { name: stamp, label: Stamp autograph, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-              - { name: photopass, label: On PhotoPass, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-              - { name: merch, label: On merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-              - { name: places, label: Appeared at, type: string }
-              - { name: notes, label: Notes, type: text }
-              - { name: autographbulk, label: Additional autographs (bulk upload), type: image, options: { multiple: true } }
-              - { name: cardbulk, label: Signed cards (bulk upload), type: image, options: { multiple: true } }
-              - { name: merchbulk, label: Merchandise (bulk upload), type: image, options: { multiple: true } }
-              - { name: otherbulk, label: Other sources (bulk upload), type: image, options: { multiple: true } }
-              - name: autographs
-                label: Additional autographs
-                type: object
-                list: { collapsible: { collapsed: true, summary: "{fields.caption}" } }
-                fields:
-                  - { name: picture, label: Autograph picture, type: image }
-                  - { name: caption, label: Caption, type: string }
-              - name: sources
-                label: Sources
-                type: object
-                list: { collapsible: { collapsed: true, summary: "{fields.title}" } }
-                fields:
-                  - { name: title, label: Title, type: string }
-                  - { name: type, label: Kind of source, type: select, options: { values: [Signed card, Merchandise, PhotoPass, Book, Pin, Other] } }
-                  - { name: picture, label: Picture, type: image }
-                  - { name: caption, label: Caption, type: string }
-                  - { name: link, label: Web link, type: string }
+          - { name: autographbulk, label: "Additional autographs (bulk upload)", type: image, options: { multiple: true } }
+          - { name: cardbulk, label: "Signed cards (bulk upload)", type: image, options: { multiple: true } }
+          - { name: merchbulk, label: "Merchandise (bulk upload)", type: image, options: { multiple: true } }
+          - { name: otherbulk, label: "Other sources (bulk upload)", type: image, options: { multiple: true } }
+  - name: films
+    label: Films
+    type: collection
+    path: content/films
+    filename: '{primary}.json'
+    view:
+      fields: [name, colour]
+      primary: name
+      search: [name]
+      default: { sort: name, order: asc }
+    fields:
+      - { name: name, label: Film name, type: string, required: true }
+      - { name: description, label: Short description, type: text }
+      - { name: banner, label: Banner picture, type: image }
+      - { name: bannercaption, label: Banner caption, type: string }
+      - { name: logo, label: Film logo, type: image }
+      - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
+      - { name: customcolour, label: "Custom tile colour (like #6f3fbd)", type: string }
+  - name: settings
+    label: Site settings
+    type: file
+    path: data/settings.json
+    fields:
+      - { name: siteurl, label: "Website address (like https://magicmarker.netlify.app)", type: string }
+      - { name: defaultpattern, label: Default tile picture or pattern (used when a character has no photo), type: image }
+      - { name: defaultautograph, label: Default autograph picture (used when no autograph is added), type: image }
   - name: home
     label: Homepage
     type: file
