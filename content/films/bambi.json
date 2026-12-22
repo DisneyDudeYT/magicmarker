@@ -1,6 +1,7 @@
 {
- "name": "Bambi",
- "banner": "images/4325922674_4aa1eb6d05_b (1).jpg",
- "logo": "images/Logos/rWj2wfHsadjOl4eTPVLz1gnA4jj.png",
- "colour": "Green"
+  "name": "Bambi",
+  "description": "\"Bambi\" is a classic Disney animated film that follows the journey of a young deer named Bambi as he grows up in the forest, learns about friendship, love, and the beauty of nature. Released in 1942, it's a timeless tale of innocence, loss, and the circle of life. Through Bambi's eyes, audiences experience the wonders of the forest, encounter memorable characters like Thumper and Flower, and witness the challenges of survival. With its stunning animation, emotional storytelling, and iconic moments, \"Bambi\" has remained a beloved favorite for generations.",
+  "banner": "images/4325922674_4aa1eb6d05_b (1).jpg",
+  "logo": "images/Logos/rWj2wfHsadjOl4eTPVLz1gnA4jj.png",
+  "colour": "Green"
 }
