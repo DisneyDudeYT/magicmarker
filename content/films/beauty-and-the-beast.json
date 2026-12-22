@@ -1,6 +1,7 @@
 {
- "name": "Beauty and the Beast",
- "banner": "images/beauty-and-the-beast-live-on-stage-06.jpg",
- "logo": "images/Logos/8hdu5ExeAYjFtiRWgLfGJxnNxJ7.png",
- "colour": "Gold"
+  "name": "Beauty and the Beast",
+  "description": "\"Beauty and the Beast\" is a cherished Disney animated film that tells the enchanting tale of Belle, a smart and independent young woman, who falls in love with the Beast, a cursed prince trapped in a monstrous form. Released in 1991, it's a timeless story of love, redemption, and inner beauty. Set in a charming French village, the film follows Belle's journey as she discovers the kindness within the Beast and learns to look beyond appearances. With its unforgettable characters, captivating music, and breathtaking animation, \"Beauty and the Beast\" has captivated audiences of all ages and remains a beloved classic.",
+  "banner": "images/beauty-and-the-beast-live-on-stage-06.jpg",
+  "logo": "images/Logos/8hdu5ExeAYjFtiRWgLfGJxnNxJ7.png",
+  "colour": "Gold"
 }
