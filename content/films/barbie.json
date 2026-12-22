@@ -1,6 +1,7 @@
 {
- "name": "Barbie",
- "banner": "images/the-magical-world-of-barbie-epcot-promo-disney-archives.webp",
- "logo": "images/Logos/58208ST2_Barbie-Logo-Vinyl-Sticker-Decal.webp",
- "colour": "Pink"
+  "name": "Barbie",
+  "description": "The Barbie franchise, originating in 1959 with the iconic Mattel doll, has evolved into a global phenomenon encompassing toys, animated films, and live-action adaptations. Known for promoting creativity and imagination, Barbie represents a wide array of careers and adventures, inspiring children to dream big. Over the years, Barbie movies have brought vibrant stories to life, featuring themes of friendship, self-confidence, and kindness, often set in magical or aspirational worlds. The franchise continues to adapt and resonate with audiences, celebrating individuality and the belief that \"you can be anything.\"",
+  "banner": "images/the-magical-world-of-barbie-epcot-promo-disney-archives.webp",
+  "logo": "images/Logos/58208ST2_Barbie-Logo-Vinyl-Sticker-Decal.webp",
+  "colour": "Pink"
 }
