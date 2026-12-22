@@ -52,24 +52,13 @@
   },
   {
     "name": "A Bug's Life",
+    "banner": "images/1777482910846.jpg",
+    "logo": "images/Logos/trim.webp",
+    "colour": "Green",
     "characters": [
       {
-        "name": "Ants",
-        "picture": "images/4952762307_c6593367a4_b__1_.jpg",
-        "handsigns": "Unknown",
-        "cards": "Unknown",
-        "help": "Unknown",
-        "stamp": "Unknown",
-        "photopass": "Unknown",
-        "merch": "Unknown",
-        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort",
-        "notes": "In \"A Bug's Life,\" the ants are led by Princess Atta and the Queen. They work diligently to gather food for the oppressive grasshoppers. When Flik, a young ant, inadvertently disrupts their offering, he recruits a group of misfit circus bugs to help defend the colony. Throughout the film, the ants display resilience and unity, ultimately triumphing through teamwork and ingenuity.",
-        "autographbulk": [
-          "images/Autographs/AutoMissing.png"
-        ]
-      },
-      {
         "name": "Flik",
+        "colour": "Blue",
         "picture": "images/Flik-meet-earth-week-2023-2.webp",
         "signature": "images/Autographs/Flik.png",
         "handsigns": "Yes",
@@ -90,63 +79,8 @@
         ]
       },
       {
-        "name": "Francis",
-        "picture": "images/Db28c97cd4a6dc2647defb63a5546a49.jpg",
-        "signature": "images/Autographs/Francis.png",
-        "handsigns": "Yes",
-        "cards": "Unknown",
-        "help": "No",
-        "stamp": "Unknown",
-        "photopass": "Unknown",
-        "merch": "Unknown",
-        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
-        "notes": "Francis is the flamboyant ladybug in Disney and Pixar's \"A Bug's Life.\" Despite his small stature, he boasts a big personality, known for his dramatic flair and comedic storytelling. Francis proves to be a loyal friend to Flik and the ant colony, showcasing bravery and resourcefulness when facing threats from the grasshoppers. With his larger-than-life persona and unwavering loyalty, Francis adds humor and heart to the film."
-      },
-      {
-        "name": "Gypsy",
-        "picture": "images/Df1013e0f99cf37c03df5299f1191f24__1_.jpg",
-        "signature": "images/Autographs/Gypsy.png",
-        "handsigns": "Yes",
-        "cards": "Unknown",
-        "help": "Unknown",
-        "stamp": "Unknown",
-        "photopass": "Unknown",
-        "merch": "Unknown",
-        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort, Disney On Ice",
-        "notes": "Gypsy is a character in Disney and Pixar's \"A Bug's Life.\" She is a beautiful and free-spirited butterfly who performs in the circus troupe led by P.T. Flea. Despite her delicate appearance, Gypsy possesses inner strength and resilience. She forms a close bond with fellow circus performer Manny, the praying mantis, and shares his dream of breaking free from the constraints of circus life. Gypsy's graceful and enchanting presence adds depth to the story, symbolizing the pursuit of freedom and self-expression."
-      },
-      {
-        "name": "Heimlich",
-        "picture": "images/3960853254_56563967ea_b__1_.jpg",
-        "handsigns": "Unknown",
-        "cards": "Unknown",
-        "help": "Unknown",
-        "stamp": "Unknown",
-        "photopass": "Unknown",
-        "merch": "Unknown",
-        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort, Disney On Ice",
-        "notes": "Heimlich is the delightful caterpillar in Disney and Pixar's \"A Bug's Life.\" Known for his insatiable appetite and dream of becoming a butterfly, he adds charm and humor with his distinctive German accent and love for food. Despite his small size, Heimlich proves to be brave and resourceful, forming close friendships and playing a vital role in helping the ants stand up to the grasshoppers.",
-        "autographbulk": [
-          "images/Autographs/AutoMissing.png"
-        ]
-      },
-      {
-        "name": "Manny",
-        "picture": "images/8f8fc9da95ec07cd47f1b8f813d11c2c__1_.jpg",
-        "handsigns": "Unknown",
-        "cards": "Unknown",
-        "help": "Unknown",
-        "stamp": "Unknown",
-        "photopass": "Unknown",
-        "merch": "Unknown",
-        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort, Disney On Ice",
-        "notes": "Manny is a character in Disney and Pixar's \"A Bug's Life.\" He is a compassionate and introspective praying mantis who performs in P.T. Flea's circus troupe. Despite his imposing appearance, Manny is gentle and kind-hearted, often serving as a voice of reason and wisdom among the circus insects. He forms a close bond with Gypsy, the butterfly performer, sharing her desire for freedom and a life beyond the confines of the circus. Manny's quiet strength and empathy make him a beloved character in the film, embodying the themes of friendship, courage, and the pursuit of one's dreams.",
-        "autographbulk": [
-          "images/Autographs/AutoMissing.png"
-        ]
-      },
-      {
         "name": "Princess Atta",
+        "colour": "Purple",
         "picture": "images/06d77d2a65c7ea877bad3449c8369f25.jpg",
         "signature": "images/Autographs/Atta.png",
         "handsigns": "Yes",
@@ -165,7 +99,52 @@
         ]
       },
       {
+        "name": "Francis",
+        "colour": "Red",
+        "picture": "images/Db28c97cd4a6dc2647defb63a5546a49.jpg",
+        "signature": "images/Autographs/Francis.png",
+        "handsigns": "Yes",
+        "cards": "Unknown",
+        "help": "No",
+        "stamp": "Unknown",
+        "photopass": "Unknown",
+        "merch": "Unknown",
+        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+        "notes": "Francis is the flamboyant ladybug in Disney and Pixar's \"A Bug's Life.\" Despite his small stature, he boasts a big personality, known for his dramatic flair and comedic storytelling. Francis proves to be a loyal friend to Flik and the ant colony, showcasing bravery and resourcefulness when facing threats from the grasshoppers. With his larger-than-life persona and unwavering loyalty, Francis adds humor and heart to the film."
+      },
+      {
+        "name": "Gypsy",
+        "colour": "Purple",
+        "picture": "images/Df1013e0f99cf37c03df5299f1191f24__1_.jpg",
+        "signature": "images/Autographs/Gypsy.png",
+        "handsigns": "Yes",
+        "cards": "Unknown",
+        "help": "Unknown",
+        "stamp": "Unknown",
+        "photopass": "Unknown",
+        "merch": "Unknown",
+        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort, Disney On Ice",
+        "notes": "Gypsy is a character in Disney and Pixar's \"A Bug's Life.\" She is a beautiful and free-spirited butterfly who performs in the circus troupe led by P.T. Flea. Despite her delicate appearance, Gypsy possesses inner strength and resilience. She forms a close bond with fellow circus performer Manny, the praying mantis, and shares his dream of breaking free from the constraints of circus life. Gypsy's graceful and enchanting presence adds depth to the story, symbolizing the pursuit of freedom and self-expression."
+      },
+      {
+        "name": "Manny",
+        "colour": "Green",
+        "picture": "images/8f8fc9da95ec07cd47f1b8f813d11c2c__1_.jpg",
+        "handsigns": "Unknown",
+        "cards": "Unknown",
+        "help": "Unknown",
+        "stamp": "Unknown",
+        "photopass": "Unknown",
+        "merch": "Unknown",
+        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort, Disney On Ice",
+        "notes": "Manny is a character in Disney and Pixar's \"A Bug's Life.\" He is a compassionate and introspective praying mantis who performs in P.T. Flea's circus troupe. Despite his imposing appearance, Manny is gentle and kind-hearted, often serving as a voice of reason and wisdom among the circus insects. He forms a close bond with Gypsy, the butterfly performer, sharing her desire for freedom and a life beyond the confines of the circus. Manny's quiet strength and empathy make him a beloved character in the film, embodying the themes of friendship, courage, and the pursuit of one's dreams.",
+        "autographbulk": [
+          "images/Autographs/AutoMissing.png"
+        ]
+      },
+      {
         "name": "Slim",
+        "colour": "Gold",
         "picture": "images/4768020878_5ec7a12bbd_z__1_.jpg",
         "handsigns": "Unknown",
         "cards": "Unknown",
@@ -180,7 +159,24 @@
         ]
       },
       {
+        "name": "Heimlich",
+        "colour": "Green",
+        "picture": "images/3960853254_56563967ea_b__1_.jpg",
+        "handsigns": "Unknown",
+        "cards": "Unknown",
+        "help": "Unknown",
+        "stamp": "Unknown",
+        "photopass": "Unknown",
+        "merch": "Unknown",
+        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort, Disney On Ice",
+        "notes": "Heimlich is the delightful caterpillar in Disney and Pixar's \"A Bug's Life.\" Known for his insatiable appetite and dream of becoming a butterfly, he adds charm and humor with his distinctive German accent and love for food. Despite his small size, Heimlich proves to be brave and resourceful, forming close friendships and playing a vital role in helping the ants stand up to the grasshoppers.",
+        "autographbulk": [
+          "images/Autographs/AutoMissing.png"
+        ]
+      },
+      {
         "name": "Tuck and Roll",
+        "colour": "Blue",
         "picture": "images/EONJIsBX0AAoqyd__1_.jpg",
         "handsigns": "Unknown",
         "cards": "Unknown",
@@ -190,6 +186,22 @@
         "merch": "Unknown",
         "places": "Disneyland Resort, Disneyland Paris, Tokyo Disney Resort, Disney On Ice",
         "notes": "Tuck and Roll are the Hungarian-accented duo of pill bugs in Disney and Pixar's \"A Bug's Life.\" These inseparable brothers, with Tuck being the larger and more boisterous one while Roll is smaller and more timid, bring a whirlwind of energy and mischief wherever they go. As part of P.T. Flea's circus troupe, their comedic antics and playful banter provide much-needed comic relief amidst the challenges faced by the ant colony. Despite their propensity for chaos, Tuck and Rolls loyalty and good intentions shine through, making them endearing and beloved characters in the bug's world.",
+        "autographbulk": [
+          "images/Autographs/AutoMissing.png"
+        ]
+      },
+      {
+        "name": "Ants",
+        "colour": "Teal",
+        "picture": "images/4952762307_c6593367a4_b__1_.jpg",
+        "handsigns": "Unknown",
+        "cards": "Unknown",
+        "help": "Unknown",
+        "stamp": "Unknown",
+        "photopass": "Unknown",
+        "merch": "Unknown",
+        "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort",
+        "notes": "In \"A Bug's Life,\" the ants are led by Princess Atta and the Queen. They work diligently to gather food for the oppressive grasshoppers. When Flik, a young ant, inadvertently disrupts their offering, he recruits a group of misfit circus bugs to help defend the colony. Throughout the film, the ants display resilience and unity, ultimately triumphing through teamwork and ingenuity.",
         "autographbulk": [
           "images/Autographs/AutoMissing.png"
         ]
