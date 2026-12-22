@@ -1023,6 +1023,9 @@
   },
   {
     "name": "Beauty and the Beast",
+    "banner": "images/beauty-and-the-beast-live-on-stage-06.jpg",
+    "logo": "images/Logos/8hdu5ExeAYjFtiRWgLfGJxnNxJ7.png",
+    "colour": "Gold",
     "characters": [
       {
         "name": "Belle",
@@ -1222,6 +1225,9 @@
   },
   {
     "name": "Bedknobs and Broomsticks",
+    "banner": "images/images (21).jpg",
+    "logo": "images/Logos/boioi9MoWztI6gSa9C1f1ls2ydW.png",
+    "colour": "Purple",
     "characters": [
       {
         "name": "King Leonidas",
@@ -1243,6 +1249,9 @@
   },
   {
     "name": "Big Hero 6",
+    "banner": "images/tumblr_o08rxaOvnE1qz4h4ro1_1280.jpg",
+    "logo": "images/Logos/wHAK0YiB0ONES9t6Byu8vT9bsNM.png",
+    "colour": "Red",
     "characters": [
       {
         "name": "Baymax",
@@ -1374,6 +1383,9 @@
   },
   {
     "name": "Bluey",
+    "banner": "images/097b03e193c9c8e4099bf32c730f197c.webp",
+    "logo": "images/Logos/uFYNVaPt6dz1PH6tZ4vfdyOnKS.png",
+    "colour": "Teal",
     "characters": [
       {
         "name": "Bingo",
@@ -1409,6 +1421,9 @@
   },
   {
     "name": "Bolt",
+    "banner": "images/3221997718_57be0f6380_b.jpg",
+    "logo": "images/Logos/8AD6EQjYypxpq5snvTNofuxIfoF.png",
+    "colour": "Orange",
     "characters": [
       {
         "name": "Bolt",
@@ -1459,6 +1474,9 @@
   },
   {
     "name": "Bonkers",
+    "banner": "images/67c3bd9c51f7337afa3dd88c96a44e14_29.webp",
+    "logo": "images/Logos/5uSzaiJOF60Evi7WMudVub7SJqI.png",
+    "colour": "Blue",
     "characters": [
       {
         "name": "Bonkers",
@@ -1477,6 +1495,9 @@
   },
   {
     "name": "Brave",
+    "banner": "images/maxresdefault (17).jpg",
+    "logo": "images/Logos/jVmdUsKemhHi0W0YD4FNLrCg0Hh.png",
+    "colour": "Teal",
     "characters": [
       {
         "name": "Merida",
