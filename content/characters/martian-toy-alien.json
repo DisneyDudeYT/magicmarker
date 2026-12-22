@@ -1,32 +1,34 @@
 {
- "name": "Martian (Toy Alien)",
- "handsigns": "Unknown",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Yes",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line, Disney On Ice",
- "notes": "The Martian, also known as the Toy Alien in the Toy Story franchise, is a small, green, three-eyed alien toy that is part of the claw machine group in Toy Story (1995). These aliens are known for their enthusiastic, innocent nature and are constantly in awe of the \"Claw,\" which they believe to be a powerful, divine being. Their catchphrase, \"The Claw is our master,\" is a signature line, often said in unison by the group. They are friendly and kind-hearted, and despite their small stature, they display a lot of loyalty and courage when it matters most. Over time, the Toy Aliens become part of Woody and Buzz's group and even take on a more prominent role in later Toy Story films, continuing to show their devotion to their friends.",
- "otherbulk": [
-  "images/23d6878375824f388159d1b878fedb52.jpg",
-  "images/S-l1600__54_.webp",
-  "images/Mug-Warmer-Toy-Story-Large-1024x492.webp",
-  "images/616601333_18373655365088274_6644569705491574935_n.jpg"
- ],
- "autographs": [
-  {
-   "picture": "images/Autographs/Alien_VarPIC.png",
-   "caption": "PICTURE VARIANT"
-  }
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Alien.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Toy Story"
- ]
+  "name": "Martian (Toy Alien)",
+  "films": [
+    "Toy Story"
+  ],
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Alien.png"
+    },
+    {
+      "picture": "images/Autographs/Alien_VarPIC.png"
+    }
+  ],
+  "handsigns": "Unknown",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Yes",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line, Disney On Ice",
+  "notes": "The Martian, also known as the Toy Alien in the Toy Story franchise, is a small, green, three-eyed alien toy that is part of the claw machine group in Toy Story (1995). These aliens are known for their enthusiastic, innocent nature and are constantly in awe of the \"Claw,\" which they believe to be a powerful, divine being. Their catchphrase, \"The Claw is our master,\" is a signature line, often said in unison by the group. They are friendly and kind-hearted, and despite their small stature, they display a lot of loyalty and courage when it matters most. Over time, the Toy Aliens become part of Woody and Buzz's group and even take on a more prominent role in later Toy Story films, continuing to show their devotion to their friends.",
+  "autographs": [
+    {
+      "picture": "images/Autographs/Alien_VarPIC.png",
+      "caption": "PICTURE VARIANT"
+    }
+  ],
+  "otherbulk": [
+    "images/23d6878375824f388159d1b878fedb52.jpg",
+    "images/S-l1600__54_.webp",
+    "images/Mug-Warmer-Toy-Story-Large-1024x492.webp",
+    "images/616601333_18373655365088274_6644569705491574935_n.jpg"
+  ]
 }
