@@ -1,20 +1,22 @@
 {
- "name": "Cubbi Gummi",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
- "notes": "Cubbi Gummi is the adventurous and imaginative youngest member of Disney's Adventures of the Gummi Bears. Aspiring to be a brave knight, he often dreams of heroic exploits and daring rescues. Cubbi's boundless energy and curiosity frequently lead him into mischief, but his courage and quick thinking also help the Gummis in tricky situations. Though he’s the smallest of the group, his big heart and fearless spirit make him a valuable ally. Cubbi is always ready to defend his friends and explore the unknown, embodying the spirit of youthful optimism.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/CubbiGummi.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Adventures of the Gummi Bears"
- ]
+  "name": "Cubbi Gummi",
+  "films": [
+    "Adventures of the Gummi Bears"
+  ],
+  "colour": "Pink",
+  "picture": "images/wqrcp8y1fuuh1 (1).jpg",
+  "picturecredit": "Unknown",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/CubbiGummi.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+  "notes": "Cubbi Gummi is the adventurous and imaginative youngest member of Disney's Adventures of the Gummi Bears. Aspiring to be a brave knight, he often dreams of heroic exploits and daring rescues. Cubbi's boundless energy and curiosity frequently lead him into mischief, but his courage and quick thinking also help the Gummis in tricky situations. Though he’s the smallest of the group, his big heart and fearless spirit make him a valuable ally. Cubbi is always ready to defend his friends and explore the unknown, embodying the spirit of youthful optimism."
 }
