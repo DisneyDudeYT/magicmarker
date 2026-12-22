@@ -1,6 +1,7 @@
 {
- "name": "Big Hero 6",
- "banner": "images/tumblr_o08rxaOvnE1qz4h4ro1_1280.jpg",
- "logo": "images/Logos/wHAK0YiB0ONES9t6Byu8vT9bsNM.png",
- "colour": "Red"
+  "name": "Big Hero 6",
+  "description": "\"Big Hero 6\" is a heart-warming Disney animated film set in the futuristic city of San Fransokyo. Released in 2014, it follows the story of a young robotics prodigy named Hiro Hamada who forms a superhero team with his inflatable healthcare companion, Baymax, and a group of friends to combat a mysterious villain. Filled with action, humor, and emotion, \"Big Hero 6\" explores themes of friendship, resilience, and the power of technology for good. With its lovable characters, stunning animation, and thrilling storyline, it's a beloved film that appeals to audiences of all ages.",
+  "banner": "images/tumblr_o08rxaOvnE1qz4h4ro1_1280.jpg",
+  "logo": "images/Logos/wHAK0YiB0ONES9t6Byu8vT9bsNM.png",
+  "colour": "Red"
 }
