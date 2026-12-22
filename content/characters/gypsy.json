@@ -1,21 +1,23 @@
 {
- "name": "Gypsy",
- "colour": "Purple",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort, Disney On Ice",
- "notes": "Gypsy is a character in Disney and Pixar's \"A Bug's Life.\" She is a beautiful and free-spirited butterfly who performs in the circus troupe led by P.T. Flea. Despite her delicate appearance, Gypsy possesses inner strength and resilience. She forms a close bond with fellow circus performer Manny, the praying mantis, and shares his dream of breaking free from the constraints of circus life. Gypsy's graceful and enchanting presence adds depth to the story, symbolizing the pursuit of freedom and self-expression.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Gypsy.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "A Bug's Life"
- ]
+  "name": "Gypsy",
+  "films": [
+    "A Bug's Life"
+  ],
+  "colour": "Purple",
+  "picture": "images/img_0182.jpg",
+  "picturecredit": "BlogMickey",
+  "picturecreditlink": "https://blogmickey.com/2022/04/gypsy-moth-character-meet-and-greet-debuts-for-earth-week-at-disneys-animal-kingdom/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Gypsy.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Tokyo Disney Resort, Disney On Ice",
+  "notes": "Gypsy is a character in Disney and Pixar's \"A Bug's Life.\" She is a beautiful and free-spirited butterfly who performs in the circus troupe led by P.T. Flea. Despite her delicate appearance, Gypsy possesses inner strength and resilience. She forms a close bond with fellow circus performer Manny, the praying mantis, and shares his dream of breaking free from the constraints of circus life. Gypsy's graceful and enchanting presence adds depth to the story, symbolizing the pursuit of freedom and self-expression."
 }
