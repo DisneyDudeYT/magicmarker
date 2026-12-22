@@ -1,27 +1,29 @@
 {
- "name": "Princess Atta",
- "colour": "Purple",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
- "notes": "Princess Atta, from Disney and Pixar's \"A Bug's Life,\" is the responsible eldest daughter of the ant queen. Initially grappling with self-doubt, she grows into a confident leader, guided by her mother's wisdom and her own courage. Despite facing challenges from tyrannical grasshoppers, Princess Atta's determination to protect her colony and embrace her leadership role inspires those around her, making her a beloved character in the film.",
- "autographbulk": [
-  "images/Autographs/Atta_Var1.png",
-  "images/Autographs/Atta_Var3.png",
-  "images/Autographs/Atta_Var4.png",
-  "images/Autographs/Atta_Var2.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Atta.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "A Bug's Life"
- ]
+  "name": "Princess Atta",
+  "films": [
+    "A Bug's Life"
+  ],
+  "colour": "Purple",
+  "picture": "images/06d77d2a65c7ea877bad3449c8369f25.jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Atta.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+  "notes": "Princess Atta, from Disney and Pixar's \"A Bug's Life,\" is the responsible eldest daughter of the ant queen. Initially grappling with self-doubt, she grows into a confident leader, guided by her mother's wisdom and her own courage. Despite facing challenges from tyrannical grasshoppers, Princess Atta's determination to protect her colony and embrace her leadership role inspires those around her, making her a beloved character in the film.",
+  "autographbulk": [
+    "images/Autographs/Atta_Var1.png",
+    "images/Autographs/Atta_Var3.png",
+    "images/Autographs/Atta_Var4.png",
+    "images/Autographs/Atta_Var2.png"
+  ]
 }
