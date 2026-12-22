@@ -1,6 +1,5 @@
 {
  "name": "The Beast",
- "picture": "images/33171497006_3607cc4496_b__1_.jpg",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "Yes",
@@ -33,7 +32,6 @@
  "versions": [
   {
    "name": "Prince Adam",
-   "picture": "images/107faa9bad52a26735ff9134bdf6e2b3.jpg",
    "handsigns": "Yes",
    "cards": "Yes",
    "help": "Unknown",

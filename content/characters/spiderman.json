@@ -1,6 +1,5 @@
 {
  "name": "Spiderman",
- "picture": "images/20210518A_RH_040__1_.webp",
  "handsigns": "Yes",
  "cards": "Unknown",
  "help": "No",
@@ -24,7 +23,6 @@
  "versions": [
   {
    "name": "Spidey",
-   "picture": "images/529675895_18520721629039013_5977294957485993906_n.jpg",
    "handsigns": "Unknown",
    "cards": "Unknown",
    "help": "Unknown",

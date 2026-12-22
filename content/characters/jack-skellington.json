@@ -1,6 +1,5 @@
 {
  "name": "Jack Skellington",
- "picture": "images/6214695632_68e90d71dc_b__1_.jpg",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "No",
@@ -40,7 +39,6 @@
  "versions": [
   {
    "name": "Sandy Claws",
-   "picture": "images/IMG_8366-e1731943647667-623x1024.jpeg",
    "handsigns": "Unknown",
    "cards": "Unknown",
    "help": "Unknown",

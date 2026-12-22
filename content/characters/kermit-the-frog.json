@@ -1,6 +1,5 @@
 {
  "name": "Kermit The Frog",
- "picture": "images/On_location_010__1_.jpg",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "Unknown",
@@ -39,7 +38,6 @@
  "versions": [
   {
    "name": "Kermit The Frog (Puppet)",
-   "picture": "images/Disneys-Honorary-Voluntears-Cavalcade_Full_9585.jpg",
    "handsigns": "No",
    "cards": "Unknown",
    "help": "Unknown",

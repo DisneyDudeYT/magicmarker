@@ -1,6 +1,5 @@
 {
  "name": "Ariel",
- "picture": "images/Fa1w2rgXEAA69Pg__1_.jpg",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "No",
@@ -69,7 +68,6 @@
  "versions": [
   {
    "name": "Ariel (Live Action)",
-   "picture": "images/Live-action-ariel-is-in-the-parks-v0-w8t0xjvzn92b1.webp",
    "handsigns": "Yes",
    "cards": "Unknown",
    "help": "Unknown",
@@ -86,7 +84,6 @@
   },
   {
    "name": "Ariel (Disney Junior)",
-   "picture": "images/39542571adf80dc9be14ca5b4b855076.jpg",
    "handsigns": "Unknown",
    "cards": "Unknown",
    "help": "Unknown",

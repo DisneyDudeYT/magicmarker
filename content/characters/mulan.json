@@ -1,6 +1,5 @@
 {
  "name": "Mulan",
- "picture": "images/Mulan-magic-kingdom-5__1_.jpg",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "No",
@@ -36,7 +35,6 @@
  "versions": [
   {
    "name": "Ping",
-   "picture": "images/D1HY2PGVYAIGVOP.jpg",
    "handsigns": "Unknown",
    "cards": "Unknown",
    "help": "Unknown",

@@ -1,6 +1,5 @@
 {
  "name": "Miss Piggy",
- "picture": "images/Mepiggy__1__-_Copy.jpg",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "Unknown",
@@ -36,7 +35,6 @@
  "versions": [
   {
    "name": "Miss Piggy (Puppet)",
-   "picture": "images/Disneys-Honorary-Voluntears-Cavalcade_Full_9577.jpg",
    "handsigns": "No",
    "cards": "Unknown",
    "help": "Unknown",

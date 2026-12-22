@@ -1,6 +1,5 @@
 {
  "name": "Aladdin",
- "picture": "images/F59d460bdf5af6b3f4d11830ad0dddbb__1_.jpg",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "No",
@@ -36,7 +35,6 @@
  "versions": [
   {
    "name": "Prince Ali",
-   "picture": "images/C511317b1683edf103440bf049b6a81c.jpg",
    "handsigns": "Yes",
    "cards": "Unknown",
    "help": "Unknown",

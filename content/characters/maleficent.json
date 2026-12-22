@@ -1,6 +1,5 @@
 {
  "name": "Maleficent",
- "picture": "images/Img_1523__1_.jpg",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "No",
@@ -32,7 +31,6 @@
  "versions": [
   {
    "name": "Maleficent (Live Action)",
-   "picture": "images/Disney-Parks-Rock-Your-Disney-Side-Maleficent-Meet-Greet-Magic-Kingdom-05-24-14-017__1_.jpg",
    "handsigns": "Unknown",
    "cards": "Unknown",
    "help": "Unknown",

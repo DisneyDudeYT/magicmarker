@@ -1,7 +1,6 @@
 {
  "name": "Cruella De Vil",
  "colour": "Red",
- "picture": "images/5506058277_28e5fd6a74_z.jpg",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "No",
@@ -29,7 +28,6 @@
  "versions": [
   {
    "name": "Cruella",
-   "picture": "images/FEGh3_GWUAUPRQ5.jpg",
    "handsigns": "Unknown",
    "cards": "Unknown",
    "help": "Unknown",

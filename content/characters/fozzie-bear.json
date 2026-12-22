@@ -1,6 +1,5 @@
 {
  "name": "Fozzie Bear",
- "picture": "images/Here-come-the-muppets_-_Copy.png",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "Unknown",
@@ -30,7 +29,6 @@
  "versions": [
   {
    "name": "Fozzie Bear (Puppet)",
-   "picture": "images/36438914135_c77b93b7cb_b.jpg",
    "handsigns": "No",
    "cards": "Unknown",
    "help": "Unknown",

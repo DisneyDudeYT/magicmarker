@@ -1,6 +1,5 @@
 {
  "name": "Mad Hatter",
- "picture": "images/55355a89f8df62471a7a3ab75a6408e8__1_.jpg",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "No",
@@ -32,7 +31,6 @@
  "versions": [
   {
    "name": "Mad Hatter (Live Action)",
-   "picture": "images/Bnnwdcvg9mn71.jpg",
    "handsigns": "Unknown",
    "cards": "Unknown",
    "help": "Unknown",

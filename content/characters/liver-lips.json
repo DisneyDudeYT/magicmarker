@@ -1,6 +1,5 @@
 {
  "name": "Liver Lips",
- "picture": "images/EO1XG35WsAIDI1s__1_.jpg",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "Unknown",
@@ -31,7 +30,6 @@
  "versions": [
   {
    "name": "Romeo McGrowl",
-   "picture": "images/Bear3.jpg",
    "handsigns": "Yes",
    "cards": "Unknown",
    "help": "Unknown",

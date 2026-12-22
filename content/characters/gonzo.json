@@ -1,6 +1,5 @@
 {
  "name": "Gonzo",
- "picture": "images/Here-come-the-muppets2_-_Copy.png",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "Unknown",
@@ -30,7 +29,6 @@
  "versions": [
   {
    "name": "Gonzo (Puppet)",
-   "picture": "images/7_Muppets.jpg",
    "handsigns": "No",
    "cards": "Unknown",
    "help": "Unknown",

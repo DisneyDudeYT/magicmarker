@@ -1,6 +1,5 @@
 {
  "name": "Kuzco",
- "picture": "images/GeyFBD0XAAAzVRj__1_.jpg",
  "handsigns": "Yes",
  "cards": "Yes",
  "help": "Unknown",
@@ -21,7 +20,6 @@
  "versions": [
   {
    "name": "Llama Kuzco",
-   "picture": "images/GXZVBs-WQAAHK8H__1_.jpg",
    "handsigns": "Unknown",
    "cards": "Unknown",
    "help": "Unknown",
