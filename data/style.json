@@ -13,6 +13,7 @@
   "logo": "images/MagicMarkerLogo_NEW.png",
   "favicon": "images/MMIcon_NEW.png",
   "sidebarcolour": "#e3e3e3",
+  "sidebartext": "#000000",
   "sidebarposition": "Top",
   "sidebarwidth": "Normal",
   "herocolour1": "#c9deff",
