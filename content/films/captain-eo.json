@@ -1,6 +1,7 @@
 {
- "name": "Captain EO",
- "banner": "images/Capteoc.jpg",
- "logo": "images/Logos/p5kPRM1x6Xt2irBIdzwU14qNzLh.png",
- "colour": "Purple"
+  "name": "Captain EO",
+  "description": "Captain EO is a 3D science fiction short film created by Disney and starring Michael Jackson. Originally shown at Disney theme parks starting in 1986, the film follows Captain EO and his ragtag crew on a mission to deliver a gift to a dark and oppressive planet ruled by the Supreme Leader. With music, dance, and special effects, EO uses the power of creativity and love to transform the world. Directed by Francis Ford Coppola and produced by George Lucas, Captain EO became a cult favorite for its futuristic style, catchy songs, and groundbreaking theme park presentation.",
+  "banner": "images/Capteoc.jpg",
+  "logo": "images/Logos/p5kPRM1x6Xt2irBIdzwU14qNzLh.png",
+  "colour": "Purple"
 }
