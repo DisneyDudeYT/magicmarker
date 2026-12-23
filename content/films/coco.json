@@ -1,6 +1,7 @@
 {
- "name": "CoCo",
- "banner": "images/Rencontre avec Miguel.jpg",
- "logo": "images/Logos/pLlaM6lXpKbwVCUdsqJ7axwb5UF.png",
- "colour": "Orange"
+  "name": "CoCo",
+  "description": "\"Cinderella\" is a timeless Disney animated film released in 1950, based on the classic fairy tale of the same name. It tells the story of a kind-hearted young woman named Cinderella who, after being mistreated by her wicked stepmother and stepsisters, receives help from her Fairy Godmother to attend the royal ball. There, she captures the heart of the prince with her grace and charm, but must leave before the stroke of midnight when the magic wears off. With its enchanting storyline, memorable characters, and iconic songs like \"A Dream is a Wish Your Heart Makes,\" \"Cinderella\" remains a beloved classic that continues to inspire audiences of all ages.",
+  "banner": "images/Rencontre avec Miguel.jpg",
+  "logo": "images/Logos/pLlaM6lXpKbwVCUdsqJ7axwb5UF.png",
+  "colour": "Orange"
 }
