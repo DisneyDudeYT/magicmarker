@@ -1,24 +1,27 @@
 {
- "name": "March Hare",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
- "notes": "The March Hare is a quirky character in \"Alice in Wonderland\". Known for his eccentric behavior, he often joins the Mad Hatter at their perpetual tea party. In the story, the March Hare engages Alice in peculiar riddles and wordplay, adding to Wonderland's whimsical atmosphere. Despite his frenzied energy, he's a friendly character who contributes to Alice's surreal journey.",
- "autographbulk": [
-  "images/Autographs/MarchHare_Var1.png",
-  "images/Autographs/MarchHare_Var2.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/MarchHare.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Alice In Wonderland"
- ]
+  "name": "March Hare",
+  "films": [
+    "Alice In Wonderland"
+  ],
+  "colour": "Orange",
+  "picture": "images/9135624880_0324394f9e_o.jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/MarchHare.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+  "notes": "The March Hare is a quirky character in \"Alice in Wonderland\". Known for his eccentric behavior, he often joins the Mad Hatter at their perpetual tea party. In the story, the March Hare engages Alice in peculiar riddles and wordplay, adding to Wonderland's whimsical atmosphere. Despite his frenzied energy, he's a friendly character who contributes to Alice's surreal journey.",
+  "autographbulk": [
+    "images/Autographs/MarchHare_Var1.png",
+    "images/Autographs/MarchHare_Var2.png"
+  ]
 }
