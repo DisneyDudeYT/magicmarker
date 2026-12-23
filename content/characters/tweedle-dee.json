@@ -1,28 +1,31 @@
 {
- "name": "Tweedle-Dee",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
- "notes": "Tweedle Dee is one half of the comical duo Tweedle Dee and Tweedle Dum in \"Alice in Wonderland\". They are identical twins who love reciting poems and engaging in nonsensical conversations. In the story, they meet Alice during her journey and entertain her with their peculiar rhymes and antics. Despite their simple-minded appearance, they offer Alice philosophical insights hidden within their nonsensical ramblings. Tweedle Dee adds to the whimsical atmosphere of Wonderland, providing comic relief and showcasing the absurdity of the world.",
- "autographbulk": [
-  "images/Autographs/TweedleDee_Var1.png"
- ],
- "otherbulk": [
-  "images/1_949b69fa0282ef8b7471826257a52c7d__3_.jpg",
-  "images/S-l1200__5_.webp",
-  "images/CWixlUHWUAIsg7p.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/TweedleDee.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Alice In Wonderland"
- ]
+  "name": "Tweedle-Dee",
+  "films": [
+    "Alice In Wonderland"
+  ],
+  "colour": "Red",
+  "picture": "images/16129334981_7c6ff88643_b__1_.jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/TweedleDee.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+  "notes": "Tweedle Dee is one half of the comical duo Tweedle Dee and Tweedle Dum in \"Alice in Wonderland\". They are identical twins who love reciting poems and engaging in nonsensical conversations. In the story, they meet Alice during her journey and entertain her with their peculiar rhymes and antics. Despite their simple-minded appearance, they offer Alice philosophical insights hidden within their nonsensical ramblings. Tweedle Dee adds to the whimsical atmosphere of Wonderland, providing comic relief and showcasing the absurdity of the world.",
+  "autographbulk": [
+    "images/Autographs/TweedleDee_Var1.png"
+  ],
+  "otherbulk": [
+    "images/1_949b69fa0282ef8b7471826257a52c7d__3_.jpg",
+    "images/S-l1200__5_.webp",
+    "images/CWixlUHWUAIsg7p.png"
+  ]
 }
