@@ -1,60 +1,63 @@
 {
- "name": "Cinderella",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Yes",
- "merch": "Yes",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
- "notes": "Cinderella is the protagonist of Disney's film of the same name, a kind young woman dreaming of a better life despite her cruel stepfamily. With the help of her Fairy Godmother, she attends a royal ball where she captures Prince Charming's heart. Cinderella's story embodies themes of hope, perseverance, and the power of love, inspiring audiences with its message of triumph over adversity.",
- "autographbulk": [
-  "images/Autographs/Cinderella_Var1.png",
-  "images/Autographs/Cinderella_Var2.png",
-  "images/Autographs/Cinderella_Var3.png"
- ],
- "otherbulk": [
-  "images/IMG_5415-400x600.jpg",
-  "images/S-l1200__5_.webp",
-  "images/S-l1200__4_.webp",
-  "images/E0bc9e6376f0fd45b723276cb2653636.jpg",
-  "images/2090d8c8ef6f5b5e43c97702c8826eb7.jpg",
-  "images/64180a93c35fe1d30c7097608f3a3d49.jpg",
-  "images/B81b315487ebfd76c4ca2124618f014f.jpg",
-  "images/4201289977_d418f53efa_c.jpg",
-  "images/Wdw-2023-mk-magic-kingdom-cinderellas-royal-table-character-meal-restaurant-autograph-postcard.jpg",
-  "images/2021-wdw-disney-world-magic-kingdom-cinderellas-royal-table-breakfast-autograph-card-698x600.jpg",
-  "images/1900-Park-Fare-Autograph-Card.jpg",
-  "images/7_Cinderella.jpg",
-  "images/Fb1fde18305148192d1c459303283802.jpg",
-  "images/Screenshot_2024-04-29_142310.png",
-  "images/61uqiYLTIKL._AC_UF894_1000_QL80_.jpg",
-  "images/7509055880123-2.jpg",
-  "images/465068830165-2.jpg",
-  "images/476285485366-1.jpg",
-  "images/59735_big.jpg",
-  "images/517177177_24017330857930071_4604402576308341550_n.jpg",
-  "images/57017_big.jpg",
-  "images/New_Project.jpg",
-  "images/Dhs-disney-animation-cinderella-1024x768.jpg",
-  "images/813959185_18634463539010063_6959478995874621840_n.jpg",
-  "images/Wdw-pressed-penny-book-0659.jpg",
-  "images/CWixlUHWUAIsg7p.png",
-  "images/HKTyZO-b0AAEukG.jpg"
- ],
- "autographs": [
-  {
-   "picture": "images/Autographs/Cinderella_VarFRENCH.png",
-   "caption": "Cinderella's FRENCH AUTOGRAPH"
-  }
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Cinderella.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Cinderella"
- ]
+  "name": "Cinderella",
+  "films": [
+    "Cinderella"
+  ],
+  "customcolour": "#789db3",
+  "picture": "images/649223474_18575851102022215_8981309226867011839_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DVoVzX1jcmI/?img_index=1",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Cinderella.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Yes",
+  "merch": "Yes",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+  "notes": "Cinderella is the protagonist of Disney's film of the same name, a kind young woman dreaming of a better life despite her cruel stepfamily. With the help of her Fairy Godmother, she attends a royal ball where she captures Prince Charming's heart. Cinderella's story embodies themes of hope, perseverance, and the power of love, inspiring audiences with its message of triumph over adversity.",
+  "autographs": [
+    {
+      "picture": "images/Autographs/Cinderella_VarFRENCH.png",
+      "caption": "Cinderella's FRENCH AUTOGRAPH"
+    }
+  ],
+  "autographbulk": [
+    "images/Autographs/Cinderella_Var1.png",
+    "images/Autographs/Cinderella_Var2.png",
+    "images/Autographs/Cinderella_Var3.png"
+  ],
+  "otherbulk": [
+    "images/IMG_5415-400x600.jpg",
+    "images/S-l1200__5_.webp",
+    "images/S-l1200__4_.webp",
+    "images/E0bc9e6376f0fd45b723276cb2653636.jpg",
+    "images/2090d8c8ef6f5b5e43c97702c8826eb7.jpg",
+    "images/64180a93c35fe1d30c7097608f3a3d49.jpg",
+    "images/B81b315487ebfd76c4ca2124618f014f.jpg",
+    "images/4201289977_d418f53efa_c.jpg",
+    "images/Wdw-2023-mk-magic-kingdom-cinderellas-royal-table-character-meal-restaurant-autograph-postcard.jpg",
+    "images/2021-wdw-disney-world-magic-kingdom-cinderellas-royal-table-breakfast-autograph-card-698x600.jpg",
+    "images/1900-Park-Fare-Autograph-Card.jpg",
+    "images/7_Cinderella.jpg",
+    "images/Fb1fde18305148192d1c459303283802.jpg",
+    "images/Screenshot_2024-04-29_142310.png",
+    "images/61uqiYLTIKL._AC_UF894_1000_QL80_.jpg",
+    "images/7509055880123-2.jpg",
+    "images/465068830165-2.jpg",
+    "images/476285485366-1.jpg",
+    "images/59735_big.jpg",
+    "images/517177177_24017330857930071_4604402576308341550_n.jpg",
+    "images/57017_big.jpg",
+    "images/New_Project.jpg",
+    "images/Dhs-disney-animation-cinderella-1024x768.jpg",
+    "images/813959185_18634463539010063_6959478995874621840_n.jpg",
+    "images/Wdw-pressed-penny-book-0659.jpg",
+    "images/CWixlUHWUAIsg7p.png",
+    "images/HKTyZO-b0AAEukG.jpg"
+  ]
 }
