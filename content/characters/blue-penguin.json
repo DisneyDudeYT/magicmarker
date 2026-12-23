@@ -1,5 +1,8 @@
 {
   "name": "Blue Penguin",
+  "films": [
+    "Club Penguin"
+  ],
   "mainautographs": [
     {
       "picture": "images/Autographs/BluePenguin.png"
