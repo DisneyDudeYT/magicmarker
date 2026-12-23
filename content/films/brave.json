@@ -1,6 +1,7 @@
 {
- "name": "Brave",
- "banner": "images/maxresdefault (17).jpg",
- "logo": "images/Logos/jVmdUsKemhHi0W0YD4FNLrCg0Hh.png",
- "colour": "Teal"
+  "name": "Brave",
+  "description": "\"Brave\" is a captivating Disney/Pixar animated film set in the rugged landscapes of medieval Scotland. Released in 2012, it tells the story of Merida, a skilled archer and adventurous princess who defies tradition by refusing to follow the path set for her by her mother, Queen Elinor. When a reckless decision leads to unintended consequences, Merida must embark on a journey to mend her fractured family relationships and reclaim her destiny. Filled with stunning animation, humor, and heartfelt moments, \"Brave\" celebrates themes of bravery, independence, and the bonds between mothers and daughters. With its spirited heroine and rich Celtic mythology, it's a film that resonates with audiences of all ages.",
+  "banner": "images/maxresdefault (17).jpg",
+  "logo": "images/Logos/jVmdUsKemhHi0W0YD4FNLrCg0Hh.png",
+  "colour": "Teal"
 }
