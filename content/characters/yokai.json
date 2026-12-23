@@ -1,17 +1,18 @@
 {
- "name": "Yokai",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
- "notes": "Yokai is the main antagonist in Disney's \"Big Hero 6.\" Initially mysterious, he leads a group committing crimes with advanced technology. Throughout the film, his true identity and motives are gradually revealed, leading to a climactic showdown. Yokai's character adds depth and suspense, driving much of the conflict and resolution in the story.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Big Hero 6"
- ]
+  "name": "Yokai",
+  "films": [
+    "Big Hero 6"
+  ],
+  "customcolour": "#4a4a4a",
+  "picture": "images/CXwjkwVWsAA4GNA.jpg",
+  "picturecredit": "wdwmickeyhunter",
+  "picturecreditlink": "https://x.com/wdwmickeyhunter/status/683460364999208962",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+  "notes": "Yokai is the main antagonist in Disney's \"Big Hero 6.\" Initially mysterious, he leads a group committing crimes with advanced technology. Throughout the film, his true identity and motives are gradually revealed, leading to a climactic showdown. Yokai's character adds depth and suspense, driving much of the conflict and resolution in the story."
 }
