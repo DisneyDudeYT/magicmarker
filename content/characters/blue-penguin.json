@@ -3,6 +3,10 @@
   "films": [
     "Club Penguin"
   ],
+  "colour": "Blue",
+  "picture": "images/Today-i-learned-that-there-were-club-penguin-mascot-costumes-v0-dzy2aafgj58b1__1_.jpg",
+  "picturecredit": "r/ClubPenguin",
+  "picturecreditlink": "https://www.reddit.com/r/ClubPenguin/comments/14ikaer/today_i_learned_that_there_were_club_penguin/",
   "mainautographs": [
     {
       "picture": "images/Autographs/BluePenguin.png"
@@ -15,5 +19,9 @@
   "photopass": "Unknown",
   "merch": "Unknown",
   "places": "Walt Disney World",
-  "notes": "In Club Penguin, the Blue Penguin is one of the various species of penguins that players can choose to represent themselves in the game. Blue Penguins are known for their distinctive blue coloration, and players can customize their appearance with different clothing items and accessories. While Blue Penguins don't have specific personalities like some of the game's characters, they are a common sight in the virtual world of Club Penguin, where players can interact, play games, and embark on adventures together."
+  "notes": "In Club Penguin, the Blue Penguin is one of the various species of penguins that players can choose to represent themselves in the game. Blue Penguins are known for their distinctive blue coloration, and players can customize their appearance with different clothing items and accessories. While Blue Penguins don't have specific personalities like some of the game's characters, they are a common sight in the virtual world of Club Penguin, where players can interact, play games, and embark on adventures together.",
+  "cardbulk": [
+    "images/1_3bc89120d3baf8e639714c60357bb297.jpg",
+    "images/Exclusive_Background_photo.webp"
+  ]
 }
