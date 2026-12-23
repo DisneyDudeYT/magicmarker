@@ -1,23 +1,25 @@
 {
- "name": "Barbie",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "Barbie, the iconic Mattel character, is a multifaceted doll introduced in 1959 who has become a cultural phenomenon. Representing ambition and self-expression, Barbie has taken on countless roles over the years, from astronaut to doctor, president to chef, showcasing that girls can aspire to any career. With her signature blonde hair (though available in diverse looks and styles) and an ever-expanding universe of friends, accessories, and vehicles, Barbie has been a symbol of creativity and imagination. Her enduring popularity stems from her ability to evolve with the times while inspiring generations to dream big and explore endless possibilities.",
- "autographbulk": [
-  "images/Autographs/Barbie_Skipper_Ken_Var1.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Barbie.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Barbie"
- ]
+  "name": "Barbie",
+  "films": [
+    "Barbie"
+  ],
+  "colour": "Pink",
+  "picture": "images/0a0af6bcea806eaeff1dadd7250eabf8.jpg",
+  "picturecredit": "Unknown",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Barbie.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "Barbie, the iconic Mattel character, is a multifaceted doll introduced in 1959 who has become a cultural phenomenon. Representing ambition and self-expression, Barbie has taken on countless roles over the years, from astronaut to doctor, president to chef, showcasing that girls can aspire to any career. With her signature blonde hair (though available in diverse looks and styles) and an ever-expanding universe of friends, accessories, and vehicles, Barbie has been a symbol of creativity and imagination. Her enduring popularity stems from her ability to evolve with the times while inspiring generations to dream big and explore endless possibilities.",
+  "autographbulk": [
+    "images/Autographs/Barbie+Skipper+Ken_Var1.png"
+  ]
 }
