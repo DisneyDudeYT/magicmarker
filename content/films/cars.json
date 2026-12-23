@@ -1,6 +1,7 @@
 {
- "name": "Cars",
- "banner": "images/1180w-600h_060817_cars-3-cars-in-disney-parks.jpg",
- "logo": "images/Logos/42wamhnoKqfLBpaXm5gNthHuOLm.png",
- "colour": "Red"
+  "name": "Cars",
+  "description": "Cars is a Disney-Pixar animated film released in 2006. The story follows Lightning McQueen, a hotshot race car whose arrogance leads to an unexpected detour in the small town of Radiator Springs. Stranded and forced to repair the road he damaged, McQueen befriends the quirky residents and learns the value of friendship, humility, and community. Featuring vibrant animation, humor, and heartfelt moments, Cars delivers a high-speed tale about finding what truly matters beyond the finish line.",
+  "banner": "images/1180w-600h_060817_cars-3-cars-in-disney-parks.jpg",
+  "logo": "images/Logos/42wamhnoKqfLBpaXm5gNthHuOLm.png",
+  "colour": "Red"
 }
