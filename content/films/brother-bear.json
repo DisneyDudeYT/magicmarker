@@ -1,6 +1,7 @@
 {
- "name": "Brother Bear",
- "banner": "images/Disneyland-After-Dark-Star-Wars-Nite.webp",
- "logo": "images/Logos/mhVGwD2fRgtmPF5cnxODVZUw2Zi.png",
- "colour": "Orange"
+  "name": "Brother Bear",
+  "description": "\"Brother Bear\" is a heart-warming Disney animated film set in the majestic wilderness of North America. Released in 2003, it follows the story of Kenai, a young Inuit boy who is magically transformed into a bear after seeking revenge on a bear that killed his brother. As a bear, Kenai embarks on a journey of self-discovery with the help of Koda, a spirited bear cub, and learns important lessons about empathy, forgiveness, and the interconnectedness of all living beings. Filled with breathtaking scenery, memorable characters, and touching moments, \"Brother Bear\" celebrates themes of brotherhood, respect for nature, and the transformative power of love and friendship.",
+  "banner": "images/Disneyland-After-Dark-Star-Wars-Nite.webp",
+  "logo": "images/Logos/mhVGwD2fRgtmPF5cnxODVZUw2Zi.png",
+  "colour": "Orange"
 }
