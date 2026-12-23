@@ -1,28 +1,31 @@
 {
- "name": "Kenai",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
- "notes": "Kenai is the main character in Disney's \"Brother Bear,\" a young Native American who is transformed into a bear. Initially self-centered, his journey teaches him humility, empathy, and the importance of family and friendship. Forming a close bond with a young bear named Koda, they embark on a journey of self-discovery and understanding. Kenai's transformation highlights themes of growth and redemption, showcasing the transformative power of empathy and love.",
- "autographbulk": [
-  "images/Autographs/Kenai_Var1.png",
-  "images/Autographs/Kenai_Var2.png",
-  "images/Autographs/Kenai_Var3.png"
- ],
- "otherbulk": [
-  "images/DVC-Moonlight-Magic-Character-Cards-1024x768__1_.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Kenai.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Brother Bear"
- ]
+  "name": "Kenai",
+  "films": [
+    "Brother Bear"
+  ],
+  "customcolour": "#5e503f",
+  "picture": "images/816030672_18637887481022215_1059482788504804748_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/Ddeu8L1tV60/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Kenai.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+  "notes": "Kenai is the main character in Disney's \"Brother Bear,\" a young Native American who is transformed into a bear. Initially self-centered, his journey teaches him humility, empathy, and the importance of family and friendship. Forming a close bond with a young bear named Koda, they embark on a journey of self-discovery and understanding. Kenai's transformation highlights themes of growth and redemption, showcasing the transformative power of empathy and love.",
+  "autographbulk": [
+    "images/Autographs/Kenai_Var1.png",
+    "images/Autographs/Kenai_Var2.png",
+    "images/Autographs/Kenai_Var3.png"
+  ],
+  "otherbulk": [
+    "images/DVC-Moonlight-Magic-Character-Cards-1024x768__1_.jpg"
+  ]
 }
