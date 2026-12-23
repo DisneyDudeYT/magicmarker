@@ -1,24 +1,26 @@
 {
- "name": "Flower",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Yes",
- "places": "Walt Disney World",
- "notes": "Flower is a character in Disney's \"Bambi,\" a gentle and shy skunk who is one of Bambi's closest friends. Known for his love of nature, Flower provides comic relief with his innocent charm. Despite his timid nature, he shows bravery and loyalty to his friends. Flower's character highlights themes of friendship and the beauty of nature, adding warmth to the story.",
- "otherbulk": [
-  "images/CharacterAutoTumbler.jpg",
-  "images/Wdw-pressed-penny-book-0659.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Flower.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Bambi"
- ]
+  "name": "Flower",
+  "films": [
+    "Bambi"
+  ],
+  "customcolour": "#474747",
+  "picture": "images/AtaR6rF.jpg",
+  "picturecredit": "Disney",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Flower.png"
+    }
+  ],
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Yes",
+  "places": "Walt Disney World",
+  "notes": "Flower is a character in Disney's \"Bambi,\" a gentle and shy skunk who is one of Bambi's closest friends. Known for his love of nature, Flower provides comic relief with his innocent charm. Despite his timid nature, he shows bravery and loyalty to his friends. Flower's character highlights themes of friendship and the beauty of nature, adding warmth to the story.",
+  "otherbulk": [
+    "images/CharacterAutoTumbler.jpg",
+    "images/Wdw-pressed-penny-book-0659.jpg"
+  ]
 }
