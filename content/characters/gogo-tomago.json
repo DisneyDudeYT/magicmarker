@@ -1,17 +1,18 @@
 {
- "name": "GoGo Tomago",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
- "notes": "Go Go Tomago is a character in Disney's \"Big Hero 6,\" known for her toughness and speed. With a cool-headed demeanor and sharp wit, she leads the team with confidence. As an expert in electromagnetics, she creates specialized magnetic wheels for high-speed movement. Go Go's bravery and loyalty to her friends add strength to the story, showcasing the importance of unity and trust in overcoming obstacles.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Big Hero 6"
- ]
+  "name": "GoGo Tomago",
+  "films": [
+    "Big Hero 6"
+  ],
+  "colour": "Gold",
+  "picture": "images/HXnce3AWMAAY0ys.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://x.com/CharactersPBlog/status/2123971127332553207",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+  "notes": "Go Go Tomago is a character in Disney's \"Big Hero 6,\" known for her toughness and speed. With a cool-headed demeanor and sharp wit, she leads the team with confidence. As an expert in electromagnetics, she creates specialized magnetic wheels for high-speed movement. Go Go's bravery and loyalty to her friends add strength to the story, showcasing the importance of unity and trust in overcoming obstacles."
 }
