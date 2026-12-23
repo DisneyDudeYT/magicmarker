@@ -1,17 +1,18 @@
 {
- "name": "Wasabi",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
- "notes": "Wasabi is a character in Disney's \"Big Hero 6,\" a member of the superhero team and a close friend of Hiro. Known for his intelligence and meticulous nature, Wasabi provides valuable support during missions. Despite initial reluctance, he learns to embrace his role as a hero, overcoming fears and insecurities. Wasabi's loyalty and commitment make him an integral part of the team, adding humor and depth to the story.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Big Hero 6"
- ]
+  "name": "Wasabi",
+  "films": [
+    "Big Hero 6"
+  ],
+  "colour": "Teal",
+  "picture": "images/HXnce2_WgAExFie.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://x.com/CharactersPBlog/status/2123971127332553207",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+  "notes": "Wasabi is a character in Disney's \"Big Hero 6,\" a member of the superhero team and a close friend of Hiro. Known for his intelligence and meticulous nature, Wasabi provides valuable support during missions. Despite initial reluctance, he learns to embrace his role as a hero, overcoming fears and insecurities. Wasabi's loyalty and commitment make him an integral part of the team, adding humor and depth to the story."
 }
