@@ -1,38 +1,41 @@
 {
- "name": "Prince Charming",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Yes",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
- "notes": "Prince Charming is a character commonly featured in Disney films like \"Cinderella.\" He's depicted as a handsome and noble prince in search of true love. In \"Cinderella,\" he falls for her at a royal ball and eventually finds her, leading to their happily ever after. Prince Charming embodies themes of romance and the pursuit of true love, a classic aspect of fairy tales.",
- "autographbulk": [
-  "images/Autographs/PrinceCharming_Var1.png",
-  "images/Autographs/PrinceCharming_Var2.png"
- ],
- "otherbulk": [
-  "images/7_Cinderella.jpg",
-  "images/Fb1fde18305148192d1c459303283802.jpg",
-  "images/1_949b69fa0282ef8b7471826257a52c7d__3_.jpg",
-  "images/CharacterAutoTumbler.jpg",
-  "images/Wdw-pressed-penny-book-0659.jpg",
-  "images/CWixlUHWUAIsg7p.png"
- ],
- "autographs": [
-  {
-   "picture": "images/Autographs/Charming_VarFRENCH.png",
-   "caption": "Prince Charming's FRENCH SIGNATURE"
-  }
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/PrinceCharming.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Cinderella"
- ]
+  "name": "Prince Charming",
+  "films": [
+    "Cinderella"
+  ],
+  "colour": "Gold",
+  "picture": "images/703977869_18598256011022215_7631817238174966092_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DYxchIjjf7b/?img_index=2",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/PrinceCharming.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Yes",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+  "notes": "Prince Charming is a character commonly featured in Disney films like \"Cinderella.\" He's depicted as a handsome and noble prince in search of true love. In \"Cinderella,\" he falls for her at a royal ball and eventually finds her, leading to their happily ever after. Prince Charming embodies themes of romance and the pursuit of true love, a classic aspect of fairy tales.",
+  "autographs": [
+    {
+      "picture": "images/Autographs/Charming_VarFRENCH.png",
+      "caption": "Prince Charming's FRENCH SIGNATURE"
+    }
+  ],
+  "autographbulk": [
+    "images/Autographs/PrinceCharming_Var1.png",
+    "images/Autographs/PrinceCharming_Var2.png"
+  ],
+  "otherbulk": [
+    "images/7_Cinderella.jpg",
+    "images/Fb1fde18305148192d1c459303283802.jpg",
+    "images/1_949b69fa0282ef8b7471826257a52c7d__3_.jpg",
+    "images/CharacterAutoTumbler.jpg",
+    "images/Wdw-pressed-penny-book-0659.jpg",
+    "images/CWixlUHWUAIsg7p.png"
+  ]
 }
