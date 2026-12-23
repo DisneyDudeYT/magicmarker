@@ -1,17 +1,18 @@
 {
- "name": "Mack",
- "handsigns": "No",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Hong Kong Disneyland",
- "notes": "Mack is a friendly and hardworking Mack Super-Liner truck who serves as Lightning McQueen’s loyal hauler in Disney-Pixar’s Cars series. Cheerful and dedicated, Mack ensures Lightning gets to every race on time, often driving long hours to support his friend’s racing career. His upbeat personality and love for classic rock keep him motivated on the road. Though sometimes underestimated due to his easygoing nature, Mack proves his reliability time and time again. With his distinctive red paint job and Rust-eze logo, Mack is an indispensable part of Lightning’s team and a true friend in the high-speed world of racing.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Cars"
- ]
+  "name": "Mack",
+  "films": [
+    "Cars"
+  ],
+  "colour": "Red",
+  "picture": "images/21200120943_2e2a217de4_b (1).jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "handsigns": "No",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Hong Kong Disneyland",
+  "notes": "Mack is a friendly and hardworking Mack Super-Liner truck who serves as Lightning McQueen’s loyal hauler in Disney-Pixar’s Cars series. Cheerful and dedicated, Mack ensures Lightning gets to every race on time, often driving long hours to support his friend’s racing career. His upbeat personality and love for classic rock keep him motivated on the road. Though sometimes underestimated due to his easygoing nature, Mack proves his reliability time and time again. With his distinctive red paint job and Rust-eze logo, Mack is an indispensable part of Lightning’s team and a true friend in the high-speed world of racing."
 }
