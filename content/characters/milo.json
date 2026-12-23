@@ -1,23 +1,26 @@
 {
- "name": "Milo",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
- "notes": "Milo Thatch is the determined protagonist of Disney's \"Atlantis: The Lost Empire.\" A linguist and cartographer, he embarks on a journey to uncover the mysteries of the lost city of Atlantis, despite scepticism. Throughout the film, Milo demonstrates intelligence, resourcefulness, and compassion, forming strong bonds with fellow explorers. As he learns to trust in himself, Milo's courage leads to the discovery of Atlantis, resonating with audiences as a beloved character in Disney's lineup.",
- "autographbulk": [
-  "images/Autographs/Milo_Var1.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Milo.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Atlantis The Lost Empire"
- ]
+  "name": "Milo Thatch",
+  "films": [
+    "Atlantis The Lost Empire"
+  ],
+  "colour": "Gold",
+  "picture": "images/11876856816_0a0a55eee4_b__2_.jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Milo.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+  "notes": "Milo Thatch is the determined protagonist of Disney's \"Atlantis: The Lost Empire.\" A linguist and cartographer, he embarks on a journey to uncover the mysteries of the lost city of Atlantis, despite scepticism. Throughout the film, Milo demonstrates intelligence, resourcefulness, and compassion, forming strong bonds with fellow explorers. As he learns to trust in himself, Milo's courage leads to the discovery of Atlantis, resonating with audiences as a beloved character in Disney's lineup.",
+  "autographbulk": [
+    "images/Autographs/Milo_Var1.png"
+  ]
 }
