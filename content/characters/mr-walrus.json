@@ -1,23 +1,26 @@
 {
- "name": "Mr Walrus",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
- "notes": "Mr. Walrus, also known as the Walrus, appears in Disney's \"Alice In Wonderland.\" He features prominently in the poem \"The Walrus and the Carpenter,\" where he deceives a group of oysters into following him for a walk, only to devour them later. This character serves as a symbol of deception and manipulation, contrasting with the innocence of the oysters.",
- "autographbulk": [
-  "images/Autographs/MrWalrus_Var1.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/MrWalrus.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Alice In Wonderland"
- ]
+  "name": "Mr Walrus",
+  "films": [
+    "Alice In Wonderland"
+  ],
+  "colour": "Teal",
+  "picture": "images/undefined - Imgur.jpg",
+  "picturecredit": "Unknown (imgur.com)",
+  "picturecreditlink": "https://imgur.com/mr-walrus-disneyland-paris-fPQp8TC",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/MrWalrus.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+  "notes": "Mr. Walrus, also known as the Walrus, appears in Disney's \"Alice In Wonderland.\" He features prominently in the poem \"The Walrus and the Carpenter,\" where he deceives a group of oysters into following him for a walk, only to devour them later. This character serves as a symbol of deception and manipulation, contrasting with the innocence of the oysters.",
+  "autographbulk": [
+    "images/Autographs/MrWalrus_Var1.png"
+  ]
 }
