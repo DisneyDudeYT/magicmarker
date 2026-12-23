@@ -1,62 +1,67 @@
 {
- "name": "Aladdin",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Yes",
- "merch": "Yes",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
- "notes": "Aladdin, the beloved protagonist of Disney's animated classic, hails from the bustling city of Agrabah. His fate takes a remarkable turn when he chances upon a mystical lamp containing a powerful genie. Empowered by his newfound ally, Aladdin embarks on a quest to win the heart of Princess Jasmine and thwart the sinister schemes of the villainous Jafar. With courage, resourcefulness, and a heart full of love, Aladdin's story unfolds as a captivating adventure of self-discovery and triumph.",
- "autographbulk": [
-  "images/Autographs/Aladdin_Var1.png",
-  "images/Autographs/Aladdin_Var2.png",
-  "images/Autographs/Aladdin_Var3.png",
-  "images/Autographs/Aladdin_Var4.png",
-  "images/Autographs/Prince_Ali_Var1.png"
- ],
- "otherbulk": [
-  "images/1900-Park-Fare-Autograph-Card.jpg",
-  "images/E9892ba11e522385d2d1646dbfb45aae.jpg",
-  "images/55789b9bdd1a599128af87df279b7387.jpg",
-  "images/S-l1200__5_.webp",
-  "images/IMG_5418.jpg",
-  "images/Screenshot_2024-04-28_124558.png",
-  "images/CharacterAutoTumbler.jpg",
-  "images/Wdw-pressed-penny-book-0659.jpg",
-  "images/CWixlUHWUAIsg7p.png"
- ],
- "autographs": [
-  {
-   "picture": "images/Autographs/Prince Ali.png",
-   "caption": "Prince Ali VARIANT"
-  }
- ],
- "versions": [
-  {
-   "name": "Prince Ali",
-   "handsigns": "Yes",
-   "cards": "Unknown",
-   "help": "Unknown",
-   "stamp": "Unknown",
-   "photopass": "Unknown",
-   "merch": "Unknown",
-   "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
-   "mainautographs": [
+  "name": "Aladdin",
+  "films": [
+    "Aladdin"
+  ],
+  "colour": "Purple",
+  "picture": "images/5608565987_fb51d9a992_o.jpg",
+  "picturecredit": "Loren Javier (Flickr)",
+  "picturecreditlink": "https://www.flickr.com/photos/lorenjavier/5608565987",
+  "mainautographs": [
     {
-     "picture": "images/Autographs/Prince Ali.png",
-     "caption": ""
+      "picture": "images/Autographs/Aladdin.png"
     }
-   ]
-  }
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Aladdin.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Aladdin"
- ]
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Yes",
+  "merch": "Yes",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+  "notes": "Aladdin, the beloved protagonist of Disney's animated classic, hails from the bustling city of Agrabah. His fate takes a remarkable turn when he chances upon a mystical lamp containing a powerful genie. Empowered by his newfound ally, Aladdin embarks on a quest to win the heart of Princess Jasmine and thwart the sinister schemes of the villainous Jafar. With courage, resourcefulness, and a heart full of love, Aladdin's story unfolds as a captivating adventure of self-discovery and triumph.",
+  "autographs": [
+    {
+      "picture": "images/Autographs/Prince Ali.png",
+      "caption": "Prince Ali VARIANT"
+    }
+  ],
+  "autographbulk": [
+    "images/Autographs/Aladdin_Var1.png",
+    "images/Autographs/Aladdin_Var2.png",
+    "images/Autographs/Aladdin_Var3.png",
+    "images/Autographs/Aladdin_Var4.png"
+  ],
+  "otherbulk": [
+    "images/1900-Park-Fare-Autograph-Card.jpg",
+    "images/E9892ba11e522385d2d1646dbfb45aae.jpg",
+    "images/55789b9bdd1a599128af87df279b7387.jpg",
+    "images/S-l1200__5_.webp",
+    "images/IMG_5418.jpg",
+    "images/Screenshot_2024-04-28_124558.png",
+    "images/CharacterAutoTumbler.jpg",
+    "images/Wdw-pressed-penny-book-0659.jpg",
+    "images/CWixlUHWUAIsg7p.png"
+  ],
+  "versions": [
+    {
+      "name": "Prince Ali",
+      "picture": "images/30780617905_211fc67235_b.jpg",
+      "picturecredit": "CharacterCentral",
+      "picturecreditlink": "https://www.charactercentral.net/",
+      "mainautographs": [
+        {
+          "picture": "images/Autographs/Prince Ali.png"
+        }
+      ],
+      "handsigns": "Yes",
+      "cards": "Unknown",
+      "help": "Unknown",
+      "stamp": "Unknown",
+      "photopass": "Unknown",
+      "merch": "Unknown",
+      "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+      "notes": "Prince Ali is the royal identity adopted by Aladdin in Disney’s *Aladdin*, created with the help of the Genie to impress Princess Jasmine and gain entry into the royal palace. Presenting himself as a wealthy prince from the distant kingdom of Ababwa, he arrives in Agrabah with an extravagant procession, hoping to win Jasmine’s affection. Although he initially struggles to maintain his royal disguise, Prince Ali eventually learns that honesty and being true to himself are more important than wealth or status."
+    }
+  ]
 }
