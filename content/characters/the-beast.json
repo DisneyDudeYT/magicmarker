@@ -1,59 +1,64 @@
 {
- "name": "The Beast",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Yes",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Yes",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
- "notes": "The Beast in Disney's \"Beauty and the Beast\" starts as a selfish prince cursed to live as a monstrous creature until he learns to love. Through his evolving relationship with Belle, he transforms from cold and intimidating to kind and compassionate. Overcoming self-doubt and insecurity, he learns about humility, empathy, and true love. His eventual transformation back into a prince symbolizes redemption and inner beauty.",
- "autographbulk": [
-  "images/Autographs/Beast_Var1.png",
-  "images/Autographs/Beast_Var2.png",
-  "images/Autographs/Belle_Beast_Var1.png",
-  "images/Autographs/Belle_Beast_Var2.png",
-  "images/Autographs/Belle_Beast_Var3.png"
- ],
- "otherbulk": [
-  "images/S-l1200__5_.webp",
-  "images/0c3407705df25aeda60bf85ae5735d4a.jpg",
-  "images/S-l1200__9_.jpg",
-  "images/Screenshot_2024-04-28_152559.png",
-  "images/S-l1200__24_.jpg",
-  "images/New_Project.jpg",
-  "images/702404186_18108828103929573_6560125349002562904_n.jpg",
-  "images/813698311_18634463725010063_3624006173359281629_n.jpg",
-  "images/CharacterAutoTumbler.jpg",
-  "images/Wdw-pressed-penny-book-0659.jpg",
-  "images/CWixlUHWUAIsg7p.png",
-  "images/HKTyZO-b0AAEukG.jpg"
- ],
- "versions": [
-  {
-   "name": "Prince Adam",
-   "handsigns": "Yes",
-   "cards": "Yes",
-   "help": "Unknown",
-   "stamp": "Unknown",
-   "photopass": "Unknown",
-   "merch": "Yes",
-   "places": "Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
-   "mainautographs": [
+  "name": "The Beast",
+  "films": [
+    "Beauty and the Beast"
+  ],
+  "colour": "Blue",
+  "picture": "images/GbeYjZrbsAAwF3o (2).jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://x.com/CharactersPBlog/status/1853117526982754491",
+  "mainautographs": [
     {
-     "picture": "images/Autographs/Beast.png",
-     "caption": ""
+      "picture": "images/Autographs/Beast.png"
     }
-   ]
-  }
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Beast.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Beauty and the Beast"
- ]
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Yes",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Yes",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+  "notes": "The Beast in Disney's \"Beauty and the Beast\" starts as a selfish prince cursed to live as a monstrous creature until he learns to love. Through his evolving relationship with Belle, he transforms from cold and intimidating to kind and compassionate. Overcoming self-doubt and insecurity, he learns about humility, empathy, and true love. His eventual transformation back into a prince symbolizes redemption and inner beauty.",
+  "autographbulk": [
+    "images/Autographs/Beast_Var1.png",
+    "images/Autographs/Beast_Var2.png",
+    "images/Autographs/Belle+Beast_Var1.png",
+    "images/Autographs/Belle+Beast_Var2.png",
+    "images/Autographs/Belle+Beast_Var3.png"
+  ],
+  "otherbulk": [
+    "images/S-l1200__5_.webp",
+    "images/0c3407705df25aeda60bf85ae5735d4a.jpg",
+    "images/S-l1200__9_.jpg",
+    "images/Screenshot_2024-04-28_152559.png",
+    "images/S-l1200__24_.jpg",
+    "images/New_Project.jpg",
+    "images/702404186_18108828103929573_6560125349002562904_n.jpg",
+    "images/813698311_18634463725010063_3624006173359281629_n.jpg",
+    "images/CharacterAutoTumbler.jpg",
+    "images/Wdw-pressed-penny-book-0659.jpg",
+    "images/CWixlUHWUAIsg7p.png",
+    "images/HKTyZO-b0AAEukG.jpg"
+  ],
+  "versions": [
+    {
+      "name": "Prince Adam",
+      "picture": "images/107faa9bad52a26735ff9134bdf6e2b3.jpg",
+      "picturecredit": "EveryCharacter.com",
+      "picturecreditlink": "https://everycharacter.com/",
+      "mainautographs": [
+        {
+          "picture": "images/Autographs/Beast.png"
+        }
+      ],
+      "handsigns": "Yes",
+      "cards": "Yes",
+      "help": "Unknown",
+      "stamp": "Unknown",
+      "photopass": "Unknown",
+      "merch": "Yes",
+      "places": "Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice"
+    }
+  ]
 }
