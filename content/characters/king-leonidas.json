@@ -1,23 +1,26 @@
 {
- "name": "King Leonidas",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Yes",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
- "notes": "In \"Bedknobs and Broomsticks,\" King Leonidas is a character who appears in the animated sequence \"Portobello Road.\" He is the lion that becomes the king of the animals during the musical number. As the king, he leads the animals in a colorful and lively dance through the streets of Portobello Road, showcasing the magical and whimsical elements of the film.",
- "otherbulk": [
-  "images/Screenshot_2024-04-18_164446.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/KingLeonidas.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Bedknobs and Broomsticks"
- ]
+  "name": "King Leonidas",
+  "films": [
+    "Bedknobs and Broomsticks"
+  ],
+  "colour": "Purple",
+  "picture": "images/FNi6XCIUUAQ92UK__2_.jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/KingLeonidas.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Yes",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+  "notes": "In \"Bedknobs and Broomsticks,\" King Leonidas is a character who appears in the animated sequence \"Portobello Road.\" He is the lion that becomes the king of the animals during the musical number. As the king, he leads the animals in a colorful and lively dance through the streets of Portobello Road, showcasing the magical and whimsical elements of the film.",
+  "otherbulk": [
+    "images/Screenshot_2024-04-18_164446.png"
+  ]
 }
