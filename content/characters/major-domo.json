@@ -1,17 +1,17 @@
 {
- "name": "Major Domo",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort",
- "notes": "Major Domo is the mechanical, shape-shifting assistant aboard Captain EO’s ship. With a body that can transform into various tools and instruments, he plays a vital role in the mission. Loyal, practical, and slightly grumpy, Domo often acts as the voice of reason among the eccentric crew. He merges with Minor Domo during the performance, contributing to the musical power that helps defeat the Supreme Leader.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Captain EO"
- ]
+  "name": "Major Domo",
+  "films": [
+    "Captain EO"
+  ],
+  "colour": "Blue",
+  "picture": "images/2.max-600x600_3rePVjV__3_.jpg",
+  "picturecredit": "Disney",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort",
+  "notes": "Major Domo is the mechanical, shape-shifting assistant aboard Captain EO’s ship. With a body that can transform into various tools and instruments, he plays a vital role in the mission. Loyal, practical, and slightly grumpy, Domo often acts as the voice of reason among the eccentric crew. He merges with Minor Domo during the performance, contributing to the musical power that helps defeat the Supreme Leader."
 }
