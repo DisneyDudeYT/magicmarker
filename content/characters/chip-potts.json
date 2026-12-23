@@ -1,26 +1,29 @@
 {
- "name": "Chip Potts",
- "handsigns": "No",
- "cards": "Yes",
- "help": "Yes",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney On Ice",
- "notes": "Chip is a character in Disneys \"Beauty and the Beast,\" Mrs. Potts' young son transformed into a sentient teacup. He's curious and brave, often finding ways to help Belle and the other enchanted servants. Chip forms a close bond with Belle, embodying themes of innocence and friendship. His transformation back into a human symbolizes the restoration of the castle's inhabitants. Overall, Chip's endearing personality adds charm to the film.",
- "autographbulk": [
-  "images/Autographs/Chip_Potts_Var1.png"
- ],
- "otherbulk": [
-  "images/S-l1200__5_.webp"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Chip Potts.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Beauty and the Beast"
- ]
+  "name": "Chip Potts",
+  "films": [
+    "Beauty and the Beast"
+  ],
+  "colour": "Purple",
+  "picture": "images/582847787_18541636822040885_1164330633002240455_n.jpg",
+  "picturecredit": "coheteboy",
+  "picturecreditlink": "https://www.instagram.com/p/DREP9nEjhfX/?img_index=1",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Chip Potts.png"
+    }
+  ],
+  "handsigns": "No",
+  "cards": "Yes",
+  "help": "Yes",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney On Ice",
+  "notes": "Chip is a character in Disneys \"Beauty and the Beast,\" Mrs. Potts' young son transformed into a sentient teacup. He's curious and brave, often finding ways to help Belle and the other enchanted servants. Chip forms a close bond with Belle, embodying themes of innocence and friendship. His transformation back into a human symbolizes the restoration of the castle's inhabitants. Overall, Chip's endearing personality adds charm to the film.",
+  "autographbulk": [
+    "images/Autographs/Chip Potts_Var1.png"
+  ],
+  "otherbulk": [
+    "images/S-l1200__5_.webp"
+  ]
 }
