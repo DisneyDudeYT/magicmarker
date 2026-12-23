@@ -1,20 +1,23 @@
 {
- "name": "Lumiere",
- "handsigns": "No",
- "cards": "Unknown",
- "help": "Yes",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
- "notes": "Lumière is a charming candelabra in Disney's \"Beauty and the Beast.\" Known for his flamboyant personality, he serves as the castle's maître d' and is transformed into a sentient object by the curse. Despite initial scepticism, he becomes Belle's ally and orchestrates the iconic \"Be Our Guest\" musical number. Lumière embodies themes of loyalty and friendship, with his transformation symbolizing redemption. His charm and wit make him a beloved character, adding humor to the enchanting world of the film.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Lumiere.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Beauty and the Beast"
- ]
+  "name": "Lumiere",
+  "films": [
+    "Beauty and the Beast"
+  ],
+  "colour": "Gold",
+  "picture": "images/655964708_18246492688305262_8445668861380294298_n.jpg",
+  "picturecredit": "360degreesofdisney",
+  "picturecreditlink": "https://www.instagram.com/p/DEVAO_sOHaf/?img_index=1",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Lumiere.png"
+    }
+  ],
+  "handsigns": "No",
+  "cards": "Unknown",
+  "help": "Yes",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
+  "notes": "Lumière is a charming candelabra in Disney's \"Beauty and the Beast.\" Known for his flamboyant personality, he serves as the castle's maître d' and is transformed into a sentient object by the curse. Despite initial scepticism, he becomes Belle's ally and orchestrates the iconic \"Be Our Guest\" musical number. Lumière embodies themes of loyalty and friendship, with his transformation symbolizing redemption. His charm and wit make him a beloved character, adding humor to the enchanting world of the film."
 }
