@@ -1,20 +1,23 @@
 {
- "name": "Queen Elinor",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disney On Ice",
- "notes": "Queen Elinor is a character in Disney Pixar's \"Brave,\" the regal ruler of the Scottish kingdom of DunBroch and mother to Princess Merida. She values tradition and clashes with Merida over her desire for independence. Throughout the film, Elinor learns to appreciate her daughter's unique qualities and the importance of mutual respect. Her character embodies themes of motherhood and tradition, with her journey highlighting the power of love and empathy in overcoming conflict. Elinor's strength and wisdom make her a compelling character in the film.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/QueenElinor.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Brave"
- ]
+  "name": "Queen Elinor",
+  "films": [
+    "Brave"
+  ],
+  "customcolour": "#2c4d2e",
+  "picture": "images/49636412038_4bd3385d8c_b.jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/QueenElinor.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disney On Ice",
+  "notes": "Queen Elinor is a character in Disney Pixar's \"Brave,\" the regal ruler of the Scottish kingdom of DunBroch and mother to Princess Merida. She values tradition and clashes with Merida over her desire for independence. Throughout the film, Elinor learns to appreciate her daughter's unique qualities and the importance of mutual respect. Her character embodies themes of motherhood and tradition, with her journey highlighting the power of love and empathy in overcoming conflict. Elinor's strength and wisdom make her a compelling character in the film."
 }
