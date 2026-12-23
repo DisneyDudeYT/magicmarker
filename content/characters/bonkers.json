@@ -1,20 +1,23 @@
 {
- "name": "Bonkers",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
- "notes": "Bonkers D. Bobcat is the zany and energetic protagonist of Disney’s animated series \"Bonkers\" (1993–1994). A former cartoon star turned police officer, Bonkers is full of enthusiasm, wild antics, and a knack for turning any situation into a comedic adventure. Though his over-the-top behavior often causes chaos, his heart is always in the right place, and he genuinely wants to help others. Partnered with the more serious Detective Lucky Piquel (and later Miranda Wright), Bonkers brings a unique blend of cartoonish creativity and determination to solving crimes in the toon-and-human world of Hollywood. His boundless optimism, quirky charm, and lovable clumsiness make him a standout character.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Bonkers.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Bonkers"
- ]
+  "name": "Bonkers",
+  "films": [
+    "Bonkers"
+  ],
+  "colour": "Blue",
+  "picture": "images/67c3bd9c51f7337afa3dd88c96a44e14__1_.jpg",
+  "picturecredit": "EveryCharacter.com",
+  "picturecreditlink": "https://everycharacter.com/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Bonkers.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+  "notes": "Bonkers D. Bobcat is the zany and energetic protagonist of Disney’s animated series \"Bonkers\" (1993–1994). A former cartoon star turned police officer, Bonkers is full of enthusiasm, wild antics, and a knack for turning any situation into a comedic adventure. Though his over-the-top behavior often causes chaos, his heart is always in the right place, and he genuinely wants to help others. Partnered with the more serious Detective Lucky Piquel (and later Miranda Wright), Bonkers brings a unique blend of cartoonish creativity and determination to solving crimes in the toon-and-human world of Hollywood. His boundless optimism, quirky charm, and lovable clumsiness make him a standout character."
 }
