@@ -1,17 +1,18 @@
 {
- "name": "Red",
- "handsigns": "No",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort",
- "notes": "Red is a character in Disney Pixar's \"Cars\" franchise, a shy and loyal fire truck residing in Radiator Springs. Despite his quiet nature, he plays a vital role in the community, maintaining the town and providing silent support to Lightning McQueen and others. Red embodies themes of loyalty and community, reminding audiences of the value of reliability and dedication.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Cars"
- ]
+  "name": "Red",
+  "films": [
+    "Cars"
+  ],
+  "colour": "Red",
+  "picture": "images/797956282_18124983568819866_967953498898221136_n.jpg",
+  "picturecredit": "awflicks",
+  "picturecreditlink": "https://www.instagram.com/p/Dc83yExmqR-/",
+  "handsigns": "No",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort",
+  "notes": "Red is a character in Disney Pixar's \"Cars\" franchise, a shy and loyal fire truck residing in Radiator Springs. Despite his quiet nature, he plays a vital role in the community, maintaining the town and providing silent support to Lightning McQueen and others. Red embodies themes of loyalty and community, reminding audiences of the value of reliability and dedication."
 }
