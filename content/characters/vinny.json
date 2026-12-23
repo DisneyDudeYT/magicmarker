@@ -1,23 +1,26 @@
 {
- "name": "Vinny",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
- "notes": "Vinny Santorini, known simply as Vinny, is a demolitions expert in Disney's \"Atlantis: The Lost Empire.\" He's tough and witty, often providing comedic relief with his humorous remarks. Despite his gruff exterior, Vinny is loyal to his team and showcases bravery when facing danger. His expertise with explosives proves invaluable during the expedition, adding depth to his character as a skilled yet humorous member of the team.",
- "autographbulk": [
-  "images/Autographs/Vinny_Var1.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Vinny.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Atlantis The Lost Empire"
- ]
+  "name": "Vinny",
+  "films": [
+    "Atlantis The Lost Empire"
+  ],
+  "customcolour": "#453e37",
+  "picture": "images/9085095313_133439a199_b__2_.jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Vinny.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+  "notes": "Vinny Santorini, known simply as Vinny, is a demolitions expert in Disney's \"Atlantis: The Lost Empire.\" He's tough and witty, often providing comedic relief with his humorous remarks. Despite his gruff exterior, Vinny is loyal to his team and showcases bravery when facing danger. His expertise with explosives proves invaluable during the expedition, adding depth to his character as a skilled yet humorous member of the team.",
+  "autographbulk": [
+    "images/Autographs/Vinny_Var1.png"
+  ]
 }
