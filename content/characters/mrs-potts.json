@@ -1,27 +1,30 @@
 {
- "name": "Mrs Potts",
- "handsigns": "No",
- "cards": "Yes",
- "help": "Yes",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney On Ice",
- "notes": "Mrs. Potts is a character in Disney's \"Beauty and the Beast,\" the motherly head of the castle's kitchen transformed into a teapot. Known for her warmth and wisdom, she offers comfort and guidance to the Beast and other enchanted servants. Mrs. Potts is fiercely protective of her son, Chip, and plays a pivotal role in helping Belle and the Beast break the curse. Her character embodies themes of love, family, and sacrifice. Overall, Mrs. Potts' nurturing nature makes her a beloved and memorable character in the film.",
- "autographbulk": [
-  "images/Autographs/Mrs_Potts_Var1.png",
-  "images/Autographs/MrsPotts_Var2.png"
- ],
- "otherbulk": [
-  "images/S-l1200__5_.webp"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/MrsPotts.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Beauty and the Beast"
- ]
+  "name": "Mrs Potts",
+  "films": [
+    "Beauty and the Beast"
+  ],
+  "colour": "Purple",
+  "picture": "images/55519464977_5d5da202ef_z.jpg",
+  "picturecredit": "meeko_",
+  "picturecreditlink": "https://www.flickr.com/photos/21652490@N06/55519464977/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/MrsPotts.png"
+    }
+  ],
+  "handsigns": "No",
+  "cards": "Yes",
+  "help": "Yes",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney On Ice",
+  "notes": "Mrs. Potts is a character in Disney's \"Beauty and the Beast,\" the motherly head of the castle's kitchen transformed into a teapot. Known for her warmth and wisdom, she offers comfort and guidance to the Beast and other enchanted servants. Mrs. Potts is fiercely protective of her son, Chip, and plays a pivotal role in helping Belle and the Beast break the curse. Her character embodies themes of love, family, and sacrifice. Overall, Mrs. Potts' nurturing nature makes her a beloved and memorable character in the film.",
+  "autographbulk": [
+    "images/Autographs/MrsPotts_Var1.png",
+    "images/Autographs/MrsPotts_Var2.png"
+  ],
+  "otherbulk": [
+    "images/S-l1200__5_.webp"
+  ]
 }
