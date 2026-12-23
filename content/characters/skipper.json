@@ -1,23 +1,25 @@
 {
- "name": "Skipper",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "Skipper Roberts, Barbie's younger sister, debuted in 1964 as a fun-loving and curious character. Representing the tween demographic, Skipper has evolved over the years, adopting modern looks and interests that resonate with younger audiences. She often explores hobbies like technology, sports, and music, showcasing her adventurous and spirited personality. Skipper’s role as Barbie’s sibling allows her to share in Barbie's exciting world while bringing her own perspective and energy to their stories. With her youthful charm and relatable interests, Skipper encourages creativity and sibling bonds, making her a cherished part of the Barbie family.",
- "autographbulk": [
-  "images/Autographs/Barbie_Skipper_Ken_Var1.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Skipper.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Barbie"
- ]
+  "name": "Skipper",
+  "films": [
+    "Barbie"
+  ],
+  "colour": "Teal",
+  "picture": "images/19940321031_FL_Walt_Disney_World_EPCOT_Barbie__Brynne__Skipper.jpg",
+  "picturecredit": "Unknown",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Skipper.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "Skipper Roberts, Barbie's younger sister, debuted in 1964 as a fun-loving and curious character. Representing the tween demographic, Skipper has evolved over the years, adopting modern looks and interests that resonate with younger audiences. She often explores hobbies like technology, sports, and music, showcasing her adventurous and spirited personality. Skipper’s role as Barbie’s sibling allows her to share in Barbie's exciting world while bringing her own perspective and energy to their stories. With her youthful charm and relatable interests, Skipper encourages creativity and sibling bonds, making her a cherished part of the Barbie family.",
+  "autographbulk": [
+    "images/Autographs/Barbie+Skipper+Ken_Var1.png"
+  ]
 }
