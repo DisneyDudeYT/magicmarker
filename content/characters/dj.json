@@ -1,17 +1,18 @@
 {
- "name": "DJ",
- "handsigns": "No",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World",
- "notes": "DJ is a character in Disney Pixar's \"Cars\" franchise, a green and blue lowrider known for his role as a DJ. He adds flair and excitement to Radiator Springs' social scene, providing entertainment for residents and visitors alike. Though he may not have a prominent storyline, DJ's presence contributes to the vibrant atmosphere of the franchise.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Cars"
- ]
+  "name": "DJ",
+  "films": [
+    "Cars"
+  ],
+  "colour": "Blue",
+  "picture": "images/DJ's Dance 'n Drive in Radiator Springs annette@wishesfamilytravel_com.jpg",
+  "picturecredit": "Wishes Family Travel",
+  "picturecreditlink": "https://au.pinterest.com/pin/141933825751218058/",
+  "handsigns": "No",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World",
+  "notes": "DJ is a character in Disney Pixar's \"Cars\" franchise, a green and blue lowrider known for his role as a DJ. He adds flair and excitement to Radiator Springs' social scene, providing entertainment for residents and visitors alike. Though he may not have a prominent storyline, DJ's presence contributes to the vibrant atmosphere of the franchise."
 }
