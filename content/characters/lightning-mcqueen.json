@@ -1,26 +1,29 @@
 {
- "name": "Lightning McQueen",
- "handsigns": "No",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Yes",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
- "notes": "Lightning McQueen is the protagonist of Disney Pixar's \"Cars\" franchise, a red race car with big dreams of winning the Piston Cup Championship. Initially arrogant, he learns important lessons about humility, friendship, and teamwork, forming close bonds with characters like Mater, Sally, and Doc Hudson. Throughout the films, Lightning faces challenges that test his character, but with determination and support from friends, he grows into a true champion. His journey embodies themes of perseverance and personal growth, resonating with audiences of all ages.",
- "otherbulk": [
-  "images/DP-i1doUIAAz5uw.jpg",
-  "images/S-l1200__25_.jpg",
-  "images/Images__19_.jpg",
-  "images/4403046940009M.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Lightning Mcqueen.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Cars"
- ]
+  "name": "Lightning McQueen",
+  "films": [
+    "Cars"
+  ],
+  "colour": "Red",
+  "picture": "images/719755161_18104018051078830_221621661132203716_n.jpg",
+  "picturecredit": "ariinwondrland",
+  "picturecreditlink": "https://www.instagram.com/p/DZXwqe6FJ0q/?img_index=2",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Lightning Mcqueen.png"
+    }
+  ],
+  "handsigns": "No",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Yes",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Disney On Ice",
+  "notes": "Lightning McQueen is the protagonist of Disney Pixar's \"Cars\" franchise, a red race car with big dreams of winning the Piston Cup Championship. Initially arrogant, he learns important lessons about humility, friendship, and teamwork, forming close bonds with characters like Mater, Sally, and Doc Hudson. Throughout the films, Lightning faces challenges that test his character, but with determination and support from friends, he grows into a true champion. His journey embodies themes of perseverance and personal growth, resonating with audiences of all ages.",
+  "otherbulk": [
+    "images/DP-i1doUIAAz5uw.jpg",
+    "images/S-l1200__25_.jpg",
+    "images/Images__19_.jpg",
+    "images/4403046940009M.jpg"
+  ]
 }
