@@ -1,39 +1,42 @@
 {
- "name": "Alice",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Yes",
- "merch": "Yes",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
- "notes": "Alice is the inquisitive protagonist of Disney's \"Alice in Wonderland.\" Venturing down a rabbit hole, she finds herself in a whimsical world filled with eccentric characters and surreal situations. Throughout her journey, Alice learns valuable lessons about identity, self-discovery, and the importance of imagination. Her story continues to captivate readers of all ages with its timeless themes of curiosity, resilience, and the wonders of the imagination.",
- "autographbulk": [
-  "images/Autographs/Alice_Var1.png",
-  "images/Autographs/Alice_Var2.png",
-  "images/Autographs/Alice_Var3.png",
-  "images/Autographs/Alice_Var4.png"
- ],
- "otherbulk": [
-  "images/IMG_5411-400x600.jpg",
-  "images/S-l1200__5_.webp",
-  "images/Screenshot_2024-04-28_124548.png",
-  "images/77030_WnSF.jpg",
-  "images/S-l1600_-_2026-10-27T141707.251.webp",
-  "images/S-l1200__26_.jpg",
-  "images/465068818125-3.jpg",
-  "images/CharacterAutoTumbler.jpg",
-  "images/Wdw-pressed-penny-book-0659.jpg",
-  "images/CWixlUHWUAIsg7p.png",
-  "images/HKTyZO-b0AAEukG.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Alice.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Alice In Wonderland"
- ]
+  "name": "Alice",
+  "films": [
+    "Alice In Wonderland"
+  ],
+  "colour": "Blue",
+  "picture": "images/dsc01701-682x1024.jpg",
+  "picturecredit": "Kenny the Pirate",
+  "picturecreditlink": "https://www.kennythepirate.com/2012/03/24/alice-at-united-kingdom-in-epcot/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Alice.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Yes",
+  "merch": "Yes",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+  "notes": "Alice is the inquisitive protagonist of Disney's \"Alice in Wonderland.\" Venturing down a rabbit hole, she finds herself in a whimsical world filled with eccentric characters and surreal situations. Throughout her journey, Alice learns valuable lessons about identity, self-discovery, and the importance of imagination. Her story continues to captivate readers of all ages with its timeless themes of curiosity, resilience, and the wonders of the imagination.",
+  "autographbulk": [
+    "images/Autographs/Alice_Var1.png",
+    "images/Autographs/Alice_Var2.png",
+    "images/Autographs/Alice_Var3.png",
+    "images/Autographs/Alice_Var4.png"
+  ],
+  "otherbulk": [
+    "images/IMG_5411-400x600.jpg",
+    "images/S-l1200__5_.webp",
+    "images/Screenshot_2024-04-28_124548.png",
+    "images/77030_WnSF.jpg",
+    "images/S-l1600_-_2026-10-27T141707.251.webp",
+    "images/S-l1200__26_.jpg",
+    "images/465068818125-3.jpg",
+    "images/CharacterAutoTumbler.jpg",
+    "images/Wdw-pressed-penny-book-0659.jpg",
+    "images/CWixlUHWUAIsg7p.png",
+    "images/HKTyZO-b0AAEukG.jpg"
+  ]
 }
