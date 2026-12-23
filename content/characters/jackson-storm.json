@@ -1,20 +1,23 @@
 {
- "name": "Jackson Storm",
- "handsigns": "No",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "Jackson Storm is a character in Disney Pixar's \"Cars 3,\" a high-tech and highly competitive racer who serves as Lightning McQueen's main rival. He embodies the latest advancements in racing technology and represents a new era of racing, challenging Lightning to adapt and evolve. Their rivalry drives much of the film's plot, highlighting themes of progress and competition.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/JacksonStorm.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Cars"
- ]
+  "name": "Jackson Storm",
+  "films": [
+    "Cars"
+  ],
+  "customcolour": "#383838",
+  "picture": "images/Galleries Landing Page (1).jpg",
+  "picturecredit": "NASCAR",
+  "picturecreditlink": "https://www.nascar.com/gallery/cars-3-hits-the-road/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/JacksonStorm.png"
+    }
+  ],
+  "handsigns": "No",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "Jackson Storm is a character in Disney Pixar's \"Cars 3,\" a high-tech and highly competitive racer who serves as Lightning McQueen's main rival. He embodies the latest advancements in racing technology and represents a new era of racing, challenging Lightning to adapt and evolve. Their rivalry drives much of the film's plot, highlighting themes of progress and competition."
 }
