@@ -1,34 +1,38 @@
 {
- "name": "Baymax",
- "handsigns": "No",
- "cards": "Yes",
- "help": "Yes",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Yes",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
- "notes": "Baymax is a central character in Disney's \"Big Hero 6,\" a healthcare robot created by Hiro's brother, Tadashi. With a soft, inflatable exterior and gentle demeanor, Baymax prioritizes the well-being of others. Throughout the film, he offers comfort and assistance to Hiro and friends, providing comic relief with his literal interpretations and endearing attempts to understand human emotions. Baymax learns and grows alongside Hiro, becoming a true hero through themes of compassion and selflessness. His dedication and humor make him a beloved part of the film.",
- "autographbulk": [
-  "images/Autographs/Baymax_Var1.png",
-  "images/Autographs/Hiro_Baymax.png",
-  "images/Autographs/Hiro_Baymax_Var1.png",
-  "images/Autographs/Hiro_Baymax_Var3.png"
- ],
- "otherbulk": [
-  "images/B18OxWzIYAAfuW3.jpg",
-  "images/4cfb41da571a7ff334e4f1501f173c67.jpg",
-  "images/76897_btrr.jpg",
-  "images/CharacterAutoTumbler.jpg",
-  "images/Wdw-pressed-penny-book-0659.jpg",
-  "images/New_Project.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Baymax.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Big Hero 6"
- ]
+  "name": "Baymax",
+  "films": [
+    "Big Hero 6"
+  ],
+  "customcolour": "#a6a6a6",
+  "picture": "images/656294814_18582104809022215_1609841754468363383_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DWTslfQDWjc/?img_index=1",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Baymax.png"
+    }
+  ],
+  "handsigns": "No",
+  "cards": "Yes",
+  "help": "Yes",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Yes",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+  "notes": "Baymax is a central character in Disney's \"Big Hero 6,\" a healthcare robot created by Hiro's brother, Tadashi. With a soft, inflatable exterior and gentle demeanor, Baymax prioritizes the well-being of others. Throughout the film, he offers comfort and assistance to Hiro and friends, providing comic relief with his literal interpretations and endearing attempts to understand human emotions. Baymax learns and grows alongside Hiro, becoming a true hero through themes of compassion and selflessness. His dedication and humor make him a beloved part of the film.",
+  "autographbulk": [
+    "images/Autographs/Baymax_Var1.png",
+    "images/Autographs/Hiro+Baymax.png",
+    "images/Autographs/Hiro+Baymax_Var1.png",
+    "images/Autographs/Hiro+Baymax_Var2.png",
+    "images/Autographs/Hiro+Baymax_Var3.png"
+  ],
+  "otherbulk": [
+    "images/B18OxWzIYAAfuW3.jpg",
+    "images/4cfb41da571a7ff334e4f1501f173c67.jpg",
+    "images/76897_btrr.jpg",
+    "images/CharacterAutoTumbler.jpg",
+    "images/Wdw-pressed-penny-book-0659.jpg",
+    "images/New_Project.jpg"
+  ]
 }
