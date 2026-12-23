@@ -1,36 +1,39 @@
 {
- "name": "Genie",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Yes",
- "merch": "Yes",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
- "notes": "The Genie is a central character in Disneys \"Aladdin,\" a magical being bound to an enchanted lamp. Known for his humor and charm, he helps Aladdin win Princess Jasmine's heart and defeat the villain Jafar. Despite his phenomenal powers, the Genie longs for freedom, adding depth to his character. Voiced by Robin Williams, he remains one of Disney's most beloved characters, providing comic relief and heart-warming moments throughout the film.",
- "autographbulk": [
-  "images/Autographs/Genie_Var1.png",
-  "images/Autographs/Genie_Var2.png",
-  "images/Autographs/Genie_Var3.png",
-  "images/Autographs/Genie_Var4.png"
- ],
- "otherbulk": [
-  "images/0ba38a7ed0494370e901c40d85c3a184.jpg",
-  "images/Images__8_.jpg",
-  "images/95698_aEWs.jpg",
-  "images/S-l1200__24_.jpg",
-  "images/99073822_3479006318779663_5321766248441184256_n.jpg",
-  "images/CharacterAutoTumbler.jpg",
-  "images/Wdw-pressed-penny-book-0659.jpg",
-  "images/CWixlUHWUAIsg7p.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Genie.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Aladdin"
- ]
+  "name": "Genie",
+  "films": [
+    "Aladdin"
+  ],
+  "colour": "Teal",
+  "picture": "images/712287363_18600606106022215_3528475733029583364_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DY9rRzBCLtN/?img_index=2",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Genie.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Yes",
+  "merch": "Yes",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line, Disney On Ice",
+  "notes": "The Genie is a central character in Disneys \"Aladdin,\" a magical being bound to an enchanted lamp. Known for his humor and charm, he helps Aladdin win Princess Jasmine's heart and defeat the villain Jafar. Despite his phenomenal powers, the Genie longs for freedom, adding depth to his character. Voiced by Robin Williams, he remains one of Disney's most beloved characters, providing comic relief and heart-warming moments throughout the film.",
+  "autographbulk": [
+    "images/Autographs/Genie_Var1.png",
+    "images/Autographs/Genie_Var2.png",
+    "images/Autographs/Genie_Var3.png",
+    "images/Autographs/Genie_Var4.png"
+  ],
+  "otherbulk": [
+    "images/0ba38a7ed0494370e901c40d85c3a184.jpg",
+    "images/Images__8_.jpg",
+    "images/95698_aEWs.jpg",
+    "images/S-l1200__24_.jpg",
+    "images/99073822_3479006318779663_5321766248441184256_n.jpg",
+    "images/CharacterAutoTumbler.jpg",
+    "images/Wdw-pressed-penny-book-0659.jpg",
+    "images/CWixlUHWUAIsg7p.png"
+  ]
 }
