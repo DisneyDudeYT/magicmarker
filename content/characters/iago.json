@@ -1,23 +1,26 @@
 {
- "name": "Iago",
- "handsigns": "Unknown",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Disney Cruise Line, Disney On Ice",
- "notes": "Iago is the wisecracking parrot from Disney’s Aladdin and the loyal companion of the villain Jafar. Clever, sarcastic, and often looking out for his own interests, Iago provides much of the film’s comic relief with his sharp tongue and exaggerated reactions. While he initially helps Jafar in his schemes to seize power, Iago later undergoes a change of heart and becomes an ally to Aladdin and his friends. Despite his selfish tendencies and constant complaints, he proves to be surprisingly brave and loyal when it matters most. His humor, personality, and redemption arc have made him one of Disney’s most memorable sidekicks.",
- "otherbulk": [
-  "images/702829972_18108828226929573_3159872489700176956_n.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Iago.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Aladdin"
- ]
+  "name": "Iago",
+  "films": [
+    "Aladdin"
+  ],
+  "colour": "Red",
+  "picture": "images/14162538061_21f8aeffe2_o (1).jpg",
+  "picturecredit": "Tricia Folger (threegroovywishes)",
+  "picturecreditlink": "https://www.flickr.com/photos/threegroovywishes/14162538061/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Iago.png"
+    }
+  ],
+  "handsigns": "Unknown",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Disney Cruise Line, Disney On Ice",
+  "notes": "Iago is the wisecracking parrot from Disney’s Aladdin and the loyal companion of the villain Jafar. Clever, sarcastic, and often looking out for his own interests, Iago provides much of the film’s comic relief with his sharp tongue and exaggerated reactions. While he initially helps Jafar in his schemes to seize power, Iago later undergoes a change of heart and becomes an ally to Aladdin and his friends. Despite his selfish tendencies and constant complaints, he proves to be surprisingly brave and loyal when it matters most. His humor, personality, and redemption arc have made him one of Disney’s most memorable sidekicks.",
+  "otherbulk": [
+    "images/702829972_18108828226929573_3159872489700176956_n.jpg"
+  ]
 }
