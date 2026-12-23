@@ -1,33 +1,36 @@
 {
- "name": "Abu",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Yes",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland",
- "notes": "Abu, Aladdin's loyal monkey companion in Disney's \"Aladdin,\" is known for his mischievous yet endearing personality. Despite his small stature, Abu's playful antics and clever wit add depth to the story, providing both comic relief and unwavering loyalty to his friend. Throughout their adventures, Abu's presence enriches the dynamic of the film, bringing joy to audiences of all ages with his charm and humor.",
- "autographbulk": [
-  "images/Autographs/Abu_Var1.png",
-  "images/Autographs/Abu_Var2.png"
- ],
- "otherbulk": [
-  "images/CWixlUHWUAIsg7p.png"
- ],
- "autographs": [
-  {
-   "picture": "images/Autographs/Abu_VarFRENCH.png",
-   "caption": "Abu's FRENCH SIGNATURE"
-  }
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Abu.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Aladdin"
- ]
+  "name": "Abu",
+  "films": [
+    "Aladdin"
+  ],
+  "colour": "Orange",
+  "picture": "images/684302753_18592159531022215_4982419568864112876_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DXzXM6nDbD7/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Abu.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Yes",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland",
+  "notes": "Abu, Aladdin's loyal monkey companion in Disney's \"Aladdin,\" is known for his mischievous yet endearing personality. Despite his small stature, Abu's playful antics and clever wit add depth to the story, providing both comic relief and unwavering loyalty to his friend. Throughout their adventures, Abu's presence enriches the dynamic of the film, bringing joy to audiences of all ages with his charm and humor.",
+  "autographs": [
+    {
+      "picture": "images/Autographs/Abu_VarFRENCH.png",
+      "caption": "Abu's FRENCH SIGNATURE"
+    }
+  ],
+  "autographbulk": [
+    "images/Autographs/Abu_Var1.png",
+    "images/Autographs/Abu_Var2.png"
+  ],
+  "otherbulk": [
+    "images/CWixlUHWUAIsg7p.png"
+  ]
 }
