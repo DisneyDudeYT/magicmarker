@@ -1,20 +1,23 @@
 {
- "name": "Monterey Jack",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort",
- "notes": "Monterey Jack, or \"Monty,\" is a character from Disney's \"Chip 'n Dale: Rescue Rangers.\" He's a large, adventurous mouse known for his strength and love of cheese. Monty provides comic relief with his clumsy antics but is fiercely loyal to his friends. His character embodies themes of loyalty, courage, and friendship, making him a beloved member of the Rescue Rangers team.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/MontereyJack.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Chip n Dale Rescue Rangers"
- ]
+  "name": "Monterey Jack",
+  "films": [
+    "Chip n Dale Rescue Rangers"
+  ],
+  "colour": "Teal",
+  "picture": "images/670284780_18587789968022215_5277211855615224596_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DXI8sRYDW7_/?img_index=2",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/MontereyJack.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort",
+  "notes": "Monterey Jack, or \"Monty,\" is a character from Disney's \"Chip 'n Dale: Rescue Rangers.\" He's a large, adventurous mouse known for his strength and love of cheese. Monty provides comic relief with his clumsy antics but is fiercely loyal to his friends. His character embodies themes of loyalty, courage, and friendship, making him a beloved member of the Rescue Rangers team."
 }
