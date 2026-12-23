@@ -1,26 +1,28 @@
 {
- "name": "Cogsworth",
- "handsigns": "No",
- "cards": "Yes",
- "help": "Yes",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
- "notes": "Cogsworth is a character in Disneys \"Beauty and the Beast,\" a punctual and fastidious clock who serves as the castle's major-domo. Despite his strict demeanor, he cares deeply for the Beast and his fellow enchanted servants. Over the course of the film, Cogsworth learns to embrace a more relaxed outlook on life. His transformation back into a human symbolizes personal growth and redemption. Cogsworth's character adds humor and depth to the story, serving as a foil to Lumière's flamboyance.",
- "autographbulk": [
-  "images/Autographs/Cogsworth_Var1.png"
- ],
- "otherbulk": [
-  "images/S-l1200__5_.webp"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Cogsworth.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Beauty and the Beast"
- ]
+  "name": "Cogsworth",
+  "films": [
+    "Beauty and the Beast"
+  ],
+  "colour": "Orange",
+  "picture": "images/7952ed235203a2fbbc5da070f2e92aa3__2_.jpg",
+  "picturecredit": "Unknown",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Cogsworth.png"
+    }
+  ],
+  "handsigns": "No",
+  "cards": "Yes",
+  "help": "Yes",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
+  "notes": "Cogsworth is a character in Disneys \"Beauty and the Beast,\" a punctual and fastidious clock who serves as the castle's major-domo. Despite his strict demeanor, he cares deeply for the Beast and his fellow enchanted servants. Over the course of the film, Cogsworth learns to embrace a more relaxed outlook on life. His transformation back into a human symbolizes personal growth and redemption. Cogsworth's character adds humor and depth to the story, serving as a foil to Lumière's flamboyance.",
+  "autographbulk": [
+    "images/Autographs/Cogsworth_Var1.png"
+  ],
+  "otherbulk": [
+    "images/S-l1200__5_.webp"
+  ]
 }
