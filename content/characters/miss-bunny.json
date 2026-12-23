@@ -1,33 +1,36 @@
 {
- "name": "Miss Bunny",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
- "notes": "Miss Bunny is a charming character from Disneys \"Bambi,\" serving as the romantic interest of the energetic young rabbit, Thumper. While her role in the film may be minor, Miss Bunny's sweet and gentle nature provides a delightful contrast to Thumper's liveliness. Their courtship adds a touch of romance to the story, showcasing tender moments between the two characters. Despite her brief appearance, Miss Bunny's presence contributes to the film's themes of love and companionship, enhancing the overall richness of the forest setting.",
- "autographbulk": [
-  "images/Autographs/MissBunny_Var2.png"
- ],
- "otherbulk": [
-  "images/CWixlUHWUAIsg7p.png",
-  "images/HXQaZUBbsAAMpx9.jpg"
- ],
- "autographs": [
-  {
-   "picture": "images/Autographs/MissBunny_Var1.png",
-   "caption": "Miss Bunny's FRENCH AUTOGRAPH"
-  }
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/MissBunny.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Bambi"
- ]
+  "name": "Miss Bunny",
+  "films": [
+    "Bambi"
+  ],
+  "colour": "Gold",
+  "picture": "images/661970257_18586225414022215_6116502682633978068_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DW3coXBDRKX/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/MissBunny.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+  "notes": "Miss Bunny is a charming character from Disneys \"Bambi,\" serving as the romantic interest of the energetic young rabbit, Thumper. While her role in the film may be minor, Miss Bunny's sweet and gentle nature provides a delightful contrast to Thumper's liveliness. Their courtship adds a touch of romance to the story, showcasing tender moments between the two characters. Despite her brief appearance, Miss Bunny's presence contributes to the film's themes of love and companionship, enhancing the overall richness of the forest setting.",
+  "autographs": [
+    {
+      "picture": "images/Autographs/MissBunny_Var1.png",
+      "caption": "Miss Bunny's FRENCH AUTOGRAPH"
+    }
+  ],
+  "autographbulk": [
+    "images/Autographs/MissBunny_Var2.png"
+  ],
+  "otherbulk": [
+    "images/CWixlUHWUAIsg7p.png",
+    "images/HXQaZUBbsAAMpx9.jpg"
+  ]
 }
