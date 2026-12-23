@@ -1,17 +1,17 @@
 {
- "name": "Hooter",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort",
- "notes": "Hooter is the small, blue, elephant-like alien and keyboardist in Captain EO. Lovable but clumsy, he’s known for his comic mishaps—often breaking equipment or tripping at critical moments. Despite his goofiness, Hooter plays a crucial role in the mission, helping EO deliver the power of music and light. His loyalty and courage shine when it matters most, making him an essential part of the crew’s success.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Captain EO"
- ]
+  "name": "Hooter",
+  "films": [
+    "Captain EO"
+  ],
+  "colour": "Teal",
+  "picture": "images/2.max-600x600_3rePVjV__1_.jpg",
+  "picturecredit": "Disney",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort",
+  "notes": "Hooter is the small, blue, elephant-like alien and keyboardist in Captain EO. Lovable but clumsy, he’s known for his comic mishaps—often breaking equipment or tripping at critical moments. Despite his goofiness, Hooter plays a crucial role in the mission, helping EO deliver the power of music and light. His loyalty and courage shine when it matters most, making him an essential part of the crew’s success."
 }
