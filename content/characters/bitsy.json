@@ -1,23 +1,26 @@
 {
- "name": "Bitsy",
- "handsigns": "Unknown",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World",
- "notes": "Bitsy is one of the four heroic felines in SuperKitties, the Disney Junior animated series. She’s a tiny, pink kitten with big energy, a fluffy tail, and a love for adventure. Despite her small size, Bitsy is fast, agile, and fearless, often zipping into action to help her friends Ginny, Buddy, and Sparks protect Kittydale from troublemakers. She’s optimistic, a little impulsive, and always eager to prove that being small doesn’t mean you can’t make a big difference. With her boundless enthusiasm and teamwork spirit, Bitsy brings heart and speed to every SuperKitties mission.",
- "otherbulk": [
-  "images/Bitsy-super-kitty-meet-greet-autograph-card__2_.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Bitsy.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Junior"
- ]
+  "name": "Bitsy",
+  "films": [
+    "Disney Junior"
+  ],
+  "colour": "Teal",
+  "picture": "images/649226019_18570307837022931_3829282441070888418_n.jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.instagram.com/p/DVmZZDnEo1o/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Bitsy.png"
+    }
+  ],
+  "handsigns": "Unknown",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World",
+  "notes": "Bitsy is one of the four heroic felines in SuperKitties, the Disney Junior animated series. She’s a tiny, pink kitten with big energy, a fluffy tail, and a love for adventure. Despite her small size, Bitsy is fast, agile, and fearless, often zipping into action to help her friends Ginny, Buddy, and Sparks protect Kittydale from troublemakers. She’s optimistic, a little impulsive, and always eager to prove that being small doesn’t mean you can’t make a big difference. With her boundless enthusiasm and teamwork spirit, Bitsy brings heart and speed to every SuperKitties mission.",
+  "otherbulk": [
+    "images/Bitsy-super-kitty-meet-greet-autograph-card__2_.jpg"
+  ]
 }
