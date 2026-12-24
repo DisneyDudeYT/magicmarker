@@ -1,30 +1,33 @@
 {
- "name": "Sofia The First",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
- "notes": "Sofia the First is the main character of the Disney Junior animated series. Overnight, she becomes a princess when her mother marries the king. Throughout the series, Sofia learns about kindness, friendship, and courage while navigating royal life. With the help of her magical amulet, she receives guidance from Disney Princesses and other magical creatures. Sofia embodies themes of kindness, resilience, and staying true to oneself, teaching young viewers valuable lessons about empathy and embracing uniqueness.",
- "autographbulk": [
-  "images/Autographs/SofiaTheFirst_Var1.png",
-  "images/Autographs/SofiaTheFirst_Var2.png",
-  "images/Autographs/SofiaTheFirst_Var3.png",
-  "images/Autographs/SofiaTheFirst_Var4.png"
- ],
- "otherbulk": [
-  "images/Princess-sofia-disney-junior-signature.jpg",
-  "images/Will_you_sign_our_yearbook_.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/SofiaTheFirst.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Junior"
- ]
+  "name": "Sofia The First",
+  "films": [
+    "Disney Junior"
+  ],
+  "customcolour": "#9b7dc7",
+  "picture": "images/772863177_18624949327022215_3939963899485954797_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DcAF_9Nq0uN/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/SofiaTheFirst.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
+  "notes": "Sofia the First is the main character of the Disney Junior animated series. Overnight, she becomes a princess when her mother marries the king. Throughout the series, Sofia learns about kindness, friendship, and courage while navigating royal life. With the help of her magical amulet, she receives guidance from Disney Princesses and other magical creatures. Sofia embodies themes of kindness, resilience, and staying true to oneself, teaching young viewers valuable lessons about empathy and embracing uniqueness.",
+  "autographbulk": [
+    "images/Autographs/SofiaTheFirst_Var1.png",
+    "images/Autographs/SofiaTheFirst_Var2.png",
+    "images/Autographs/SofiaTheFirst_Var3.png",
+    "images/Autographs/SofiaTheFirst_Var4.png"
+  ],
+  "otherbulk": [
+    "images/Princess-sofia-disney-junior-signature.jpg",
+    "images/Will_you_sign_our_yearbook_.jpg"
+  ]
 }
