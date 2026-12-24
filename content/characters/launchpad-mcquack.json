@@ -1,29 +1,32 @@
 {
- "name": "Launchpad McQuack",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
- "notes": "Launchpad McQuack is a character from Disney's animated series like \"DuckTales\" and \"Darkwing Duck.\" He's a pilot known for his adventurous spirit, piloting skills, and loyal personality. Despite his clumsiness, Launchpad provides comic relief and proves to be a valuable ally to the main characters, embodying themes of loyalty, bravery, and friendship.",
- "autographbulk": [
-  "images/Autographs/LaunchpadMcquack_Var1.png"
- ],
- "autographs": [
-  {
-   "picture": "images/Autographs/LaunchpadMcquack_VarFRENCH.png",
-   "caption": "Launchpad McQuack's FRENCH SIGNATURE"
-  }
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/LaunchpadMcquack.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Darkwing Duck"
- ]
+  "name": "Launchpad McQuack",
+  "films": [
+    "Darkwing Duck",
+    "Ducktales"
+  ],
+  "colour": "Orange",
+  "picture": "images/49498763672_3a59b54f46_z__1_.jpg",
+  "picturecredit": "Unknown",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/LaunchpadMcquack.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+  "notes": "Launchpad McQuack is a character from Disney's animated series like \"DuckTales\" and \"Darkwing Duck.\" He's a pilot known for his adventurous spirit, piloting skills, and loyal personality. Despite his clumsiness, Launchpad provides comic relief and proves to be a valuable ally to the main characters, embodying themes of loyalty, bravery, and friendship.",
+  "autographs": [
+    {
+      "picture": "images/Autographs/LaunchpadMcquack_VarFRENCH.png",
+      "caption": "Launchpad McQuack's FRENCH SIGNATURE"
+    }
+  ],
+  "autographbulk": [
+    "images/Autographs/LaunchpadMcquack_Var1.png"
+  ]
 }
