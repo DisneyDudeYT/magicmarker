@@ -1,3 +1,7 @@
 {
- "name": "Dumbo"
+  "name": "Dumbo",
+  "description": "\"Dumbo\" is a classic Disney animated film released in 1941, telling the story of a young elephant with oversized ears who learns to fly with the help of a magical feather. Despite facing ridicule and adversity, Dumbo discovers that his unique ability is his greatest strength. With its touching story, memorable characters, and iconic moments, \"Dumbo\" has remained a beloved favorite for generations of viewers.",
+  "banner": "images/tumblr_moyvjvCR2f1rcb0d2o1_500.png",
+  "logo": "images/Logos/8EguaRIh7SFcWNyUj4KT4sqWtgf.png",
+  "customcolour": "#969696"
 }
