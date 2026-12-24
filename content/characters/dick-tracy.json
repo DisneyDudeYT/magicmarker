@@ -1,17 +1,17 @@
 {
- "name": "Dick Tracy",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World",
- "notes": "Dick Tracy is a fearless and sharp-witted detective from the classic comic strip and Disney’s 1990 film Dick Tracy. Recognized by his iconic yellow trench coat and fedora, he is devoted to upholding justice in a city plagued by ruthless criminals. With his signature two-way radio watch and keen investigative skills, he takes on notorious villains like Big Boy Caprice, Flattop, and the enigmatic Blank. Despite the dangers of his profession, he remains unwavering in his mission to clean up the streets while balancing his relationship with Tess Trueheart and mentoring the streetwise Kid.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Dick Tracy"
- ]
+  "name": "Dick Tracy",
+  "films": [
+    "Dick Tracy"
+  ],
+  "colour": "Gold",
+  "picture": "images/EXlC75nXsAAVGXE__1_.jpg",
+  "picturecredit": "Unknown",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World",
+  "notes": "Dick Tracy is a fearless and sharp-witted detective from the classic comic strip and Disney’s 1990 film Dick Tracy. Recognized by his iconic yellow trench coat and fedora, he is devoted to upholding justice in a city plagued by ruthless criminals. With his signature two-way radio watch and keen investigative skills, he takes on notorious villains like Big Boy Caprice, Flattop, and the enigmatic Blank. Despite the dangers of his profession, he remains unwavering in his mission to clean up the streets while balancing his relationship with Tess Trueheart and mentoring the streetwise Kid."
 }
