@@ -1,3 +1,7 @@
 {
- "name": "Fantasia"
+  "name": "Fantasia",
+  "description": "Fantasia is a groundbreaking Disney animated film released in 1940, combining classical music with stunning, imaginative animation. Featuring a series of segments set to iconic compositions, the film includes memorable moments like Mickey Mouse as the Sorcerer’s Apprentice and the dramatic Night on Bald Mountain. Each sequence tells its own visual story, blending music and art in a unique way. Fantasia is celebrated for its innovation, creativity, and its lasting influence on animation and music appreciation.",
+  "banner": "images/fantasia-characters-moonlight-magic-dvc-party-dca-disneyland-resort-california-398.jpg",
+  "logo": "images/Logos/3R2aI5wnomS9CxA88wjPpjm5ixE.png",
+  "customcolour": "#32528c"
 }
