@@ -1,3 +1,7 @@
 {
- "name": "Encanto"
+  "name": "Encanto",
+  "description": "Encanto is a Disney animated film released in 2021, set in a magical Colombian village. It tells the story of the Madrigal family, who are each blessed with unique magical gifts—except for Mirabel, the only seemingly ordinary member. When the family’s miracle begins to falter, Mirabel discovers she may be the one to save it. Filled with vibrant animation, memorable characters, and songs like \"We Don’t Talk About Bruno,\" Encanto is a heartwarming tale about family, self-discovery, and embracing individuality.",
+  "banner": "images/Encanto-Characters.png",
+  "logo": "images/Logos/ycRmJIpQgOvWW8JOpGbuYz6z91W.png",
+  "customcolour": "#9cb06d"
 }
