@@ -1,29 +1,31 @@
 {
- "name": "Fancy Nancy",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
- "notes": "Fancy Nancy is a young girl with a vibrant imagination and a love for all things fancy. Throughout her series, she showcases creativity and individuality, teaching valuable lessons about self-expression and friendship. Fancy Nancy encourages young viewers to embrace their imagination and celebrate their uniqueness.",
- "autographbulk": [
-  "images/Autographs/FancyNancy_Var1.png",
-  "images/Autographs/FancyNancy_Var2.png"
- ],
- "otherbulk": [
-  "images/C61C037C-62C2-4E23-A4CA-394A947A14FD-718x1024__2_.jpeg",
-  "images/New_Project__72_.png",
-  "images/Will_you_sign_our_yearbook_.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/FancyNancy.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Junior"
- ]
+  "name": "Fancy Nancy",
+  "films": [
+    "Disney Junior"
+  ],
+  "colour": "Gold",
+  "picture": "images/40907904993_3164f0d553_b__1_.jpg",
+  "picturecredit": "Unknown",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/FancyNancy.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
+  "notes": "Fancy Nancy is a young girl with a vibrant imagination and a love for all things fancy. Throughout her series, she showcases creativity and individuality, teaching valuable lessons about self-expression and friendship. Fancy Nancy encourages young viewers to embrace their imagination and celebrate their uniqueness.",
+  "autographbulk": [
+    "images/Autographs/FancyNancy_Var1.png",
+    "images/Autographs/FancyNancy_Var2.png"
+  ],
+  "otherbulk": [
+    "images/C61C037C-62C2-4E23-A4CA-394A947A14FD-718x1024__2_.jpeg",
+    "images/New_Project__72_.png",
+    "images/Will_you_sign_our_yearbook_.jpg"
+  ]
 }
