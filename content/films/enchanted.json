@@ -1,3 +1,7 @@
 {
- "name": "Enchanted"
+  "name": "Enchanted",
+  "description": "\"Enchanted\" is a Disney live-action/animated musical fantasy film released in 2007. It follows the story of Giselle, a traditional animated princess who is banished from her animated kingdom to real-world New York City by an evil queen. In New York, Giselle experiences culture shock and discovers the complexities of love and relationships, ultimately finding herself torn between her fairy tale ideals and the realities of the modern world. Filled with whimsical charm, catchy songs, and delightful performances, \"Enchanted\" is a heartwarming and humorous twist on classic fairy tales.",
+  "banner": "images/Giselle-Disneyland-After-Dark-Princess-Nite-22.webp",
+  "logo": "images/Logos/wiarvt1EdxZW9nCNBOp6kIph8p0.png",
+  "colour": "Blue"
 }
