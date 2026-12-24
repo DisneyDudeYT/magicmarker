@@ -1,30 +1,33 @@
 {
- "name": "Doc McStuffins",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
- "notes": "Doc McStuffins is the main character in the animated series of the same name. She's a young girl who aspires to be a doctor like her mother and cares for her toy patients using her magical stethoscope. Doc teaches valuable lessons about health, wellness, and empathy, embodying themes of imagination and compassion.",
- "autographbulk": [
-  "images/Autographs/DocMcstuffins_Var1.png",
-  "images/Autographs/DocMcstuffins_Var2.png",
-  "images/Autographs/DocMcstuffins_Var3.png"
- ],
- "otherbulk": [
-  "images/C61C037C-62C2-4E23-A4CA-394A947A14FD-718x1024__2_.jpeg",
-  "images/New_Project__72_.png",
-  "images/Will_you_sign_our_yearbook_.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/DocMcstuffins.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Junior"
- ]
+  "name": "Doc McStuffins",
+  "films": [
+    "Disney Junior"
+  ],
+  "customcolour": "#c77dc7",
+  "picture": "images/774350255_1371120434457172_7166626620743779354_n.jpg",
+  "picturecredit": "disneycharacterfun",
+  "picturecreditlink": "https://www.instagram.com/p/Db_UrH4m8hq/?img_index=4",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/DocMcstuffins.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
+  "notes": "Doc McStuffins is the main character in the animated series of the same name. She's a young girl who aspires to be a doctor like her mother and cares for her toy patients using her magical stethoscope. Doc teaches valuable lessons about health, wellness, and empathy, embodying themes of imagination and compassion.",
+  "autographbulk": [
+    "images/Autographs/DocMcstuffins_Var1.png",
+    "images/Autographs/DocMcstuffins_Var2.png",
+    "images/Autographs/DocMcstuffins_Var3.png"
+  ],
+  "otherbulk": [
+    "images/C61C037C-62C2-4E23-A4CA-394A947A14FD-718x1024__2_.jpeg",
+    "images/New_Project__72_.png",
+    "images/Will_you_sign_our_yearbook_.jpg"
+  ]
 }
