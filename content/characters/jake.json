@@ -1,30 +1,33 @@
 {
- "name": "Jake",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
- "notes": "Jake is the leader of a group of young pirates in Disney Junior's \"Jake and the Never Land Pirates.\" Throughout the series, he shows bravery, resourcefulness, and teamwork as they embark on adventures in Never Land, outsmarting Captain Hook and solving puzzles. Jake's character teaches valuable lessons about friendship, loyalty, and adventure, making him a beloved role model for children.",
- "autographbulk": [
-  "images/Autographs/Jake_Var1.png",
-  "images/Autographs/Jake_Var2.png",
-  "images/Autographs/Jake_Var3.png",
-  "images/Autographs/Jake_Var4.png",
-  "images/Autographs/Jake_Var5.png"
- ],
- "otherbulk": [
-  "images/21_Pirates.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Jake.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Junior"
- ]
+  "name": "Jake",
+  "films": [
+    "Disney Junior"
+  ],
+  "colour": "Red",
+  "picture": "images/32626903008_540cb0161c_b__1_.jpg",
+  "picturecredit": "Loren Javier",
+  "picturecreditlink": "https://www.flickr.com/photos/lorenjavier/6764004589",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Jake.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Disney Cruise Line",
+  "notes": "Jake is the leader of a group of young pirates in Disney Junior's \"Jake and the Never Land Pirates.\" Throughout the series, he shows bravery, resourcefulness, and teamwork as they embark on adventures in Never Land, outsmarting Captain Hook and solving puzzles. Jake's character teaches valuable lessons about friendship, loyalty, and adventure, making him a beloved role model for children.",
+  "autographbulk": [
+    "images/Autographs/Jake_Var1.png",
+    "images/Autographs/Jake_Var2.png",
+    "images/Autographs/Jake_Var3.png",
+    "images/Autographs/Jake_Var4.png",
+    "images/Autographs/Jake_Var5.png"
+  ],
+  "otherbulk": [
+    "images/21_Pirates.jpg"
+  ]
 }
