@@ -1,3 +1,7 @@
 {
- "name": "Ducktales"
+  "name": "Ducktales",
+  "description": "\"DuckTales\" is a beloved animated series that first aired in 1987. It chronicles the adventures of the wealthy and adventurous Scrooge McDuck, along with his grandnephews Huey, Dewey, and Louie. Together, they travel the globe in search of treasure, encountering daring escapades, colorful characters, and thrilling mysteries along the way. With its humor, exciting storytelling, and memorable characters like Launchpad McQuack and Mrs. Beakley, \"DuckTales\" has captured the hearts of audiences for generations. Its enduring popularity has led to spin-offs, comics, video games, and a rebooted animated series that continues the legacy of adventure and excitement.",
+  "banner": "images/9247901975_7025a05571_b.jpg",
+  "logo": "images/Logos/jYcADcfsxfIvxRDATGX3KuBpoie.png",
+  "colour": "Orange"
 }
