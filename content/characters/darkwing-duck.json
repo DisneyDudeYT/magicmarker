@@ -1,23 +1,26 @@
 {
- "name": "Darkwing Duck",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
- "notes": "Darkwing Duck is the alter ego of Drake Mallard, a superhero crimefighter in the animated series of the same name. With his sidekick Launchpad McQuack and daughter Gosalyn, Darkwing battles villains in St. Canard, using his wit and catchphrase, \"Let's get dangerous!\" Despite his occasional bumbling, Darkwing Duck embodies themes of heroism and justice, standing up for what's right in Disney's animated universe.",
- "autographbulk": [
-  "images/Autographs/DarkwingDuck_Var1.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/DarkwingDuck.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Darkwing Duck"
- ]
+  "name": "Darkwing Duck",
+  "films": [
+    "Darkwing Duck"
+  ],
+  "colour": "Purple",
+  "picture": "images/670429587_18581804860021354_5845354302569503207_n.jpg",
+  "picturecredit": "themeparkcharacterquest",
+  "picturecreditlink": "https://www.instagram.com/p/DXD_JegDBcd/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/DarkwingDuck.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris",
+  "notes": "Darkwing Duck is the alter ego of Drake Mallard, a superhero crimefighter in the animated series of the same name. With his sidekick Launchpad McQuack and daughter Gosalyn, Darkwing battles villains in St. Canard, using his wit and catchphrase, \"Let's get dangerous!\" Despite his occasional bumbling, Darkwing Duck embodies themes of heroism and justice, standing up for what's right in Disney's animated universe.",
+  "autographbulk": [
+    "images/Autographs/DarkwingDuck_Var1.png"
+  ]
 }
