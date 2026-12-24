@@ -1,3 +1,7 @@
 {
- "name": "Doug"
+  "name": "Doug",
+  "description": "Doug is an animated television series created by Jim Jinkins, following the everyday adventures of Doug Funnie, an imaginative and somewhat awkward 11-year-old boy living in the town of Bluffington. Through his journal entries and daydreams, Doug navigates school, friendships, family life and his growing feelings for his classmate Patti Mayonnaise. Alongside his best friend Skeeter Valentine and his dog Porkchop, Doug experiences the challenges of growing up, often imagining himself as his superhero alter ego, Quailman. The series explores childhood, self-confidence, relationships and the ups and downs of everyday life.",
+  "banner": "images/456979d48434f9c44c47f774d7daf43e.jpg",
+  "logo": "images/Logos/DougDropShadow.svg",
+  "customcolour": "#9cb06d"
 }
