@@ -1,3 +1,7 @@
 {
- "name": "Duffy and Friends"
+  "name": "Duffy and Friends",
+  "description": "Duffy and Friends are a group of adorable characters created by Disney for their theme parks. Led by Duffy, a teddy bear, the group includes ShellieMay, Gelatoni, StellaLou, CookieAnn, 'Olu Mel, and others. Loved for their cute appearances, they've become popular characters at Disney parks worldwide, with merchandise and meet-and-greet opportunities available.",
+  "banner": "images/fcc14630-44ce-11ed-bf6c-7c705ebc6239 (1).jpg",
+  "logo": "images/Logos/logo_duffy.svg",
+  "customcolour": "#7a6758"
 }
