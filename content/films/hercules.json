@@ -1,3 +1,7 @@
 {
- "name": "Hercules"
+  "name": "Hercules",
+  "description": "Hercules is a Disney animated film released in 1997, inspired by Greek mythology. The story follows Hercules, the son of Zeus, who is transformed into a mortal and must prove himself as a true hero. With the help of his mentor Phil, a wise but grumpy satyr, and his love interest Meg, a sarcastic and independent woman, Hercules embarks on a journey to regain his divine powers and save Mount Olympus from the villainous Hades. Filled with action, humor, and unforgettable songs like \"Go the Distance,\" Hercules is a vibrant tale of self-discovery, bravery, and destiny.",
+  "banner": "images/7084348809_654fcc09a0_b.jpg",
+  "logo": "images/Logos/7a0oetlqIFmGroUGddrgEVvEekz.svg",
+  "colour": "Orange"
 }
