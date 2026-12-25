@@ -1,35 +1,38 @@
 {
- "name": "Figment",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Yes",
- "stamp": "Yes",
- "photopass": "Unknown",
- "merch": "Yes",
- "places": "Walt Disney World",
- "notes": "Figment is a beloved purple dragon mascot of Epcot's Imagination! pavilion at Walt Disney World Resort. Known for his mischievous charm, Figment embodies the power of creativity and imagination. Originally featured in the Journey Into Imagination attraction, he has become a cherished character, appearing in merchandise and meet-and-greet opportunities at Epcot.",
- "autographbulk": [
-  "images/Autographs/Figment_Var1.png",
-  "images/Autographs/Dreamfinder_Figment.png",
-  "images/Autographs/Dreamfinder_Figment_Var1.png",
-  "images/Autographs/Dreamfinder_Figment_Var2.png"
- ],
- "otherbulk": [
-  "images/S-l400__3_.jpg",
-  "images/S-l1600__2_.jpg",
-  "images/IMG_6837__1_.jpg",
-  "images/Chaussures-miniatures-disney-figment-001.webp",
-  "images/M52813714047_2.webp",
-  "images/CharacterAutoTumbler.jpg",
-  "images/Wdw-pressed-penny-book-0659.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Figment.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Figment",
+  "films": [
+    "Disney Parks"
+  ],
+  "customcolour": "#a57cc2",
+  "picture": "images/2023-wdw-epcot-journey-into-imagination-with-figment-meet-and-greet-1-4-scaled.jpg",
+  "picturecredit": "MickeyBlog",
+  "picturecreditlink": "https://mickeyblog.com/2023/11/13/videos-disney-is-teasing-a-possible-figment-announcement/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Figment.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Yes",
+  "stamp": "Yes",
+  "photopass": "Unknown",
+  "merch": "Yes",
+  "places": "Walt Disney World",
+  "notes": "Figment is a beloved purple dragon mascot of Epcot's Imagination! pavilion at Walt Disney World Resort. Known for his mischievous charm, Figment embodies the power of creativity and imagination. Originally featured in the Journey Into Imagination attraction, he has become a cherished character, appearing in merchandise and meet-and-greet opportunities at Epcot.",
+  "autographbulk": [
+    "images/Autographs/Figment_Var1.png",
+    "images/Autographs/Dreamfinder+Figment.png",
+    "images/Autographs/Dreamfinder+Figment_Var1.png",
+    "images/Autographs/Dreamfinder+Figment_Var2.png"
+  ],
+  "otherbulk": [
+    "images/S-l400__3_.jpg",
+    "images/S-l1600__2_.jpg",
+    "images/IMG_6837__1_.jpg",
+    "images/Chaussures-miniatures-disney-figment-001.webp",
+    "images/M52813714047_2.webp",
+    "images/CharacterAutoTumbler.jpg",
+    "images/Wdw-pressed-penny-book-0659.jpg"
+  ]
 }
