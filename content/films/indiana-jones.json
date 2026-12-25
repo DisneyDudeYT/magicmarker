@@ -1,3 +1,7 @@
 {
- "name": "Indiana Jones"
+  "name": "Indiana Jones",
+  "description": "\"Indiana Jones\" is a popular film franchise created by George Lucas and directed by Steven Spielberg. It follows the adventures of Dr. Henry \"Indiana\" Jones Jr., an archaeologist and adventurer, as he searches for ancient artifacts while facing various villains and supernatural threats. The franchise includes four films, starting with \"Raiders of the Lost Ark\" in 1981, and features Harrison Ford in the iconic role of Indiana Jones.",
+  "banner": "images/indiana-jones-epic-stunt-spectacular-00.avif",
+  "logo": "images/Logos/Indiana_Jones_logo.svg.webp",
+  "customcolour": "#7a6758"
 }
