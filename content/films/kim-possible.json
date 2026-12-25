@@ -1,3 +1,7 @@
 {
- "name": "Kim Possible"
+  "name": "Kim Possible",
+  "description": "\"Kim Possible\" is an animated series (2002-2007) about a high school student who is also a crime-fighting secret agent. With her sidekick Ron Stoppable and his pet naked mole rat Rufus, Kim balances battling villains and navigating teenage life. Known for its action, comedy, and strong female lead, the show has a dedicated fanbase and has inspired movies, games, and merchandise.",
+  "banner": "images/20180811_121030-Th.jpg",
+  "logo": "images/Logos/3HByrE3gM2s1pbqDRKAmP2I5Pix.png",
+  "colour": "Orange"
 }
