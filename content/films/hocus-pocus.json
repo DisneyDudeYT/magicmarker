@@ -1,3 +1,7 @@
 {
- "name": "Hocus Pocus"
+  "name": "Hocus Pocus",
+  "description": "\"Hocus Pocus\" is a cult classic Halloween film released in 1993. It follows the story of three witches, the Sanderson sisters, who are resurrected in modern-day Salem, Massachusetts, on Halloween night. Max Dennison, a teenager, accidentally awakens the witches while exploring an abandoned house with his sister Dani and their friend Allison. With the help of a talking cat named Binx, who was once a boy under the witches' curse, the trio must stop the witches from becoming immortal by sunrise.",
+  "banner": "images/maxresdefault (33).jpg",
+  "logo": "images/Logos/9VfFM5cNPI5g57BqArZqpe2hOZX.png",
+  "customcolour": "#735aad"
 }
