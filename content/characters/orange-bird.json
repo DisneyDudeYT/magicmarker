@@ -1,17 +1,17 @@
 {
- "name": "Orange Bird",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "The Orange Bird is a beloved character associated with Magic Kingdom's Sunshine Tree Terrace. Originally created in the 1970s, it quickly became an iconic symbol of Adventureland. With its cheerful appearance, the Orange Bird adds a touch of whimsy and nostalgia to the park experience.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Orange Bird",
+  "films": [
+    "Disney Parks"
+  ],
+  "colour": "Orange",
+  "picture": "images/855053377_1723407805810550_2060910158602044774_n.jpg",
+  "picturecredit": "Disney",
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "The Orange Bird is a beloved character associated with Magic Kingdom's Sunshine Tree Terrace. Originally created in the 1970s, it quickly became an iconic symbol of Adventureland. With its cheerful appearance, the Orange Bird adds a touch of whimsy and nostalgia to the park experience."
 }
