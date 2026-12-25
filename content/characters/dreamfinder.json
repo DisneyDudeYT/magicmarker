@@ -1,25 +1,28 @@
 {
- "name": "Dreamfinder",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "Dreamfinder is an iconic character associated with the original Journey Into Imagination attraction at Epcot. He's a whimsical inventor who explores the realms of imagination with his sidekick, Figment the dragon. Although no longer featured in the attraction, Dreamfinder remains beloved by Disney Parks fans for his creativity and charm.",
- "autographbulk": [
-  "images/Autographs/Dreamfinder_Figment.png",
-  "images/Autographs/Dreamfinder_Figment_Var1.png",
-  "images/Autographs/Dreamfinder_Figment_Var2.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Dreamfinder.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Dreamfinder",
+  "films": [
+    "Disney Parks"
+  ],
+  "colour": "Blue",
+  "picture": "images/e7817fccb15bc1c688d5e92d56e04fcf.jpg",
+  "picturecredit": "Loren Javier",
+  "picturecreditlink": "https://au.pinterest.com/pin/460422761876154428/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Dreamfinder.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "Dreamfinder is an iconic character associated with the original Journey Into Imagination attraction at Epcot. He's a whimsical inventor who explores the realms of imagination with his sidekick, Figment the dragon. Although no longer featured in the attraction, Dreamfinder remains beloved by Disney Parks fans for his creativity and charm.",
+  "autographbulk": [
+    "images/Autographs/Dreamfinder+Figment.png",
+    "images/Autographs/Dreamfinder+Figment_Var1.png",
+    "images/Autographs/Dreamfinder+Figment_Var2.png"
+  ]
 }
