@@ -1,3 +1,7 @@
 {
- "name": "Holiday"
+  "name": "Holiday",
+  "description": "During holiday seasons at Disney Parks, you can meet iconic characters like Santa Claus and Mrs Claus during Christmas celebrations, and Mr. and Mrs Easter Bunny during Easter festivities. These characters greet guests, pose for photos, and spread festive joy throughout the park.",
+  "banner": "images/New Project - 2026-12-26T095654.229.png",
+  "logo": "images/Logos/Holiday.png",
+  "colour": "Red"
 }
