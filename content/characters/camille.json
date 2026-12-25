@@ -1,20 +1,23 @@
 {
- "name": "Camille",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Paris",
- "notes": "La Troupe Royale is an enchanting street performance duo at Disneyland Paris, featuring Camille and Albert, two royal jesters with boundless charm and theatrical flair. Camille, spirited and full of wit, dazzles guests with her lively storytelling and playful banter, while Albert, the whimsical and slightly clumsy partner, wins hearts with his comedic antics and endearing personality. Together, they bring laughter and joy to the royal courtyards, engaging guests of all ages in their delightful, interactive performances. Their costumes, reminiscent of classic medieval jesters, and their infectious energy create a magical atmosphere that immerses visitors in the wonder of Disney storytelling.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Camille_Var1.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Camille",
+  "films": [
+    "Disney Parks"
+  ],
+  "colour": "Pink",
+  "picture": "images/GExcuqYXsAAxlbh (1).jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/C2kNEY_IYYe/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Camille_Var1.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Paris",
+  "notes": "La Troupe Royale is an enchanting street performance duo at Disneyland Paris, featuring Camille and Albert, two royal jesters with boundless charm and theatrical flair. Camille, spirited and full of wit, dazzles guests with her lively storytelling and playful banter, while Albert, the whimsical and slightly clumsy partner, wins hearts with his comedic antics and endearing personality. Together, they bring laughter and joy to the royal courtyards, engaging guests of all ages in their delightful, interactive performances. Their costumes, reminiscent of classic medieval jesters, and their infectious energy create a magical atmosphere that immerses visitors in the wonder of Disney storytelling."
 }
