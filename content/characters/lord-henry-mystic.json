@@ -1,23 +1,26 @@
 {
- "name": "Lord Henry Mystic",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Hong Kong Disneyland",
- "notes": "Lord Henry Mystic is an eccentric and wealthy adventurer, explorer, and collector who resides in Mystic Manor at Hong Kong Disneyland. A member of the Society of Explorers and Adventurers (S.E.A.), he has travelled the world gathering extraordinary artefacts and unusual treasures, which he displays throughout his magnificent home. Accompanied by his beloved pet monkey, Albert, Henry is fascinated by the history and mysteries behind his collection. His curiosity and passion for discovery are reflected in every room of the manor, where his remarkable discoveries tell stories of faraway lands, ancient civilisations, and the wonders of the world.",
- "autographbulk": [
-  "images/Autographs/LordHenryMystic_Var1.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/LordHenryMystic.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Lord Henry Mystic",
+  "films": [
+    "Disney Parks"
+  ],
+  "customcolour": "#802445",
+  "picture": "images/733448203_18611814610022215_5505399670149785316_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DafhgTADZet/?img_index=1",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/LordHenryMystic.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Hong Kong Disneyland",
+  "notes": "Lord Henry Mystic is an eccentric and wealthy adventurer, explorer, and collector who resides in Mystic Manor at Hong Kong Disneyland. A member of the Society of Explorers and Adventurers (S.E.A.), he has travelled the world gathering extraordinary artefacts and unusual treasures, which he displays throughout his magnificent home. Accompanied by his beloved pet monkey, Albert, Henry is fascinated by the history and mysteries behind his collection. His curiosity and passion for discovery are reflected in every room of the manor, where his remarkable discoveries tell stories of faraway lands, ancient civilisations, and the wonders of the world.",
+  "autographbulk": [
+    "images/Autographs/LordHenryMystic_Var1.png"
+  ]
 }
