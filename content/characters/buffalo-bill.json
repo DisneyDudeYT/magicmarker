@@ -1,26 +1,29 @@
 {
- "name": "Buffalo Bill",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Paris",
- "notes": "Buffalo Bill is the charismatic host and central figure of \"Buffalo Bill's Wild West Show\" at Disneyland Paris. This captivating live entertainment experience immerses guests in the excitement and adventure of the American frontier with thrilling stunts, horseback riding, and re-enactments of Wild West scenes. As the master of ceremonies, Buffalo Bill guides the audience through an unforgettable journey filled with action, humor, and the spirit of the Old West.",
- "autographbulk": [
-  "images/Autographs/BuffaloBill_Var1.png"
- ],
- "otherbulk": [
-  "images/Screenshot_2024-05-03_151348.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/BuffaloBill.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Buffalo Bill",
+  "films": [
+    "Disney Parks"
+  ],
+  "colour": "Gold",
+  "picture": "images/6119088296_7162b6f14f_b_(1).jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/BuffaloBill.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Paris",
+  "notes": "Buffalo Bill is the charismatic host and central figure of \"Buffalo Bill's Wild West Show\" at Disneyland Paris. This captivating live entertainment experience immerses guests in the excitement and adventure of the American frontier with thrilling stunts, horseback riding, and re-enactments of Wild West scenes. As the master of ceremonies, Buffalo Bill guides the audience through an unforgettable journey filled with action, humor, and the spirit of the Old West.",
+  "autographbulk": [
+    "images/Autographs/BuffaloBill_Var1.png"
+  ],
+  "otherbulk": [
+    "images/Screenshot_2024-05-03_151348.png"
+  ]
 }
