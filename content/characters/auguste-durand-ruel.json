@@ -1,26 +1,29 @@
 {
- "name": "Auguste Durand-Ruel",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Paris",
- "notes": "Little is known about Auguste, except that he is a good friend of William Cody, AKA Buffalo Bill.",
- "autographbulk": [
-  "images/Autographs/AugusteDurandRuel_Var1.png"
- ],
- "otherbulk": [
-  "images/Screenshot_2024-05-03_151348.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/AugusteDurandRuel.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Auguste Durand-Ruel",
+  "films": [
+    "Disney Parks"
+  ],
+  "customcolour": "#383838",
+  "picture": "images/6118422345_912b0ab441_b_(1).jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/AugusteDurandRuel.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Paris",
+  "notes": "Little is known about Auguste, except that he is a good friend of William Cody, AKA Buffalo Bill.",
+  "autographbulk": [
+    "images/Autographs/AugusteDurandRuel_Var1.png"
+  ],
+  "otherbulk": [
+    "images/Screenshot_2024-05-03_151348.png"
+  ]
 }
