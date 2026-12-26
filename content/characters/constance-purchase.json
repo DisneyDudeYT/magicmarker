@@ -1,21 +1,23 @@
 {
- "name": "Constance Purchase",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "Constance Purchase can sometimes be found on Main Street USA, in the Magic Kingdom at Walt Disney World.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/ConstancePurchase.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks",
-  "Disney Parks"
- ]
+  "name": "Constance Purchase",
+  "films": [
+    "Disney Parks"
+  ],
+  "colour": "Purple",
+  "picture": "images/27502454470_261493ac7b_b_(1).jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/ConstancePurchase.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "Constance Purchase can sometimes be found on Main Street USA, in the Magic Kingdom at Walt Disney World."
 }
