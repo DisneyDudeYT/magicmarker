@@ -1,17 +1,18 @@
 {
- "name": "Captain Mary Oceaneer",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "Captain Mary Oceaneer is an adventurous sea captain and explorer from Disney Cruise Line’s Oceaneer Club, where she serves as a guide for young guests discovering the wonders of the ocean. Inspired by the spirit of exploration and adventure, Mary encourages children to use their imagination, learn about the sea, and embark on exciting activities. With her confident personality and enthusiasm for discovery, she introduces young adventurers to the world of sailing, ocean life, and maritime exploration, making every voyage an opportunity for fun and learning.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Captain Mary Oceaneer",
+  "films": [
+    "Disney Parks"
+  ],
+  "customcolour": "#243880",
+  "picture": "images/541010811_18497692534070450_6334464442086611357_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DN_7Xq4keJK/",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "Captain Mary Oceaneer is an adventurous sea captain and explorer from Disney Cruise Line’s Oceaneer Club, where she serves as a guide for young guests discovering the wonders of the ocean. Inspired by the spirit of exploration and adventure, Mary encourages children to use their imagination, learn about the sea, and embark on exciting activities. With her confident personality and enthusiasm for discovery, she introduces young adventurers to the world of sailing, ocean life, and maritime exploration, making every voyage an opportunity for fun and learning."
 }
