@@ -1,26 +1,29 @@
 {
- "name": "Annie Oakley",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Paris",
- "notes": "Annie Oakley is a legendary sharpshooter and performer featured in \"Buffalo Bill's Wild West Show\" at Disneyland Paris. Renowned for her marksmanship skills and captivating stage presence, Oakley brings an electrifying energy to the show as she demonstrates her talent with rifles and engages the audience with her charisma. As one of the iconic characters in the Wild West spectacle, Annie Oakley adds excitement and authenticity to the immersive experience, transporting guests back to the thrilling era of the American frontier.",
- "autographbulk": [
-  "images/Autographs/AnnieOakley_Var1.png"
- ],
- "otherbulk": [
-  "images/Screenshot_2024-05-03_151348.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/AnnieOakley.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Annie Oakley",
+  "films": [
+    "Disney Parks"
+  ],
+  "colour": "Blue",
+  "picture": "images/6118530833_535449c9f2_b.jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/AnnieOakley.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Paris",
+  "notes": "Annie Oakley is a legendary sharpshooter and performer featured in \"Buffalo Bill's Wild West Show\" at Disneyland Paris. Renowned for her marksmanship skills and captivating stage presence, Oakley brings an electrifying energy to the show as she demonstrates her talent with rifles and engages the audience with her charisma. As one of the iconic characters in the Wild West spectacle, Annie Oakley adds excitement and authenticity to the immersive experience, transporting guests back to the thrilling era of the American frontier.",
+  "autographbulk": [
+    "images/Autographs/AnnieOakley_Var1.png"
+  ],
+  "otherbulk": [
+    "images/Screenshot_2024-05-03_151348.png"
+  ]
 }
