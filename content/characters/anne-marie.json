@@ -1,20 +1,22 @@
 {
- "name": "Anne Marie",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disney Cruise Line",
- "notes": "Anne Marie is a central character in Disney Dreams: An Enchanted Classic, a stage show performed on Disney Cruise Line. She is a young girl who struggles to believe in the power of dreams and magic. With the help of Disney characters, including Peter Pan, she embarks on a journey through classic Disney stories, learning valuable lessons about courage, love, and believing in herself. As the show unfolds, Anne Marie gains confidence and discovers that dreams really do come true when you believe in them.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/AnneMarie.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Anne Marie",
+  "films": [
+    "Disney Parks"
+  ],
+  "colour": "Gold",
+  "picture": "images/E0bba7_e5eb170dd20245859d070e73c216efce_mv2_d_3456_5184_s_4_2.jpg",
+  "picturecredit": "Unknown",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/AnneMarie.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disney Cruise Line",
+  "notes": "Anne Marie is a central character in Disney Dreams: An Enchanted Classic, a stage show performed on Disney Cruise Line. She is a young girl who struggles to believe in the power of dreams and magic. With the help of Disney characters, including Peter Pan, she embarks on a journey through classic Disney stories, learning valuable lessons about courage, love, and believing in herself. As the show unfolds, Anne Marie gains confidence and discovers that dreams really do come true when you believe in them."
 }
