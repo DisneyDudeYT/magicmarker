@@ -1,17 +1,18 @@
 {
- "name": "John Progress",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort",
- "notes": "John Progress is a patriotic and optimistic character from Disney's Carousel of Progress, an iconic attraction showcasing technological advancements across decades. As the host and narrator, John takes audiences through a series of vignettes highlighting innovations that improve everyday life, all while sharing heartfelt moments with his family. With his warm voice and witty commentary, John embodies the spirit of progress and the belief that “there’s a great big beautiful tomorrow” on the horizon. His role celebrates human ingenuity and the evolving joys of modern living.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "John Progress",
+  "films": [
+    "Disney Parks"
+  ],
+  "customcolour": "#2d5c39",
+  "picture": "images/473579869_18485782759021354_1289962446667920114_n_(1).jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DVltHZ-FNSG/?img_index=1",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort",
+  "notes": "John Progress is a patriotic and optimistic character from Disney's Carousel of Progress, an iconic attraction showcasing technological advancements across decades. As the host and narrator, John takes audiences through a series of vignettes highlighting innovations that improve everyday life, all while sharing heartfelt moments with his family. With his warm voice and witty commentary, John embodies the spirit of progress and the belief that “there’s a great big beautiful tomorrow” on the horizon. His role celebrates human ingenuity and the evolving joys of modern living."
 }
