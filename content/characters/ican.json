@@ -1,17 +1,17 @@
 {
- "name": "iCan",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "iCan was a mobile robot equipped with sensors and screens that allowed him to interact with guests in real-time. He could move around, make jokes, play games, and engage in conversations, creating memorable experiences for visitors exploring Future World. iCan was known for his charming personality and ability to entertain guests of all ages. While he's no longer part of the regular entertainment lineup at Epcot, he's remembered fondly by those who had the chance to interact with him during their visits to the park.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "iCan",
+  "films": [
+    "Disney Parks"
+  ],
+  "colour": "Blue",
+  "picture": "images/C-6UqIvXsAAdIbk_(1).jpg",
+  "picturecredit": "Unknown",
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "iCan was a mobile robot equipped with sensors and screens that allowed him to interact with guests in real-time. He could move around, make jokes, play games, and engage in conversations, creating memorable experiences for visitors exploring Future World. iCan was known for his charming personality and ability to entertain guests of all ages. While he's no longer part of the regular entertainment lineup at Epcot, he's remembered fondly by those who had the chance to interact with him during their visits to the park."
 }
