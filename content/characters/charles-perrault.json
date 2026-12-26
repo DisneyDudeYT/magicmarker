@@ -1,20 +1,23 @@
 {
- "name": "Charles Perrault",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Paris",
- "notes": "Charles Perrault is the wealthy 17th century French author who brought to life such characters as Cinderella and Sleeping Beauty.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/CharlesPerrault.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Charles Perrault",
+  "films": [
+    "Disney Parks"
+  ],
+  "colour": "Red",
+  "picture": "images/5842716069_a3dc9322dd_b_(1).jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/CharlesPerrault.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Paris",
+  "notes": "Charles Perrault is the wealthy 17th century French author who brought to life such characters as Cinderella and Sleeping Beauty."
 }
