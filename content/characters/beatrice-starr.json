@@ -1,20 +1,23 @@
 {
- "name": "Beatrice Starr",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "Lively and comical, Beatrice is part of the suffragette movement on Main Street USA, who along with her other quirky friends, campaign against Mayor Weaver!",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/BeatriceStar.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Beatrice Starr",
+  "films": [
+    "Disney Parks"
+  ],
+  "colour": "Blue",
+  "picture": "images/47487750901_4e09e16629_b_(1).jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/BeatriceStar.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "Lively and comical, Beatrice is part of the suffragette movement on Main Street USA, who along with her other quirky friends, campaign against Mayor Weaver!"
 }
