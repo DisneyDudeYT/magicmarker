@@ -1,20 +1,23 @@
 {
- "name": "LuLu The Bug Lady",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "Lulu the Bug Lady only makes rare appearances at special events at Walt Disney World. You'll always hear her saying that she is searching for, \"The secret sacred, lunar moth of the deep, deep, deep jungle.\"",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/LuLuTheBugLady.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "LuLu The Bug Lady",
+  "films": [
+    "Disney Parks"
+  ],
+  "colour": "Pink",
+  "picture": "images/9473899588_e20cabc956_b_(1).jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/LuLuTheBugLady.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "Lulu the Bug Lady only makes rare appearances at special events at Walt Disney World. You'll always hear her saying that she is searching for, \"The secret sacred, lunar moth of the deep, deep, deep jungle.\""
 }
