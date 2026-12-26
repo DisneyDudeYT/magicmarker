@@ -1,17 +1,17 @@
 {
- "name": "Jules Verne",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Paris",
- "notes": "Jules Verne is the celebrated French author and visionary whose literary works inspire several attractions and experiences at Disneyland Paris, particularly in Discoveryland. Best known for novels such as Twenty Thousand Leagues Under the Sea, Around the World in Eighty Days, and From the Earth to the Moon, Verne imagined extraordinary adventures involving exploration, science, and futuristic inventions. His influence is reflected throughout the land’s retro-futuristic aesthetic, blending Victorian-era machinery with imaginative visions of the future. His legacy celebrates curiosity, discovery, and the boundless possibilities of adventure.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Jules Verne",
+  "films": [
+    "Disney Parks"
+  ],
+  "customcolour": "#a6a6a6",
+  "picture": "images/637718118_18409131409122733_5890144087795137277_n.jpg",
+  "picturecredit": "Unknown",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Paris",
+  "notes": "Jules Verne is the celebrated French author and visionary whose literary works inspire several attractions and experiences at Disneyland Paris, particularly in Discoveryland. Best known for novels such as Twenty Thousand Leagues Under the Sea, Around the World in Eighty Days, and From the Earth to the Moon, Verne imagined extraordinary adventures involving exploration, science, and futuristic inventions. His influence is reflected throughout the land’s retro-futuristic aesthetic, blending Victorian-era machinery with imaginative visions of the future. His legacy celebrates curiosity, discovery, and the boundless possibilities of adventure."
 }
