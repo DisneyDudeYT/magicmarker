@@ -1,27 +1,30 @@
 {
- "name": "Mr Easter Bunny",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World",
- "notes": "Mr. Easter Bunny is a seasonal character who appears at various Disney Parks during Easter celebrations. Dressed in a colourful waistcoat and often accompanied by Mrs. Easter Bunny, he welcomes guests for special meet-and-greet opportunities and festive photographs. As a cheerful ambassador of the Easter season, he celebrates the holiday with his playful personality and traditional Easter charm. His appearances are typically limited to seasonal events, where he brings a touch of springtime magic to the parks alongside other Easter-themed characters.",
- "autographbulk": [
-  "images/Autographs/MrEasterBunny_Var1.png"
- ],
- "otherbulk": [
-  "images/GJcIlzsWcAArE9V.jpg",
-  "images/12674583_10153318793175981_1581956071_n.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/MrEasterBunny.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Holiday"
- ]
+  "name": "Mr Easter Bunny",
+  "films": [
+    "Holiday"
+  ],
+  "customcolour": "#82ad78",
+  "picture": "images/490431596_18499684054040885_5937277209696526788_n.jpg",
+  "picturecredit": "coheteboy",
+  "picturecreditlink": "https://www.instagram.com/p/DIsR61ixETR/?img_index=2",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/MrEasterBunny.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World",
+  "notes": "Mr. Easter Bunny is a seasonal character who appears at various Disney Parks during Easter celebrations. Dressed in a colourful waistcoat and often accompanied by Mrs. Easter Bunny, he welcomes guests for special meet-and-greet opportunities and festive photographs. As a cheerful ambassador of the Easter season, he celebrates the holiday with his playful personality and traditional Easter charm. His appearances are typically limited to seasonal events, where he brings a touch of springtime magic to the parks alongside other Easter-themed characters.",
+  "autographbulk": [
+    "images/Autographs/MrEasterBunny_Var1.png"
+  ],
+  "otherbulk": [
+    "images/GJcIlzsWcAArE9V.jpg",
+    "images/12674583_10153318793175981_1581956071_n.jpg"
+  ]
 }
