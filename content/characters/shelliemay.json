@@ -1,33 +1,36 @@
 {
- "name": "ShellieMay",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Yes",
- "merch": "Yes",
- "places": "Disneyland Resort, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
- "notes": "ShellieMay is a character from the Duffy and Friends franchise at Disney Parks, known as Duffy's best friend. Originating in Tokyo DisneySea, she's often portrayed as a teddy bear created by Minnie Mouse. With her sweet demeanor and pink fur, ShellieMay has become a beloved character in Disney parks worldwide, inspiring merchandise and stories.",
- "autographbulk": [
-  "images/Autographs/ShellieMay_Var1.png",
-  "images/Autographs/ShellieMay_Var2.png"
- ],
- "otherbulk": [
-  "images/784cd8c2a5c3e4b2da3226343b31adf2.jpg",
-  "images/610590702_18372191221088274_4601174086073066465_n.jpg",
-  "images/607130800_18371788162088274_7832244584870796044_n.jpg",
-  "images/589147022_18547605712062253_880439884377167490_n.jpg",
-  "images/118011_PpEz.jpg",
-  "images/S-l1600_-_2026-12-12T124443.237.webp",
-  "images/99073822_3479006318779663_5321766248441184256_n.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/ShellieMay.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Duffy and Friends"
- ]
+  "name": "ShellieMay",
+  "films": [
+    "Duffy and Friends"
+  ],
+  "customcolour": "#243880",
+  "picture": "images/499918544_18400423204128683_3903998032791798099_n.jpg",
+  "picturecredit": "djav67",
+  "picturecreditlink": "https://www.instagram.com/p/DKAGTD_OSc9/?img_index=5",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/ShellieMay.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Yes",
+  "merch": "Yes",
+  "places": "Disneyland Resort, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+  "notes": "ShellieMay is a character from the Duffy and Friends franchise at Disney Parks, known as Duffy's best friend. Originating in Tokyo DisneySea, she's often portrayed as a teddy bear created by Minnie Mouse. With her sweet demeanor and pink fur, ShellieMay has become a beloved character in Disney parks worldwide, inspiring merchandise and stories.",
+  "autographbulk": [
+    "images/Autographs/ShellieMay_Var1.png",
+    "images/Autographs/ShellieMay_Var2.png"
+  ],
+  "otherbulk": [
+    "images/784cd8c2a5c3e4b2da3226343b31adf2.jpg",
+    "images/610590702_18372191221088274_4601174086073066465_n.jpg",
+    "images/607130800_18371788162088274_7832244584870796044_n.jpg",
+    "images/589147022_18547605712062253_880439884377167490_n.jpg",
+    "images/118011_PpEz.jpg",
+    "images/S-l1600_-_2026-12-12T124443.237.webp",
+    "images/99073822_3479006318779663_5321766248441184256_n.jpg"
+  ]
 }
