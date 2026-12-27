@@ -1,17 +1,17 @@
 {
- "name": "Beagle Boys",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort",
- "notes": "The Beagle Boys are a gang of comical villains in Disney's Duck universe. With their distinctive black masks and numbered red shirts, they're known for their bumbling attempts at crime, often targeting banks and wealth. Led by Ma Beagle, they provide comic relief with their persistent but ultimately unsuccessful schemes, frequently thwarted by Scrooge McDuck and his family. Despite their criminal activities, they remain popular characters, adding humor and mischief to Disney stories.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Ducktales"
- ]
+  "name": "Beagle Boys",
+  "films": [
+    "Ducktales"
+  ],
+  "colour": "Red",
+  "picture": "images/images (24).jpg",
+  "picturecredit": "Unknown",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort",
+  "notes": "The Beagle Boys are a gang of comical villains in Disney's Duck universe. With their distinctive black masks and numbered red shirts, they're known for their bumbling attempts at crime, often targeting banks and wealth. Led by Ma Beagle, they provide comic relief with their persistent but ultimately unsuccessful schemes, frequently thwarted by Scrooge McDuck and his family. Despite their criminal activities, they remain popular characters, adding humor and mischief to Disney stories."
 }
