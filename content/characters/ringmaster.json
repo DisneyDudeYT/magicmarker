@@ -1,20 +1,23 @@
 {
- "name": "Ringmaster",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Tokyo Disney Resort",
- "notes": "The Dumbo Ringmaster is the flamboyant leader of the circus where Dumbo performs. With his commanding presence and top hat, he oversees the acts and orchestrates performances. Initially seeing Dumbo as a novelty, he later recognizes Dumbo's talent for flying, promoting him to the circus's star attraction. Despite his authoritative demeanor, the Ringmaster plays a significant role in Dumbo's journey, contributing to his eventual success and acceptance.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Ringmaster.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Dumbo"
- ]
+  "name": "Ringmaster",
+  "films": [
+    "Dumbo"
+  ],
+  "colour": "Purple",
+  "picture": "images/14498714885_24378b3601_b_(1).jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Ringmaster.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Tokyo Disney Resort",
+  "notes": "The Dumbo Ringmaster is the flamboyant leader of the circus where Dumbo performs. With his commanding presence and top hat, he oversees the acts and orchestrates performances. Initially seeing Dumbo as a novelty, he later recognizes Dumbo's talent for flying, promoting him to the circus's star attraction. Despite his authoritative demeanor, the Ringmaster plays a significant role in Dumbo's journey, contributing to his eventual success and acceptance."
 }
