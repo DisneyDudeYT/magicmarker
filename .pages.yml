@@ -23,6 +23,8 @@ content:
       - { name: picturecaption, label: Picture caption, type: string }
       - { name: picturecredit, label: Photo credit (name), type: string }
       - { name: picturecreditlink, label: Photo credit link, type: string }
+      - { name: cropx, label: "Photo crop: left or right", type: select, options: { values: [Left, Centre, Right] } }
+      - { name: cropy, label: "Photo crop: up or down", type: select, options: { values: [Top, Upper, Centre, Lower, Bottom] } }
       - name: mainautographs
         label: Main Autographs (add a second for characters with two)
         type: object
@@ -73,6 +75,8 @@ content:
           - { name: picturecaption, label: Picture caption, type: string }
           - { name: picturecredit, label: Photo credit (name), type: string }
           - { name: picturecreditlink, label: Photo credit link, type: string }
+          - { name: cropx, label: "Photo crop: left or right", type: select, options: { values: [Left, Centre, Right] } }
+          - { name: cropy, label: "Photo crop: up or down", type: select, options: { values: [Top, Upper, Centre, Lower, Bottom] } }
           - name: mainautographs
             label: Main Autographs (add a second for characters with two)
             type: object
@@ -127,10 +131,20 @@ content:
       - { name: name, label: Film name, type: string, required: true }
       - { name: description, label: Short description, type: text }
       - { name: banner, label: Banner picture, type: image }
+      - { name: cropx, label: "Banner crop: left or right", type: select, options: { values: [Left, Centre, Right] } }
+      - { name: cropy, label: "Banner crop: up or down", type: select, options: { values: [Top, Upper, Centre, Lower, Bottom] } }
       - { name: bannercaption, label: Banner caption, type: string }
       - { name: logo, label: Film logo, type: image }
       - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
       - { name: customcolour, label: "Custom tile colour (like #6f3fbd)", type: string }
+  - name: imagefixes
+    label: Image fixes
+    type: file
+    path: data/imagefixes.json
+    list: { collapsible: { collapsed: false, summary: "{fields.from}" } }
+    fields:
+      - { name: from, label: "Broken picture path (copy it from the image check page, like images/old.png)", type: string }
+      - { name: to, label: Correct picture, type: image }
   - name: settings
     label: Site settings
     type: file
