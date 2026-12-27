@@ -1,0 +1,26 @@
+{
+  "name": "Pegasus",
+  "films": [
+    "Hercules"
+  ],
+  "customcolour": "#a6a6a6",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Pegasus.png"
+    }
+  ],
+  "handsigns": "Unknown",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Unknown",
+  "notes": "Pegasus is a magical flying horse from Disney’s Hercules, created by Zeus as a companion for his son. With his large wings, playful personality, and mischievous sense of humour, Pegasus becomes Hercules’ loyal friend and travelling companion. Although he cannot speak, he communicates through expressive gestures and reactions, often displaying jealousy and affection towards those close to Hercules. He accompanies Hercules throughout his adventures, helping him face dangers and supporting him on his journey to becoming a true hero.",
+  "autographbulk": [
+    "images/Autographs/Hercules+Pegasus.png"
+  ],
+  "otherbulk": [
+    "images/Dhs-disney-animation-hercules-pegasus-1024x768.webp"
+  ]
+}
