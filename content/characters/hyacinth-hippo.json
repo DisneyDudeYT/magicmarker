@@ -1,20 +1,23 @@
 {
- "name": "Hyacinth Hippo",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
- "notes": "Hyacinth Hippo is a character from Disney's \"Fantasia,\" known for her elegant ballet performance in the \"Dance of the Hours\" segment. Despite her size, she dances with grace and adds humor to the scene as she navigates the challenges of the ballet. Her portrayal challenges stereotypes and celebrates uniqueness, making her a beloved character from the film.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/HyacinthHippo.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Fantasia"
- ]
+  "name": "Hyacinth Hippo",
+  "films": [
+    "Fantasia"
+  ],
+  "customcolour": "#cf70c3",
+  "picture": "images/651450446_18096434221982200_250750425511765862_n.jpg",
+  "picturecredit": "coheteboy",
+  "picturecreditlink": "https://www.instagram.com/p/CrRiQSrv5zN/?img_index=2",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/HyacinthHippo.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+  "notes": "Hyacinth Hippo is a character from Disney's \"Fantasia,\" known for her elegant ballet performance in the \"Dance of the Hours\" segment. Despite her size, she dances with grace and adds humor to the scene as she navigates the challenges of the ballet. Her portrayal challenges stereotypes and celebrates uniqueness, making her a beloved character from the film."
 }
