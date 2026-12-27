@@ -2,8 +2,13 @@
   "name": "Donald Duck",
   "films": [
     "Mickey and Friends",
-    "Ducktales"
+    "Ducktales",
+    "The Three Caballeros"
   ],
+  "colour": "Blue",
+  "picture": "images/8301144738_4fa4733729_b_(1).jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
   "mainautographs": [
     {
       "picture": "images/Autographs/Donald.png"
