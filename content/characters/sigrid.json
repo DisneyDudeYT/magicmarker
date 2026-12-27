@@ -1,23 +1,26 @@
 {
- "name": "Sigrid",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "Sigrid is a Norwegian storyteller who appears at EPCOT’s Norway Pavilion during the holiday season. Dressed in traditional Norwegian clothing, she shares stories and folklore surrounding Christmas traditions in Norway, introducing guests to the country’s festive customs and legends. Through her storytelling and friendly personality, Sigrid helps bring Norwegian holiday traditions to life, offering visitors a glimpse into the folklore and celebrations that make Christmas in Norway unique.",
- "autographbulk": [
-  "images/Autographs/Sigrid_Julienissen.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Sigrid.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Holiday"
- ]
+  "name": "Sigrid",
+  "films": [
+    "Holiday"
+  ],
+  "colour": "Red",
+  "picture": "images/15799729969_205ed383ee_b_(1).jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Sigrid.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "Sigrid is a Norwegian storyteller who appears at EPCOT’s Norway Pavilion during the holiday season. Dressed in traditional Norwegian clothing, she shares stories and folklore surrounding Christmas traditions in Norway, introducing guests to the country’s festive customs and legends. Through her storytelling and friendly personality, Sigrid helps bring Norwegian holiday traditions to life, offering visitors a glimpse into the folklore and celebrations that make Christmas in Norway unique.",
+  "autographbulk": [
+    "images/Autographs/Sigrid+Julienissen.png"
+  ]
 }
