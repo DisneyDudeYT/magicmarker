@@ -1,20 +1,23 @@
 {
- "name": "Oaken",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
- "notes": "Oaken is the friendly and enthusiastic owner of Wandering Oaken’s Trading Post and Sauna in Disney’s Frozen. A cheerful travelling merchant, he sells a variety of supplies and outdoor equipment to visitors exploring the mountains near Arendelle. Known for his distinctive greeting, \"Yoo-hoo!\", Oaken is welcoming and helpful, although he can become firm when dealing with difficult customers. He encounters Anna when she stops at his shop in search of winter clothing and supplies during her journey to find Elsa. Despite his brief appearance, Oaken’s humour and memorable personality make him a distinctive character in the story.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Oaken.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Frozen"
- ]
+  "name": "Oaken",
+  "films": [
+    "Frozen"
+  ],
+  "customcolour": "#456341",
+  "picture": "images/HZ03ZPBW4AA_0Ph.jpg",
+  "picturecredit": "Cave0fWonders",
+  "picturecreditlink": "https://x.com/Cave0fWonders/status/2133922710036025537",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Oaken.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line, Disney On Ice",
+  "notes": "Oaken is the friendly and enthusiastic owner of Wandering Oaken’s Trading Post and Sauna in Disney’s Frozen. A cheerful travelling merchant, he sells a variety of supplies and outdoor equipment to visitors exploring the mountains near Arendelle. Known for his distinctive greeting, \"Yoo-hoo!\", Oaken is welcoming and helpful, although he can become firm when dealing with difficult customers. He encounters Anna when she stops at his shop in search of winter clothing and supplies during her journey to find Elsa. Despite his brief appearance, Oaken’s humour and memorable personality make him a distinctive character in the story."
 }
