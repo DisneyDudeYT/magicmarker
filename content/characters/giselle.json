@@ -1,23 +1,26 @@
 {
- "name": "Giselle",
- "handsigns": "Unknown",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World",
- "notes": "Giselle is the optimistic princess from Disney's \"Enchanted,\" transported from her fairy tale world to real-life New York City. Throughout the film, her fish-out-of-water experiences lead to humorous and heart-warming moments as she navigates the complexities of the real world with her belief in true love. Giselle's character embodies innocence, kindness, and resilience, serving as a beacon of hope and positivity in both her animated and live-action worlds.",
- "otherbulk": [
-  "images/2090d8c8ef6f5b5e43c97702c8826eb7.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Giselle.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Enchanted"
- ]
+  "name": "Giselle",
+  "films": [
+    "Enchanted"
+  ],
+  "customcolour": "#a6a6a6",
+  "picture": "images/631727262_18093632738051668_2426026605114760747_n.jpg",
+  "picturecredit": "magicbyali",
+  "picturecreditlink": "https://www.instagram.com/p/DU44gTTFVCr/?img_index=6",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Giselle.png"
+    }
+  ],
+  "handsigns": "Unknown",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World",
+  "notes": "Giselle is the optimistic princess from Disney's \"Enchanted,\" transported from her fairy tale world to real-life New York City. Throughout the film, her fish-out-of-water experiences lead to humorous and heart-warming moments as she navigates the complexities of the real world with her belief in true love. Giselle's character embodies innocence, kindness, and resilience, serving as a beacon of hope and positivity in both her animated and live-action worlds.",
+  "otherbulk": [
+    "images/2090d8c8ef6f5b5e43c97702c8826eb7.jpg"
+  ]
 }
