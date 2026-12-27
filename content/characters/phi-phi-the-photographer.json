@@ -1,20 +1,23 @@
 {
- "name": "Phi Phi The Photographer",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort",
- "notes": "Phi Phi just loves celebrities, and can always be found wandering around Buena Vista Street, ready to snap those exclusive shots for the Buena Vista Bugle!",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/PhiPhiThePhotographer.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Disney Parks"
- ]
+  "name": "Phi Phi The Photographer",
+  "films": [
+    "Disney Parks"
+  ],
+  "colour": "Pink",
+  "picture": "images/7691049738_6d29dffe7c_b_(1).jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/PhiPhiThePhotographer.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort",
+  "notes": "Phi Phi just loves celebrities, and can always be found wandering around Buena Vista Street, ready to snap those exclusive shots for the Buena Vista Bugle!"
 }
