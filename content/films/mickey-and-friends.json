@@ -1,3 +1,7 @@
 {
- "name": "Mickey and Friends"
+  "name": "Mickey and Friends",
+  "description": "\"Mickey and Friends\" is a beloved series of animated adventures featuring Disney's most iconic characters. Central to the group is Mickey Mouse, the cheerful and resourceful leader, along with his loyal dog Pluto. Minnie Mouse, Mickey's kind-hearted and fashionable girlfriend, often joins in the fun. The cast also includes Goofy, the clumsy yet lovable friend; Donald Duck, the short-tempered but good-hearted pal; and Daisy Duck, Donald's sophisticated and caring girlfriend. Together, these characters embark on a variety of adventures, showcasing timeless themes of friendship, loyalty, and fun. Their stories, filled with humor and heart, continue to charm audiences of all ages, cementing their place as cultural icons in the world of animation.",
+  "banner": "images/WDW-Fab-5-Castle.jpg",
+  "logo": "images/Logos/mickey-friends.png",
+  "colour": "Red"
 }
