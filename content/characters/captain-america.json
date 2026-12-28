@@ -1,28 +1,31 @@
 {
- "name": "Captain America",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Yes",
- "merch": "Yes",
- "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
- "notes": "Captain America, also known as Steve Rogers, is a superhero in the Marvel Cinematic Universe and Marvel Comics. Originally a frail young man, he is transformed into a super-soldier during World War II. He wields a vibranium shield and embodies courage and patriotism. Portrayed by Chris Evans in the MCU, Captain America is a key member of the Avengers, known for his strong sense of justice and leadership.",
- "autographbulk": [
-  "images/Autographs/CaptainAmerica_Var1.png",
-  "images/Autographs/CaptainAmerica_Var2.png",
-  "images/Autographs/CaptainAmerica_Var3.png"
- ],
- "otherbulk": [
-  "images/705988636_18394550548088274_5319098024293239765_n.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/CaptainAmerica.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Marvel"
- ]
+  "name": "Captain America",
+  "films": [
+    "Marvel"
+  ],
+  "customcolour": "#40608f",
+  "picture": "images/735002966_18372033955227401_4384671708296632231_n.jpg",
+  "picturecredit": "memories.at.disney",
+  "picturecreditlink": "https://www.instagram.com/p/DacRKiNFPeb/?img_index=9",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/CaptainAmerica.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Yes",
+  "merch": "Yes",
+  "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+  "notes": "Captain America, also known as Steve Rogers, is a superhero in the Marvel Cinematic Universe and Marvel Comics. Originally a frail young man, he is transformed into a super-soldier during World War II. He wields a vibranium shield and embodies courage and patriotism. Portrayed by Chris Evans in the MCU, Captain America is a key member of the Avengers, known for his strong sense of justice and leadership.",
+  "autographbulk": [
+    "images/Autographs/CaptainAmerica_Var1.png",
+    "images/Autographs/CaptainAmerica_Var2.png",
+    "images/Autographs/CaptainAmerica_Var3.png"
+  ],
+  "otherbulk": [
+    "images/705988636_18394550548088274_5319098024293239765_n.jpg"
+  ]
 }
