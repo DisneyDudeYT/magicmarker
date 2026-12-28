@@ -1,29 +1,32 @@
 {
- "name": "Angel",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney On Ice",
- "notes": "Angel, also known as Experiment 624, is a character from the \"Lilo & Stitch\" franchise. She is a pink, female counterpart to Stitch and was created by Dr. Jumba Jookiba. Angel has the ability to sing a song that turns reformed experiments back to their evil ways. Despite this, she reforms herself and becomes Stitch's love interest. Known for her sweet and caring nature, Angel plays a key role in helping Stitch and the other experiments understand the true meaning of family and loyalty.",
- "autographbulk": [
-  "images/Autographs/Angel_Var1.png",
-  "images/Autographs/Angel_Var2.png",
-  "images/Autographs/Angel_Var3.png"
- ],
- "otherbulk": [
-  "images/CWixlUHWUAIsg7p.png",
-  "images/HKTyZO-b0AAEukG.jpg"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Angel.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Lilo and Stitch"
- ]
+  "name": "Angel",
+  "films": [
+    "Lilo and Stitch"
+  ],
+  "customcolour": "#e09bdd",
+  "picture": "images/478077850_18394868470097637_6911017407939035432_n.jpg",
+  "picturecredit": "MezzoMiki",
+  "picturecreditlink": "https://www.instagram.com/p/DF7k1J5SxQ8/?img_index=2",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Angel.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney On Ice",
+  "notes": "Angel, also known as Experiment 624, is a character from the \"Lilo & Stitch\" franchise. She is a pink, female counterpart to Stitch and was created by Dr. Jumba Jookiba. Angel has the ability to sing a song that turns reformed experiments back to their evil ways. Despite this, she reforms herself and becomes Stitch's love interest. Known for her sweet and caring nature, Angel plays a key role in helping Stitch and the other experiments understand the true meaning of family and loyalty.",
+  "autographbulk": [
+    "images/Autographs/Angel_Var1.png",
+    "images/Autographs/Angel_Var2.png",
+    "images/Autographs/Angel_Var3.png"
+  ],
+  "otherbulk": [
+    "images/CWixlUHWUAIsg7p.png",
+    "images/HKTyZO-b0AAEukG.jpg"
+  ]
 }
