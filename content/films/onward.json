@@ -1,3 +1,7 @@
 {
- "name": "Onward"
+  "name": "Onward",
+  "description": "\"Onward\" is a Disney-Pixar animated film released in 2020, set in a suburban fantasy world where magic once existed but has since faded. The story follows two elf brothers, Ian and Barley Lightfoot, who embark on a quest to bring back their late father for one day using a magical staff and a spell. When the spell goes wrong and only half of their father is revived, the brothers must race against time to complete the spell and spend precious moments with him. Along the way, they encounter mythical creatures, face challenges, and discover the true meaning of family and brotherhood. With its heartfelt story, humor, and rich world-building, \"Onward\" explores themes of grief, growing up, and the bonds that connect us.",
+  "banner": "images/pf2345432.jpg",
+  "logo": "images/Logos/zyyCmHROCGeBmIGX0sVbspmBEyv.png",
+  "colour": "Blue"
 }
