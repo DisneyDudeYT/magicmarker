@@ -1,3 +1,7 @@
 {
- "name": "Maleficent"
+  "name": "Maleficent",
+  "description": "\"Maleficent\" is a captivating live-action fantasy film released by Disney in 2014, inspired by their classic animated feature \"Sleeping Beauty.\" The film reimagines the story from the perspective of the iconic villain, Maleficent, brilliantly portrayed by Angelina Jolie. It explores her backstory, revealing the events that shaped her into the formidable sorceress audiences know. As the narrative unfolds, themes of betrayal, redemption, and the complexity of human nature are intricately woven into the storyline. \"Maleficent\" offers a fresh perspective on a beloved fairy tale character, challenging perceptions and adding depth to her portrayal.",
+  "banner": "images/maleficent-from-the-2014-movie-in-the-parks-v0-2toax8y2qiof1.webp",
+  "logo": "images/Logos/d2E2dUOib2TheI5UUqEmO6xT9v4.png",
+  "customcolour": "#423b47"
 }
