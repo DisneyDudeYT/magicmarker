@@ -1,20 +1,23 @@
 {
- "name": "Black Panther - Shuri",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
- "notes": "Shuri is a prominent character in the Marvel Cinematic Universe and Marvel Comics. She is the younger sister of T'Challa (Black Panther) and the princess of Wakanda. A brilliant scientist and inventor, Shuri is responsible for much of Wakanda's advanced technology, including the upgrades to the Black Panther suit. Portrayed by Letitia Wright in the MCU, Shuri is known for her intelligence, innovation, and wit. She plays a crucial role in battles, using her technological prowess to aid her brother and the Avengers. Shuri's character embodies ingenuity, resilience, and the forward-thinking spirit of Wakanda.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/BlackPanther_Var2.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Marvel"
- ]
+  "name": "Black Panther - Shuri",
+  "films": [
+    "Marvel"
+  ],
+  "customcolour": "#383838",
+  "picture": "images/651472875_18156771514434613_474922305542849878_n (2).jpg",
+  "picturecredit": "disneycharacterfun",
+  "picturecreditlink": "https://www.instagram.com/p/DVzeJXQD6id/?img_index=10",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/BlackPanther_Var2.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+  "notes": "Shuri is a prominent character in the Marvel Cinematic Universe and Marvel Comics. She is the younger sister of T'Challa (Black Panther) and the princess of Wakanda. A brilliant scientist and inventor, Shuri is responsible for much of Wakanda's advanced technology, including the upgrades to the Black Panther suit. Portrayed by Letitia Wright in the MCU, Shuri is known for her intelligence, innovation, and wit. She plays a crucial role in battles, using her technological prowess to aid her brother and the Avengers. Shuri's character embodies ingenuity, resilience, and the forward-thinking spirit of Wakanda."
 }
