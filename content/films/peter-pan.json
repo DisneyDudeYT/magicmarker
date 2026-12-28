@@ -1,3 +1,7 @@
 {
- "name": "Peter Pan"
+  "name": "Peter Pan",
+  "description": "\"Peter Pan\" is a classic Disney animated film released in 1953, based on J.M. Barrie's play about the boy who never grows up. The story follows Peter Pan, a mischievous and adventurous boy who lives in the magical world of Neverland, where he leads a group of Lost Boys. One night, Peter visits London and whisks Wendy Darling and her brothers, John and Michael, off to Neverland, where they encounter mermaids, pirates, and the infamous Captain Hook. The film explores themes of childhood, imagination, and the tension between growing up and remaining forever young. With its enchanting characters, memorable songs like \"You Can Fly,\" and timeless appeal, \"Peter Pan\" has become one of Disney's most beloved and enduring animated films.",
+  "banner": "images/9507671029_2b427e504c_b.jpg",
+  "logo": "images/Logos/cJyiBS3NrkrywfVJnvQdjY60UmM.png",
+  "customcolour": "#9cb06d"
 }
