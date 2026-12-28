@@ -1,3 +1,7 @@
 {
- "name": "Kingdom Hearts"
+  "name": "Kingdom Hearts",
+  "description": "\"Kingdom Hearts\" is an action role-playing game series developed by Square Enix in collaboration with Disney, first released in 2002. The game blends characters and worlds from Disney films with original characters and elements from the \"Final Fantasy\" series. The story follows Sora, a young boy who wields a magical weapon called the Keyblade, as he embarks on a quest to stop creatures known as the Heartless from consuming worlds. Along the way, he teams up with iconic Disney characters like Donald Duck and Goofy, traveling through various Disney-inspired worlds, including those from \"The Lion King,\" \"Aladdin,\" and \"Pirates of the Caribbean.\" The series explores deep themes of friendship, light versus darkness, and the strength of the heart, with its complex narrative, crossover appeal, and engaging gameplay making it a favorite among fans of both Disney and \"Final Fantasy.\"",
+  "banner": "images/maxresdefault (34).jpg",
+  "logo": "images/Logos/Kingdom-Hearts-Logo.png",
+  "colour": "Red"
 }
