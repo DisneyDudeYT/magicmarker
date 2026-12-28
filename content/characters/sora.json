@@ -1,20 +1,23 @@
 {
- "name": "Sora",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "Sora is the main protagonist of the \"Kingdom Hearts\" video game series. He is a cheerful and brave young boy chosen to wield the Keyblade, a powerful weapon that can combat darkness and unlock worlds. Throughout the series, Sora embarks on adventures across various Disney and original worlds, fighting Heartless, Nobodies, and other enemies while seeking to protect his friends, Riku and Kairi. Sora is known for his unwavering optimism, strong sense of friendship, and determination to overcome any challenge. His character is deeply connected to the themes of light versus darkness, friendship, and self-discovery.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Sora.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Kingdom Hearts"
- ]
+  "name": "Sora",
+  "films": [
+    "Kingdom Hearts"
+  ],
+  "colour": "Red",
+  "picture": "images/709206114_18361742143236986_181588542581111906_n.jpg",
+  "picturecredit": "EveryCharacter.com",
+  "picturecreditlink": "https://www.instagram.com/p/DY4wlgaiMBw/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Sora.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "Sora is the main protagonist of the \"Kingdom Hearts\" video game series. He is a cheerful and brave young boy chosen to wield the Keyblade, a powerful weapon that can combat darkness and unlock worlds. Throughout the series, Sora embarks on adventures across various Disney and original worlds, fighting Heartless, Nobodies, and other enemies while seeking to protect his friends, Riku and Kairi. Sora is known for his unwavering optimism, strong sense of friendship, and determination to overcome any challenge. His character is deeply connected to the themes of light versus darkness, friendship, and self-discovery."
 }
