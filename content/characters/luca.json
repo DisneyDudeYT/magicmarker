@@ -1,23 +1,26 @@
 {
- "name": "Luca",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort",
- "notes": "Luca is the main character from Disney and Pixar's film \"Luca.\" He is a young sea monster who can transform into a human when he is on land. Curious and adventurous, Luca dreams of exploring the human world beyond his underwater home. With his friend Alberto, another sea monster, Luca experiences life on the Italian Riviera, learning about friendship, acceptance, and self-discovery. Luca's journey is filled with fun, challenges, and the pursuit of his dreams.",
- "autographbulk": [
-  "images/Autographs/Luca_Var1.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Luca.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Luca"
- ]
+  "name": "Luca",
+  "films": [
+    "Luca"
+  ],
+  "colour": "Teal",
+  "picture": "images/473275043_18481434622022931_4941621430153109943_n.jpg",
+  "picturecredit": "CharacterCentral",
+  "picturecreditlink": "https://www.charactercentral.net/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Luca.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort",
+  "notes": "Luca is the main character from Disney and Pixar's film \"Luca.\" He is a young sea monster who can transform into a human when he is on land. Curious and adventurous, Luca dreams of exploring the human world beyond his underwater home. With his friend Alberto, another sea monster, Luca experiences life on the Italian Riviera, learning about friendship, acceptance, and self-discovery. Luca's journey is filled with fun, challenges, and the pursuit of his dreams.",
+  "autographbulk": [
+    "images/Autographs/Luca_Var1.png"
+  ]
 }
