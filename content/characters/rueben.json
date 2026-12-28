@@ -1,20 +1,23 @@
 {
- "name": "Rueben",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
- "notes": "Rueben, also known as Experiment 625, is a character from Disney's \"Lilo & Stitch\" franchise. He is a genetically engineered experiment created by Dr. Jumba Jookiba, just like Stitch, and shares the same abilities, including super strength and agility. However, Rueben is lazy and prefers making sandwiches over causing chaos. Despite his lack of motivation, he has a sharp wit and often provides comic relief. Rueben eventually becomes an ally and friend to Lilo, Stitch, and their 'ohana.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Rueben.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Lilo and Stitch"
- ]
+  "name": "Rueben",
+  "films": [
+    "Lilo and Stitch"
+  ],
+  "colour": "Gold",
+  "picture": "images/730854605_18602564833021354_2687715329566073158_n.jpg",
+  "picturecredit": "themeparkcharacterquest",
+  "picturecreditlink": "https://www.instagram.com/p/DaAexuqso30/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Rueben.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+  "notes": "Rueben, also known as Experiment 625, is a character from Disney's \"Lilo & Stitch\" franchise. He is a genetically engineered experiment created by Dr. Jumba Jookiba, just like Stitch, and shares the same abilities, including super strength and agility. However, Rueben is lazy and prefers making sandwiches over causing chaos. Despite his lack of motivation, he has a sharp wit and often provides comic relief. Rueben eventually becomes an ally and friend to Lilo, Stitch, and their 'ohana."
 }
