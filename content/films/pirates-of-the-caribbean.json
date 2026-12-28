@@ -1,3 +1,7 @@
 {
- "name": "Pirates Of The Caribbean"
+  "name": "Pirates Of The Caribbean",
+  "description": "\"Pirates of the Caribbean\" is a blockbuster film franchise launched by Disney in 2003, inspired by the popular theme park ride of the same name. The series primarily follows the adventures of the eccentric and cunning pirate Captain Jack Sparrow, played by Johnny Depp, as he navigates a world filled with cursed treasure, undead pirates, mythical creatures, and supernatural forces. Over the course of five films, characters like Will Turner, Elizabeth Swann, and Captain Barbossa play central roles in epic tales of betrayal, loyalty, and treasure hunts. Known for its thrilling action sequences, sharp humor, and unforgettable characters, the franchise blends fantasy and adventure, becoming one of Disney's most successful and iconic film series. The themes of freedom, survival, and the allure of piracy run through the films, making \"Pirates of the Caribbean\" a beloved part of modern pop culture.",
+  "banner": "images/2024-not-so-scary-halloween-party-boo-to-you-parade-08132024-28-2048x1365.jpg",
+  "logo": "images/Logos/trim.webp",
+  "customcolour": "#7a6758"
 }
