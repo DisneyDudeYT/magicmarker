@@ -1,20 +1,17 @@
 {
- "name": "Dora Milaje",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Disneyland Paris, Disney Cruise Line",
- "notes": "The Dora Milaje are an elite group of female warriors in the Marvel Cinematic Universe and Marvel Comics, serving as the personal bodyguards of the King of Wakanda. Highly skilled in combat and loyal to the throne, they are known for their distinctive appearance with shaved heads and traditional Wakandan armor. Led by General Okoye, portrayed by Danai Gurira in the MCU, the Dora Milaje play crucial roles in the defense and political stability of Wakanda. They are renowned for their bravery, discipline, and unwavering dedication to their country, symbolizing strength and unity within Wakandan society.",
- "autographs": [
-  {
-   "picture": "images/Autographs/DoraMilaje_Okoye.png",
-   "caption": "(Okoye Variant)"
-  }
- ],
- "films": [
-  "Marvel"
- ]
+  "name": "Dora Milaje",
+  "films": [
+    "Marvel"
+  ],
+  "colour": "Red",
+  "picture": "images/641b6ec2c5198-WDA-2021-May-20-001-00097-z_54_990x660.webp",
+  "picturecredit": "Disney",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Disneyland Paris, Disney Cruise Line",
+  "notes": "The Dora Milaje are an elite group of female warriors in the Marvel Cinematic Universe and Marvel Comics, serving as the personal bodyguards of the King of Wakanda. Highly skilled in combat and loyal to the throne, they are known for their distinctive appearance with shaved heads and traditional Wakandan armor. Led by General Okoye, portrayed by Danai Gurira in the MCU, the Dora Milaje play crucial roles in the defense and political stability of Wakanda. They are renowned for their bravery, discipline, and unwavering dedication to their country, symbolizing strength and unity within Wakandan society."
 }
