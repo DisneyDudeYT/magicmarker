@@ -1,3 +1,7 @@
 {
- "name": "Mary Poppins"
+  "name": "Mary Poppins",
+  "description": "\"Mary Poppins,\" released in 1964, is a timeless Disney musical that follows the adventures of a magical nanny who descends from the clouds to care for the Banks children in Edwardian London. Through her whimsical approach to life and enchanting outings, Mary Poppins not only teaches the children valuable life lessons but also helps their emotionally distant father rediscover the importance of family. With iconic songs like \"Supercalifragilisticexpialidocious\" and memorable scenes such as the animated chalk drawing sequence, the film captures the hearts of audiences of all ages. \"Mary Poppins\" is a celebration of imagination, family bonds, and the magic found in everyday moments.",
+  "banner": "images/5842561614_bd19c7449b_b.jpg",
+  "logo": "images/Logos/9PdQO9MDjercqnt2q4Rluq1kvHp.png",
+  "colour": "Red"
 }
