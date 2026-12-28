@@ -1,17 +1,18 @@
 {
- "name": "Felix",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
- "notes": "Felix, also known as Experiment 010, is a character from Disney's \"Lilo & Stitch: The Series.\" He is a green, highly intelligent experiment designed to be a neat freak and compulsively clean everything around him. Unlike many other experiments, Felix is friendly and helpful, making him one of the \"good\" experiments. His tidiness and cleaning abilities often come in handy, and he becomes a useful ally to Lilo, Stitch, and their friends.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Lilo and Stitch"
- ]
+  "name": "Felix",
+  "films": [
+    "Lilo and Stitch"
+  ],
+  "customcolour": "#7da672",
+  "picture": "images/581116795_18547637659022215_3744563297422485676_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DQ9fQUejS67/",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+  "notes": "Felix, also known as Experiment 010, is a character from Disney's \"Lilo & Stitch: The Series.\" He is a green, highly intelligent experiment designed to be a neat freak and compulsively clean everything around him. Unlike many other experiments, Felix is friendly and helpful, making him one of the \"good\" experiments. His tidiness and cleaning abilities often come in handy, and he becomes a useful ally to Lilo, Stitch, and their friends."
 }
