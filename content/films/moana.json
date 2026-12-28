@@ -1,3 +1,7 @@
 {
- "name": "Moana"
+  "name": "Moana",
+  "description": "\"Moana\" is a Disney animated film released in 2016 that tells the inspiring story of a young Polynesian girl named Moana, who embarks on a daring voyage across the ocean to save her island and her people. Chosen by the ocean itself, Moana sets out to find the demigod Maui and return the heart of Te Fiti, a mystical relic that holds the power to restore life to her homeland. Along the way, she discovers her true destiny and embraces her identity as a wayfinder. With its breathtaking animation, memorable songs like \"How Far I'll Go,\" and themes of self-discovery, courage, and cultural heritage, \"Moana\" has become a beloved addition to Disney's collection of animated classics.",
+  "banner": "images/moana-meet-greet-epcot-7.jpg",
+  "logo": "images/Logos/oexzU1HUcq6Bzza4KMeU4MbzGza.png",
+  "colour": "Teal"
 }
