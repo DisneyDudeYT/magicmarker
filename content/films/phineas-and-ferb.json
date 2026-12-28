@@ -1,3 +1,7 @@
 {
- "name": "Phineas and Ferb"
+  "name": "Phineas and Ferb",
+  "description": "\"Phineas and Ferb\" is an animated Disney Channel series that premiered in 2007. The show follows stepbrothers Phineas Flynn and Ferb Fletcher, who spend their summer vacation creating extraordinary inventions and embarking on wild adventures, much to the frustration of their sister, Candace, who constantly tries to expose their antics to their mom. Meanwhile, their pet platypus, Perry, secretly leads a double life as a secret agent, battling the bumbling evil scientist Dr. Doofenshmirtz. Known for its clever humor, catchy musical numbers, and inventive plots, \"Phineas and Ferb\" explores themes of creativity, curiosity, and the endless possibilities of imagination, making it a fan favorite for both kids and adults.",
+  "banner": "images/16585505753_6d8367a59d_b.jpg",
+  "logo": "images/Logos/8dpyx3AKsmwZXCz4xrJKYcYPhuW.png",
+  "colour": "Teal"
 }
