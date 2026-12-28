@@ -1,3 +1,7 @@
 {
- "name": "Marvel"
+  "name": "Marvel",
+  "description": "Marvel, founded in 1939, is a powerhouse in the world of comics and entertainment, known for its vast universe of superheroes and compelling narratives. Initially gaining popularity through comic books, Marvel introduced iconic characters like Spider-Man, Iron Man, the X-Men, and the Hulk, each with unique abilities and complex backstories. Over the decades, Marvel expanded its reach into television and film, creating a connected universe that captivated audiences globally. The Marvel Cinematic Universe (MCU), beginning with \"Iron Man\" in 2008, revolutionized modern cinema with interconnected storylines and epic crossovers, culminating in blockbuster hits like \"Avengers: Endgame.\" Marvel's blend of rich storytelling, diverse characters, and spectacular visuals continues to inspire and entertain fans of all ages.",
+  "banner": "images/DYS_Avengers_R5b-scaled.jpg",
+  "logo": "images/Logos/Marvel_Logo.svg.webp",
+  "colour": "Red"
 }
