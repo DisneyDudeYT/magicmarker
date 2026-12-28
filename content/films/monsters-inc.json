@@ -1,3 +1,7 @@
 {
- "name": "Monsters Inc"
+  "name": "Monsters Inc",
+  "description": "\"Monsters, Inc.\" is a beloved Disney-Pixar animated film released in 2001. Set in the city of Monstropolis, the story follows two monsters, Sulley, a gentle giant who excels at scaring children, and his wisecracking best friend, Mike Wazowski. The monsters work at Monsters, Inc., a company that powers the city by harvesting screams from human children, who they believe are toxic. When a little girl named Boo accidentally enters their world, Sulley and Mike's lives are turned upside down as they try to return her home while keeping her presence a secret. The film explores themes of friendship, fear, and the power of laughter, with its innovative concept, memorable characters, and heartwarming story making it a standout in Pixar's filmography.",
+  "banner": "images/296B17BC-64D1-4CD9-81E1-67B3A9238AE5.jpeg",
+  "logo": "images/Logos/s526PNn3rVsdshajFgH0VxYh2zz.png",
+  "colour": "Blue"
 }
