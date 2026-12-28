@@ -1,3 +1,7 @@
 {
- "name": "Pete's Dragon"
+  "name": "Pete's Dragon",
+  "description": "\"Pete's Dragon\" is a Disney live-action/animated hybrid film originally released in 1977, with a remake in 2016. The story follows a young orphan named Pete and his magical, invisible dragon companion, Elliott. In the original, Pete escapes from his abusive foster family and finds refuge in a small coastal town, where he meets kind-hearted adults and tries to protect Elliott from those who wish to exploit him. The remake reimagines the story in a modern setting, where Pete, having lived in the forest with Elliott for years, is discovered by a local family and must navigate the challenges of being reintegrated into society. Both versions of the film explore themes of friendship, belonging, and the power of believing in the extraordinary, with Elliott symbolizing the magic of childhood wonder.",
+  "banner": "images/Main-Street-Electrical-Parade-Nighttime-Spectacular-debuts.webp",
+  "logo": "images/Logos/bErGjt7pVr4JoR6ZHA9mMjsSOYP.png",
+  "colour": "Green"
 }
