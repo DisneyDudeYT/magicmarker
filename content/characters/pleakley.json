@@ -1,20 +1,23 @@
 {
- "name": "Pleakley",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
- "notes": "Pleakley is a character from Disney's \"Lilo & Stitch\" franchise. He is a one-eyed alien who works as an \"Earth expert\" for the Galactic Federation. Sent to Earth to assist in capturing Stitch, Pleakley ends up becoming an ally and friend to Lilo and Stitch. Known for his nervous and eccentric personality, Pleakley often provides comic relief. He is enthusiastic about human culture, especially fashion, and is frequently seen wearing various disguises.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Pleakley.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Lilo and Stitch"
- ]
+  "name": "Pleakley",
+  "films": [
+    "Lilo and Stitch"
+  ],
+  "customcolour": "#788059",
+  "picture": "images/730473963_2041943300081086_5740123654317140211_n.jpg",
+  "picturecredit": "Chip and Company",
+  "picturecreditlink": "https://www.facebook.com/photo/?fbid=1609895347166210&set=pcb.1609895443832867",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Pleakley.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
+  "notes": "Pleakley is a character from Disney's \"Lilo & Stitch\" franchise. He is a one-eyed alien who works as an \"Earth expert\" for the Galactic Federation. Sent to Earth to assist in capturing Stitch, Pleakley ends up becoming an ally and friend to Lilo and Stitch. Known for his nervous and eccentric personality, Pleakley often provides comic relief. He is enthusiastic about human culture, especially fashion, and is frequently seen wearing various disguises."
 }
