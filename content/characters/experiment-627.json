@@ -1,20 +1,23 @@
 {
- "name": "Experiment 627",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
- "notes": "Experiment 627, also known as Evile, is a character from the \"Lilo & Stitch\" franchise. Created by Dr. Jumba Jookiba, 627 is more powerful than Stitch and possesses all of his abilities without any weaknesses. He is red, larger, and can speak fluently. Despite his power, 627 remains evil and is eventually defeated due to his uncontrollable laughter.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Experiment627.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Lilo and Stitch"
- ]
+  "name": "Experiment 627",
+  "films": [
+    "Lilo and Stitch"
+  ],
+  "colour": "Red",
+  "picture": "images/5838939636_b96c0d7256_b_(1).jpg",
+  "picturecredit": "themeparkcharacterquest",
+  "picturecreditlink": "https://www.instagram.com/p/DXDywm3jJ6n/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Experiment627.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+  "notes": "Experiment 627, also known as Evile, is a character from the \"Lilo & Stitch\" franchise. Created by Dr. Jumba Jookiba, 627 is more powerful than Stitch and possesses all of his abilities without any weaknesses. He is red, larger, and can speak fluently. Despite his power, 627 remains evil and is eventually defeated due to his uncontrollable laughter."
 }
