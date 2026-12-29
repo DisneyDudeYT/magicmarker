@@ -1,3 +1,7 @@
 {
- "name": "Robin Hood"
+  "name": "Robin Hood",
+  "description": "Robin Hood is a Disney animated film released in 1973 that brings the classic tale of the legendary English folk hero to life with an animal cast. In this version, Robin Hood is a sly, heroic fox who, along with his loyal companion Little John, steals from the rich to give to the poor in the town of Nottingham. They stand up against the greedy Prince John, a cowardly lion who has taken the throne in the absence of his brother, King Richard. The film combines humor, romance, and adventure, as Robin Hood also courts the lovely Maid Marian while evading capture. With its lively music and timeless story of justice, courage, and loyalty, Robin Hood remains a charming favorite among Disney’s animated classics.",
+  "banner": "images/long-lost-friends-header.jpg",
+  "logo": "images/Logos/hKdu9e8CXoKo5j0JgQi18LDvSOC.png",
+  "colour": "Green"
 }
