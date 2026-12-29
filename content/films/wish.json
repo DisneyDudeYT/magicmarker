@@ -1,3 +1,7 @@
 {
- "name": "Wish"
+  "name": "Wish",
+  "description": "Wish is a Disney animated film that celebrates the magic of dreams and the power of wishing upon a star. Set in the enchanting kingdom of Rosas, it follows Asha, a determined young woman who makes a heartfelt wish for help during a time of need. Her wish is answered in the form of Star, a cosmic being who joins her on a journey to save her people and confront a powerful foe. Combining stunning visuals, heartfelt storytelling, and music that captures the spirit of Disney classics, Wish explores themes of hope, courage, and the belief that one wish can change everything.",
+  "banner": "images/Character-Meet-and-Greets-at-Epcot_Full_53534.jpg",
+  "logo": "images/Logos/kHLzvQCqGhvZ5gqtK9al8Mbvi7g.png",
+  "customcolour": "#9a75bf"
 }
