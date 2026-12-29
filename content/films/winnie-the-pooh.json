@@ -1,3 +1,7 @@
 {
- "name": "Winnie The Pooh"
+  "name": "Winnie The Pooh",
+  "description": "Winnie the Pooh is a beloved Disney franchise inspired by A. A. Milne’s classic stories. Set in the Hundred Acre Wood, it follows the adventures of Winnie the Pooh, a kind and honey-loving bear, and his friends, including the energetic Tigger, the wise Owl, the timid Piglet, the gloomy Eeyore, and the practical Rabbit. Together, they explore themes of friendship, curiosity, and kindness through simple yet heartwarming tales. Known for its gentle humor, charming animation, and timeless appeal, Winnie the Pooh continues to delight audiences of all ages with its whimsical charm.",
+  "banner": "images/zsjmp87cgf0h1.jpeg",
+  "logo": "images/Logos/Winnie_the_Pooh_(2011_film)_logo.svg.webp",
+  "customcolour": "#f5d742"
 }
