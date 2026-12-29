@@ -1,3 +1,7 @@
 {
- "name": "The Great Mouse Detective"
+  "name": "The Great Mouse Detective",
+  "description": "The Great Mouse Detective is a Disney animated film released in 1986. Set in Victorian London, the story follows Basil of Baker Street, a brilliant but eccentric mouse detective, as he investigates the disappearance of a toymaker. With the help of his loyal friend Dr. Dawson and the toymaker’s daughter Olivia, Basil uncovers a sinister plot by his arch-nemesis, the devious Professor Ratigan. Filled with mystery, adventure, and clever humor, The Great Mouse Detective is a thrilling tale of wit and courage in the miniature world of mice.",
+  "banner": "images/Basil-ratigan-cos (1).webp",
+  "logo": "images/Logos/eNaPOxThwH7wPjFACtEzxDGDkSs.png",
+  "customcolour": "#32528c"
 }
