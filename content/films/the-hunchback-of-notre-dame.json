@@ -1,3 +1,7 @@
 {
- "name": "The Hunchback Of Notre Dame"
+  "name": "The Hunchback Of Notre Dame",
+  "description": "The Hunchback of Notre Dame is a Disney animated film released in 1996, based on Victor Hugo's novel of the same name. The story centers around Quasimodo, a kind-hearted but deformed bell ringer of Notre Dame Cathedral in Paris, who has been raised in isolation by the villainous Judge Frollo. Quasimodo befriends the brave and compassionate gypsy, Esmeralda, who becomes a target of Frollo's obsession. As the story unfolds, Quasimodo must find the courage to stand up for what is right and protect Esmeralda, all while dealing with themes of acceptance, justice, and the consequences of prejudice. The film is known for its darker tone, complex characters, and powerful music, featuring songs like \"Out There\" and \"God Help the Outcasts.\"",
+  "banner": "images/5912591193_923eb52512_b.jpg",
+  "logo": "images/Logos/2lnnMDR00wnbMqpDowBGEB3vxK7.png",
+  "customcolour": "#9cb06d"
 }
