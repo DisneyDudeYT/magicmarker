@@ -1,3 +1,7 @@
 {
- "name": "The Black Cauldron"
+  "name": "The Black Cauldron",
+  "description": "The Black Cauldron is a Disney animated film released in 1985, based on the first two books in The Chronicles of Prydain series by Lloyd Alexander. The story follows Taran, a young assistant pig-keeper, who sets out on an adventure to prevent the evil Horned King from using a mystical cauldron to raise an army of undead warriors. Along the way, Taran is joined by a colorful group of companions, including the feisty Princess Eilonwy, the cowardly Gurgi, and a loyal bard named Fflewddur Fflam. The film features darker themes and a more mature tone compared to most Disney films of the time, focusing on bravery, friendship, and the battle between good and evil. Though not initially well-received, The Black Cauldron has since gained a cult following for its unique animation style and ambitious storytelling.",
+  "banner": "images/689306588_10241821171169044_5744219515461138557_n.jpg",
+  "logo": "images/Logos/p6ZMWedYNxgBi3L2yGAqsWCnmep.png",
+  "customcolour": "#423b47"
 }
