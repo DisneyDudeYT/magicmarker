@@ -1,3 +1,7 @@
 {
- "name": "Tinkerbell"
+  "name": "Tinkerbell",
+  "description": "The Tinker Bell movie series is a collection of Disney animated films centered around Tinker Bell, the beloved fairy from Peter Pan. The first movie, Tinker Bell (2008), explores Tinker Bell’s origins and her journey to discover her unique talent as a tinker fairy. Over the course of the films, Tinker Bell becomes an important part of the Fairy Hollow community, making friends and working to protect the magic of nature. The series is known for its enchanting visuals, themes of friendship, self-discovery, and the importance of teamwork, making Tinker Bell a beloved character for a new generation.",
+  "banner": "images/2896514257_6732a38815_b.jpg",
+  "logo": "images/Logos/aprCGSXPewa2KYLEFbDIp7lIpa5.png",
+  "colour": "Green"
 }
