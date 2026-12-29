@@ -1,3 +1,7 @@
 {
-  "name": "The Chronicles of Narnia"
+  "name": "The Chronicles of Narnia",
+  "description": "The Chronicles of Narnia is a fantasy film series based on the novels by C.S. Lewis, following the adventures of children who discover a magical world hidden beyond an ordinary wardrobe. In Narnia, they encounter talking animals, mythical creatures, powerful rulers and ancient magic as they become involved in battles between good and evil. The series includes The Lion, the Witch and the Wardrobe, Prince Caspian and The Voyage of the Dawn Treader, featuring characters such as Aslan, the White Witch and the Pevensie siblings. Across their journeys, the films explore courage, loyalty, friendship and the fight to protect Narnia from those who threaten it.",
+  "banner": "images/Jadis.jpg",
+  "logo": "images/Logos/dshHcauZIpPJw5dDBZqdY1anPRn.png",
+  "colour": "Teal"
 }
