@@ -1,3 +1,7 @@
 {
- "name": "The Three Little Pigs"
+  "name": "The Three Little Pigs",
+  "description": "The Three Little Pigs is a classic Disney animated short film released in 1933. The story follows three pigs who each build a house to protect themselves from the Big Bad Wolf. The first pig builds a house of straw, the second of sticks, and the third of bricks. When the wolf comes to blow their houses down, the first two pigs' homes are easily destroyed, but the third pig’s brick house withstands the wolf’s huffing and puffing. With its catchy song \"Who's Afraid of the Big Bad Wolf?\", the film became an instant hit, teaching lessons about hard work, perseverance, and planning for the future.",
+  "banner": "images/542763611_18305188117301038_968985558066925787_n.jpg",
+  "logo": "images/Logos/trim (3).webp",
+  "colour": "Gold"
 }
