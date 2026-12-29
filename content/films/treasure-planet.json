@@ -1,3 +1,7 @@
 {
- "name": "Treasure Planet"
+  "name": "Treasure Planet",
+  "description": "Treasure Planet is a Disney animated film released in 2002, offering a futuristic twist on Robert Louis Stevenson’s classic novel Treasure Island. The story follows Jim Hawkins, a rebellious teenager who discovers a map leading to the legendary Treasure Planet. Joining a crew aboard a spaceship, Jim befriends John Silver, the ship's enigmatic cyborg cook, who becomes both a mentor and a potential foe. With breathtaking visuals, imaginative world-building, and themes of courage, trust, and self-discovery, Treasure Planet is a bold reimagining of a timeless adventure story that continues to captivate audiences.",
+  "banner": "images/4b7af9b38cdda3c3692b3b630afdbef4-1-1536x1024.jpg",
+  "logo": "images/Logos/gq5U32W6ohl1j3hhwzDzOwIMz6K.png",
+  "customcolour": "#9a75bf"
 }
