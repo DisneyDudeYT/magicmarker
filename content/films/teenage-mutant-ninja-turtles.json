@@ -1,3 +1,7 @@
 {
- "name": "Teenage Mutant Ninja Turtles"
+  "name": "Teenage Mutant Ninja Turtles",
+  "description": "Teenage Mutant Ninja Turtles is a beloved franchise that began as a comic series created by Kevin Eastman and Peter Laird in 1984 and has since expanded into animated series, movies, toys, and video games. The story follows four mutant turtles—Leonardo, Michelangelo, Donatello, and Raphael—who are trained in ninjitsu by their rat sensei, Splinter, in the sewers of New York City. Together, they battle villains like the sinister Shredder and his Foot Clan, alien invaders like the Kraang, and other dangerous foes, while protecting their city. Known for their distinct personalities, love of pizza, and humorous banter, the turtles balance action-packed adventures with themes of brotherhood, teamwork, and heroism. Over the decades, the franchise has remained a cultural phenomenon, continually reimagined for new generations.",
+  "banner": "images/tmnt_dhs_poprewind.webp",
+  "logo": "images/Logos/TMNT1987Series.png",
+  "colour": "Green"
 }
