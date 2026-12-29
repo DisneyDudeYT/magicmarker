@@ -1,3 +1,7 @@
 {
- "name": "The Muppets"
+  "name": "The Muppets",
+  "description": "The Muppets are an iconic group of characters created by Jim Henson, debuting with The Muppet Show in 1976. Known for their humor, heart, and musical talent, the Muppets include beloved personalities like Kermit the Frog, Miss Piggy, Fozzie Bear, Gonzo, and Animal. They’ve starred in numerous films, television shows, and specials, often blending slapstick comedy with heartfelt stories. The Muppets celebrate creativity, teamwork, and the joy of entertaining, appealing to both children and adults with their mix of wit and whimsy. Their enduring charm has made them a treasured part of pop culture for generations.",
+  "banner": "images/live-cast.jpg",
+  "logo": "images/Logos/The_Muppets_2022_logo (1).png",
+  "colour": "Green"
 }
