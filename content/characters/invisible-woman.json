@@ -1,24 +1,27 @@
 {
- "name": "Invisible Woman",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Hong Kong Disneyland",
- "notes": "The Invisible Woman, also known as Sue Storm, is a founding member of the Fantastic Four. Gifted with the power to turn invisible and create powerful force fields, she is both graceful and fiercely protective. As the emotional core of the team, Sue balances strength and compassion, often acting as a leader and mediator. Her intelligence and courage make her a vital hero, always ready to stand up for what's right while caring deeply for her family and friends.",
- "autographbulk": [
-  "images/Autographs/InvisibleWoman_MisterFantastic_Var1.png",
-  "images/Autographs/InvisibleWoman_MisterFantastic_Var2.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/InvisibleWoman.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Marvel"
- ]
+  "name": "Invisible Woman",
+  "films": [
+    "Marvel"
+  ],
+  "customcolour": "#4d86c4",
+  "picture": "images/562483614_18539152324063743_6548951025305579456_n.jpg",
+  "picturecredit": "villain_online",
+  "picturecreditlink": "https://www.instagram.com/p/DPm58ToEsNz/?img_index=3",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/InvisibleWoman.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Hong Kong Disneyland",
+  "notes": "The Invisible Woman, also known as Sue Storm, is a founding member of the Fantastic Four. Gifted with the power to turn invisible and create powerful force fields, she is both graceful and fiercely protective. As the emotional core of the team, Sue balances strength and compassion, often acting as a leader and mediator. Her intelligence and courage make her a vital hero, always ready to stand up for what's right while caring deeply for her family and friends.",
+  "cardbulk": [
+    "images/Autographs/InvisibleWoman+MisterFantastic_Var1.png",
+    "images/Autographs/InvisibleWoman+MisterFantastic_Var2.png"
+  ]
 }
