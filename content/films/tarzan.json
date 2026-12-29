@@ -1,3 +1,7 @@
 {
- "name": "Tarzan"
+  "name": "Tarzan",
+  "description": "Tarzan is a Disney animated film released in 1999, based on Edgar Rice Burroughs' novel Tarzan of the Apes. The movie tells the story of Tarzan, an orphaned boy raised by gorillas in the African jungle after his parents are tragically killed. As he grows, Tarzan struggles with his identity, feeling torn between the animal family that raised him and the human world he encounters when an expedition arrives. He forms a deep bond with Jane Porter, a spirited explorer, which forces him to confront where he truly belongs. Featuring breathtaking animation, an emotional storyline, and a memorable soundtrack by Phil Collins, Tarzan explores themes of family, love, and self-acceptance, cementing its place as a Disney favorite.",
+  "banner": "images/13242108263_d81f44ccb5_b.jpg",
+  "logo": "images/Logos/1ijjaZgoaEEVpdLqKw3T81LBVji.png",
+  "customcolour": "#9cb06d"
 }
