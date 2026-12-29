@@ -1,3 +1,7 @@
 {
- "name": "The Princess and The Frog"
+  "name": "The Princess and The Frog",
+  "description": "The Princess and the Frog is a Disney animated film released in 2009, offering a modern twist on a classic fairy tale. Set in 1920s New Orleans, the story follows Tiana, a hardworking young woman with dreams of opening her own restaurant. Her life takes an unexpected turn when she kisses Prince Naveen, who has been transformed into a frog by the villainous Dr. Facilier. Instead of breaking the spell, Tiana herself becomes a frog, and the two embark on a journey through the bayou to find a way to become human again. With its vibrant animation, jazz-inspired soundtrack, and themes of perseverance, love, and self-discovery, the film celebrates the importance of following your dreams while staying true to yourself.",
+  "banner": "images/maxresdefault (36).jpg",
+  "logo": "images/Logos/hUxeC69XhuOL8IGQ1Y2C2yJjeJR.png",
+  "customcolour": "#9cb06d"
 }
