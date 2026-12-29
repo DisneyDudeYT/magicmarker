@@ -34,12 +34,12 @@ content:
           - { name: label, label: Label (like Olaf summer), type: string }
           - { name: caption, label: Caption, type: string }
           - { name: credit, label: Photo credit, type: string }
-      - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-      - { name: cards, label: Signed cards, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-      - { name: help, label: Needs help to sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-      - { name: stamp, label: Stamp autograph, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: handsigns, label: Hand Signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: cards, label: Autograph Cards/Other, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: help, label: Needs Help to Sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: stamp, label: Stamp Autograph, type: select, options: { values: ["Yes", "No", "Unknown"] } }
       - { name: photopass, label: On PhotoPass, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-      - { name: merch, label: On merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: merch, label: On Merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
       - { name: places, label: Appeared at, type: string }
       - { name: notes, label: Notes, type: text }
       - name: autographs
@@ -86,12 +86,12 @@ content:
               - { name: label, label: Label (like Olaf summer), type: string }
               - { name: caption, label: Caption, type: string }
               - { name: credit, label: Photo credit, type: string }
-          - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-          - { name: cards, label: Signed cards, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-          - { name: help, label: Needs help to sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-          - { name: stamp, label: Stamp autograph, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: handsigns, label: Hand Signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: cards, label: Autograph Cards, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: help, label: Needs Help to Sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: stamp, label: Stamp Autograph, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: photopass, label: On PhotoPass, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-          - { name: merch, label: On merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: merch, label: On Merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: places, label: Appeared at, type: string }
           - { name: notes, label: Notes, type: text }
           - name: autographs
@@ -177,28 +177,28 @@ content:
           - { name: films, type: image }
           - { name: surprise, type: image }
       - name: handsigns
-        label: Hand signs
+        label: Hand Signs
         type: object
         fields:
           - { name: "yes", label: "Yes", type: image }
           - { name: "no", label: "No", type: image }
           - { name: "unknown", label: "Unknown", type: image }
       - name: cards
-        label: Signed cards
+        label: Autograph Cards/Other
         type: object
         fields:
           - { name: "yes", label: "Yes", type: image }
           - { name: "no", label: "No", type: image }
           - { name: "unknown", label: "Unknown", type: image }
       - name: help
-        label: Needs help to sign
+        label: Needs Help to Sign
         type: object
         fields:
           - { name: "yes", label: "Yes", type: image }
           - { name: "no", label: "No", type: image }
           - { name: "unknown", label: "Unknown", type: image }
       - name: stamp
-        label: Stamp autograph
+        label: Stamp Autograph
         type: object
         fields:
           - { name: "yes", label: "Yes", type: image }
@@ -212,7 +212,7 @@ content:
           - { name: "no", label: "No", type: image }
           - { name: "unknown", label: "Unknown", type: image }
       - name: merch
-        label: On merchandise
+        label: On Merchandise
         type: object
         fields:
           - { name: "yes", label: "Yes", type: image }
