@@ -1,3 +1,7 @@
 {
- "name": "Playhouse Disney"
+  "name": "Playhouse Disney",
+  "description": "Playhouse Disney was a programming block on Disney Channel that aired from 1997 to 2011, aimed at preschool-aged children. It featured a range of educational and entertaining shows designed to engage young viewers with colorful characters, fun stories, and positive messages. Iconic shows from Playhouse Disney included \"Bear in the Big Blue House,\" \"The Wiggles,\" \"Out of the Box,\" and \"Rolie Polie Olie.\" The block emphasized learning through play, focusing on themes like friendship, creativity, problem-solving, and early childhood development. In 2011, Playhouse Disney was rebranded as Disney Junior, continuing its legacy of quality preschool programming with newer shows like \"Sofia the First\" and \"Mickey Mouse Clubhouse.\"",
+  "banner": "images/5378845444_e95e2dbd45_b.jpg",
+  "logo": "images/Logos/2000_Playhouse_Disney_logo.svg.webp",
+  "colour": "Teal"
 }
