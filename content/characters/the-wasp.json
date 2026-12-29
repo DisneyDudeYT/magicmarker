@@ -1,24 +1,27 @@
 {
- "name": "The Wasp",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
- "notes": "The Wasp, also known as Hope van Dyne, is a superhero in the Marvel Cinematic Universe and Marvel Comics. She is the daughter of the original Ant-Man, Hank Pym, and the original Wasp, Janet van Dyne. Hope dons the Wasp suit, which gives her the ability to shrink, fly, and fire bio-electric blasts. Portrayed by Evangeline Lilly in the MCU, Hope is a skilled fighter and a brilliant scientist. She teams up with Scott Lang (Ant-Man) on various missions, bringing her expertise and fierce determination to the role of the Wasp. Her character is known for her intelligence, strength, and unwavering commitment to heroism.",
- "autographbulk": [
-  "images/Autographs/TheWasp_Var1.png",
-  "images/Autographs/TheWasp_Var2.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/TheWasp.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Marvel"
- ]
+  "name": "The Wasp",
+  "films": [
+    "Marvel"
+  ],
+  "colour": "Gold",
+  "picture": "images/654418126_18081877325552828_8200628953052111453_n.jpg",
+  "picturecredit": "villain_online",
+  "picturecreditlink": "https://www.instagram.com/p/CiCvF3ePnDO/?img_index=2",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/TheWasp.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney Cruise Line",
+  "notes": "The Wasp, also known as Hope van Dyne, is a superhero in the Marvel Cinematic Universe and Marvel Comics. She is the daughter of the original Ant-Man, Hank Pym, and the original Wasp, Janet van Dyne. Hope dons the Wasp suit, which gives her the ability to shrink, fly, and fire bio-electric blasts. Portrayed by Evangeline Lilly in the MCU, Hope is a skilled fighter and a brilliant scientist. She teams up with Scott Lang (Ant-Man) on various missions, bringing her expertise and fierce determination to the role of the Wasp. Her character is known for her intelligence, strength, and unwavering commitment to heroism.",
+  "autographbulk": [
+    "images/Autographs/TheWasp_Var1.png",
+    "images/Autographs/TheWasp_Var2.png"
+  ]
 }
