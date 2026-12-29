@@ -1,3 +1,7 @@
 {
- "name": "Zootopia"
+  "name": "Zootopia",
+  "description": "Zootopia is a Disney animated film released in 2016, set in a vibrant city inhabited by anthropomorphic animals. The story follows Judy Hopps, a determined rabbit who becomes the first of her kind to join the Zootopia police force. When a missing mammals case leads her to team up with a sly fox named Nick Wilde, they uncover a conspiracy that threatens the harmony of the city. The film explores themes of prejudice, stereotypes, and teamwork, while promoting the values of perseverance and embracing diversity. Zootopia is celebrated for its clever social commentary, humor, and stunning animation.",
+  "banner": "images/ZootopiaFI.jpg",
+  "logo": "images/Logos/xuOkrQjLB33xv9dMHYas77Ac4Ci.png",
+  "colour": "Green"
 }
