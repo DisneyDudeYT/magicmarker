@@ -1,3 +1,7 @@
 {
- "name": "Star Wars"
+  "name": "Star Wars",
+  "description": "Star Wars is a groundbreaking science fiction franchise created by George Lucas, first introduced with the original film in 1977. Set in a galaxy far, far away, it tells the epic story of the struggle between the forces of good, led by the Jedi and the Rebel Alliance, and the evil Sith and Galactic Empire. The franchise is known for its iconic characters like Luke Skywalker, Princess Leia, Darth Vader, and Yoda, as well as its innovative special effects and memorable music by John Williams. Over the decades, Star Wars has expanded into a vast universe of sequels, prequels, spin-offs, animated series, novels, and games, exploring themes of heroism, redemption, and the battle between light and dark. Its timeless appeal and cultural impact have made Star Wars one of the most beloved and influential franchises in entertainment history.",
+  "banner": "images/20608743460_cd9a63c45f_o.jpg",
+  "logo": "images/Logos/logo-star-wars-png-4 (1).png",
+  "customcolour": "#383838"
 }
