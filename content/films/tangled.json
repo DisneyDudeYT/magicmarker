@@ -1,3 +1,7 @@
 {
- "name": "Tangled"
+  "name": "Tangled",
+  "description": "Tangled is a Disney animated film released in 2010, offering a fresh take on the classic fairy tale of Rapunzel. The story follows Rapunzel, a spirited young woman with magical, healing hair who has been locked away in a tower by the scheming Mother Gothel. Longing for freedom and adventure, she seizes the opportunity when she encounters Flynn Rider, a charming thief on the run. Together, they embark on a journey filled with danger, humor, and self-discovery, encountering colorful characters like the feisty chameleon Pascal and the noble horse Maximus. With its stunning animation, memorable songs like \"I See the Light,\" and themes of bravery, self-discovery, and following your dreams, Tangled has become a beloved Disney classic.",
+  "banner": "images/8236196363_6232cc202d_b.jpg",
+  "logo": "images/Logos/cvfhdrzcieECmif1byJ26b6cF2s.png",
+  "customcolour": "#735aad"
 }
