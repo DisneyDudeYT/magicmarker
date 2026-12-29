@@ -1,3 +1,7 @@
 {
- "name": "Strange World"
+  "name": "Strange World",
+  "description": "Strange World is a Disney animated film released in 2022 that takes viewers on a thrilling and imaginative journey. The story follows the Clades, a legendary family of explorers, as they embark on a mission to a mysterious, uncharted land filled with bizarre creatures and stunning landscapes. At the heart of the adventure is the dynamic between Searcher Clade, a reluctant hero more interested in farming than exploration, and his adventurous father, Jaeger Clade. As they navigate the strange world, the Clades confront family tensions and uncover secrets that could impact their homeland. With its vibrant visuals, humor, and themes of family, discovery, and environmental responsibility, Strange World delivers a heartfelt and exciting tale of adventure.",
+  "banner": "images/361c53d574dd4e9d2404d1aaf23b3177.jpg",
+  "logo": "images/Logos/2ho2tk0RFIV3T6eECEUN7PD54Fm.png",
+  "customcolour": "#32528c"
 }
