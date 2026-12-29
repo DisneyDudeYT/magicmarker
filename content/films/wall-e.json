@@ -1,3 +1,7 @@
 {
- "name": "Wall-E"
+  "name": "Wall-E",
+  "description": "WALL-E is a Disney-Pixar animated film released in 2008, set in a distant future where Earth has become uninhabitable due to pollution and waste. The story follows WALL-E, a lonely, hardworking robot designed to clean up the planet. His routine life changes when he encounters EVE, a sleek probe sent to find signs of life. Their journey takes them to a spaceship carrying humanity, which has become dependent on technology and disconnected from nature. With its stunning visuals, minimal dialogue, and powerful themes of environmental responsibility, love, and hope, WALL-E is a poignant and unforgettable story.",
+  "banner": "images/Wall-E-Moonlight-Magic-Hollywood-Studios-Disney-Vacation-Club-Danny-Shuster-1030x687.webp",
+  "logo": "images/Logos/rgD6xUFYfQqfI28ZbqtvDPRwzck.png",
+  "colour": "Orange"
 }
