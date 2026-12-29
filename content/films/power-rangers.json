@@ -1,3 +1,7 @@
 {
- "name": "Power Rangers"
+  "name": "Power Rangers",
+  "description": "Power Rangers is a long-running action-adventure franchise that debuted in 1993 with Mighty Morphin Power Rangers. Adapted from the Japanese Super Sentai series, it follows a group of teenagers who are chosen to defend the Earth from evil using special powers, advanced technology, and giant robots called Zords. Each Power Ranger is color-coded, with unique weapons and abilities, and together they form a team to battle villains like Rita Repulsa, Lord Zedd, and countless monsters. Known for its high-energy fight scenes, teamwork, and themes of courage and responsibility, Power Rangers has become a pop culture phenomenon. The franchise has spawned numerous TV series, movies, and merchandise, with each new generation introducing fresh characters, powers, and adventures while retaining the core themes of teamwork and heroism.",
+  "banner": "images/3221992522_981dcedd4c_b.jpg",
+  "logo": "images/Logos/PR_2002_Logo.webp",
+  "colour": "Red"
 }
