@@ -1,3 +1,7 @@
 {
- "name": "Soul"
+  "name": "Soul",
+  "description": "Soul is a Disney-Pixar animated film released in 2020 that explores the meaning of life and the passions that drive us. The story follows Joe Gardner, a middle-school band teacher and aspiring jazz musician who finally gets his big break, only to have an accident transport his soul to the Great Before, a realm where new souls gain their personalities before heading to Earth. There, Joe meets 22, a cynical soul who has never found a reason to live. Together, they embark on a journey that changes their perspectives on purpose, passion, and appreciating the small moments that make life extraordinary. With its stunning animation, emotional depth, and themes of self-discovery, Soul resonates with audiences of all ages.",
+  "banner": "images/03-012824CT-2-2b.jpg",
+  "logo": "images/Logos/x0zdKfh6qqud6BZAITgP6zhmE1g.png",
+  "customcolour": "#32528c"
 }
