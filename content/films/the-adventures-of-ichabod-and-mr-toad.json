@@ -1,3 +1,7 @@
 {
- "name": "The Adventures Of Ichabod and Mr Toad"
+  "name": "The Adventures Of Ichabod and Mr Toad",
+  "description": "The Adventures of Ichabod and Mr. Toad is a Disney animated film released in 1949, consisting of two separate segments based on classic literature. The first segment, inspired by The Wind in the Willows by Kenneth Grahame, follows the eccentric and reckless Mr. Toad as his obsession with motorcars leads to a series of comedic misadventures, including legal trouble and a daring escape. The second segment, adapted from Washington Irving's The Legend of Sleepy Hollow, tells the tale of Ichabod Crane, a superstitious schoolteacher who encounters the legendary Headless Horseman during a fateful Halloween night. Blending humor, suspense, and whimsical animation, the film showcases Disney’s ability to bring literary classics to life with charm and creativity.",
+  "banner": "images/New Project - 2026-12-30T093333.657.png",
+  "logo": "images/Logos/bQlB4cPyDlyJEd0FigfTG2nbr6Y.png",
+  "customcolour": "#32528c"
 }
