@@ -1,3 +1,7 @@
 {
- "name": "Ratatouille"
+  "name": "Ratatouille",
+  "description": "Ratatouille is a Disney-Pixar animated film released in 2007 that follows the story of Remy, a rat with a remarkable sense of taste and a dream of becoming a chef. Despite his family’s skepticism and the dangers of being a rat in a kitchen, Remy finds his way to Gusteau’s, a renowned Parisian restaurant. There, he forms an unlikely partnership with Linguini, a young kitchen worker, and together they create culinary masterpieces, keeping Remy’s presence a secret. The film explores themes of following one’s passion, overcoming prejudice, and finding a place in the world, with Paris providing a vibrant backdrop. Ratatouille’s unique charm and message about creativity and ambition have made it a beloved classic in Pixar’s collection.",
+  "banner": "images/The-Magic-of-Disney-Animation_Full_2983.webp",
+  "logo": "images/Logos/5rOOsVxvoBgeFqneF65rGTog90H.png",
+  "customcolour": "#32528c"
 }
