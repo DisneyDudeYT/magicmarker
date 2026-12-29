@@ -1,36 +1,43 @@
 {
- "name": "Scarlet Witch",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
- "notes": "Scarlet Witch, also known as Wanda Maximoff, is a powerful superhero in the Marvel Cinematic Universe and Marvel Comics. She has the ability to manipulate reality, telekinesis, and energy projection. Initially introduced as a villain alongside her brother Quicksilver, she later joins the Avengers. Portrayed by Elizabeth Olsen in the MCU, Wanda's character explores themes of loss, grief, and redemption, particularly highlighted in the series \"WandaVision.\" Known for her immense power and emotional depth, Scarlet Witch is one of the most complex and compelling characters in the Marvel universe.",
- "autographbulk": [
-  "images/Autographs/ScarletWitch_Var1.png",
-  "images/Autographs/ScarletWitch_Var2.png"
- ],
- "versions": [
-  {
-   "name": "Wanda Maximoff",
-   "handsigns": "Unknown",
-   "cards": "Unknown",
-   "help": "Unknown",
-   "stamp": "Unknown",
-   "photopass": "Unknown",
-   "merch": "Unknown",
-   "places": "Disneyland Paris"
-  }
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/ScarletWitch.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Marvel"
- ]
+  "name": "Scarlet Witch",
+  "films": [
+    "Marvel"
+  ],
+  "customcolour": "#5c1c2e",
+  "picture": "images/images (26).jpg",
+  "picturecredit": "dtimes.jp",
+  "picturecreditlink": "https://dtimes.jp/post-1053417/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/ScarletWitch.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+  "notes": "Scarlet Witch, also known as Wanda Maximoff, is a powerful superhero in the Marvel Cinematic Universe and Marvel Comics. She has the ability to manipulate reality, telekinesis, and energy projection. Initially introduced as a villain alongside her brother Quicksilver, she later joins the Avengers. Portrayed by Elizabeth Olsen in the MCU, Wanda's character explores themes of loss, grief, and redemption, particularly highlighted in the series \"WandaVision.\" Known for her immense power and emotional depth, Scarlet Witch is one of the most complex and compelling characters in the Marvel universe.",
+  "autographbulk": [
+    "images/Autographs/ScarletWitch_Var1.png",
+    "images/Autographs/ScarletWitch_Var2.png"
+  ],
+  "versions": [
+    {
+      "name": "Wanda Maximoff",
+      "picture": "images/FD0yq0eXoAIGbUN.jpg",
+      "picturecredit": "DLPReport",
+      "picturecreditlink": "https://x.com/DLPReport/status/1458377571792470016",
+      "handsigns": "Unknown",
+      "cards": "Unknown",
+      "help": "Unknown",
+      "stamp": "Unknown",
+      "photopass": "Unknown",
+      "merch": "Unknown",
+      "places": "Disneyland Paris",
+      "notes": "Wanda Maximoff, also known as the Scarlet Witch, is a powerful superhero from Marvel Studios’ Avengers films and WandaVision. Originally from Sokovia, she possesses extraordinary magical abilities, including telekinesis, telepathy, and energy manipulation. After losing her family and experiencing numerous personal tragedies, Wanda becomes one of the Avengers before discovering her true identity as the Scarlet Witch. Although she initially uses her powers to protect those she loves, her grief and desire to reunite her family eventually lead her down a darker path."
+    }
+  ]
 }
