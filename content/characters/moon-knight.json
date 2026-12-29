@@ -1,29 +1,34 @@
 {
- "name": "Moon Knight",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort",
- "notes": "Moon Knight, also known as Marc Spector, is a complex superhero in the Marvel Cinematic Universe and Marvel Comics. He is a former mercenary who becomes the avatar of the Egyptian moon god Khonshu after a near-death experience. Marc Spector suffers from dissociative identity disorder, resulting in multiple distinct personas, including the wealthy Steven Grant and the cab driver Jake Lockley. Moon Knight is known for his exceptional combat skills, strategic mind, and detective abilities, often drawing comparisons to Batman due to his dark, gritty approach to crime-fighting. Portrayed by Oscar Isaac in the MCU, Moon Knight explores themes of identity, redemption, and the psychological effects of trauma.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "versions": [
-  {
-   "name": "Mr Knight",
-   "handsigns": "Unknown",
-   "cards": "Unknown",
-   "help": "Unknown",
-   "stamp": "Unknown",
-   "photopass": "Unknown",
-   "merch": "Unknown",
-   "places": "Disneyland Resort"
-  }
- ],
- "films": [
-  "Marvel"
- ]
+  "name": "Moon Knight",
+  "films": [
+    "Marvel"
+  ],
+  "customcolour": "#a6a6a6",
+  "picture": "images/O8ty89e5bvz81_(1).jpg",
+  "picturecredit": "r/disney",
+  "picturecreditlink": "https://www.reddit.com/r/disney/comments/ur0eik/moon_knight/",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort",
+  "notes": "Moon Knight, also known as Marc Spector, is a complex superhero in the Marvel Cinematic Universe and Marvel Comics. He is a former mercenary who becomes the avatar of the Egyptian moon god Khonshu after a near-death experience. Marc Spector suffers from dissociative identity disorder, resulting in multiple distinct personas, including the wealthy Steven Grant and the cab driver Jake Lockley. Moon Knight is known for his exceptional combat skills, strategic mind, and detective abilities, often drawing comparisons to Batman due to his dark, gritty approach to crime-fighting. Portrayed by Oscar Isaac in the MCU, Moon Knight explores themes of identity, redemption, and the psychological effects of trauma.",
+  "versions": [
+    {
+      "name": "Mr Knight",
+      "picture": "images/813645639_18629085238060935_7664993713686151221_n.jpg",
+      "picturecredit": "the.dis",
+      "picturecreditlink": "https://www.instagram.com/p/DdZzTwyEib-/?img_index=1",
+      "handsigns": "Unknown",
+      "cards": "Unknown",
+      "help": "Unknown",
+      "stamp": "Unknown",
+      "photopass": "Unknown",
+      "merch": "Unknown",
+      "places": "Disneyland Resort",
+      "notes": "Mr. Knight is one of the superhero identities of Marc Spector from Marvel Studios’ Moon Knight. Serving as an avatar of the Egyptian moon god Khonshu, he uses his abilities to protect those travelling at night and fight supernatural threats. Unlike the more aggressive Moon Knight persona, Mr. Knight is associated with Steven Grant, presenting himself as a more composed and suited-up crime fighter. Recognisable by his elegant white suit, mask, and crescent-shaped weapons, he uses his fighting skills and supernatural abilities to carry out Khonshu’s missions."
+    }
+  ]
 }
