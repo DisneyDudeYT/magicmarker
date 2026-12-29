@@ -1,23 +1,26 @@
 {
- "name": "Shang-Chi",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "No",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort",
- "notes": "Shang-Chi is a superhero in the Marvel Cinematic Universe and Marvel Comics, known as the Master of Kung Fu. Raised and trained in martial arts from a young age by his father, a powerful crime lord, Shang-Chi eventually rebels against his father's criminal empire. Portrayed by Simu Liu in the MCU, Shang-Chi possesses extraordinary martial arts skills and gains additional powers from the mystical Ten Rings. His character explores themes of identity, family, and redemption as he seeks to carve out his own path and protect the world from various threats.",
- "autographbulk": [
-  "images/Autographs/ShangChi_Var1.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/ShangChi.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Marvel"
- ]
+  "name": "Shang-Chi",
+  "films": [
+    "Marvel"
+  ],
+  "customcolour": "#541111",
+  "picture": "images/957938366_1911506693363201_6147474663127802478_n.jpg",
+  "picturecredit": "villain_online",
+  "picturecreditlink": "https://www.instagram.com/p/DhThSQWH8uL/?img_index=3",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/ShangChi.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "No",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort",
+  "notes": "Shang-Chi is a superhero in the Marvel Cinematic Universe and Marvel Comics, known as the Master of Kung Fu. Raised and trained in martial arts from a young age by his father, a powerful crime lord, Shang-Chi eventually rebels against his father's criminal empire. Portrayed by Simu Liu in the MCU, Shang-Chi possesses extraordinary martial arts skills and gains additional powers from the mystical Ten Rings. His character explores themes of identity, family, and redemption as he seeks to carve out his own path and protect the world from various threats.",
+  "autographbulk": [
+    "images/Autographs/ShangChi_Var1.png"
+  ]
 }
