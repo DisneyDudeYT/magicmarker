@@ -1,31 +1,34 @@
 {
- "name": "Gideon",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
- "notes": "Gideon is Honest John's silent, bumbling sidekick in Disney's \"Pinocchio\" (1940). He is a mute, anthropomorphic cat who assists Honest John in his schemes to deceive and manipulate others, including Pinocchio. While Gideon is clumsy and not particularly bright, he is loyal to Honest John and provides comic relief with his physical humor and mishaps. Despite his villainous role, Gideon’s incompetence makes him less threatening and more of a comedic figure. His character adds a lighthearted touch to the duo’s otherwise deceitful actions.",
- "autographbulk": [
-  "images/Autographs/Gideon_Var1.png",
-  "images/Autographs/Gideon_Var3.png",
-  "images/Autographs/Gideon_Var4.png",
-  "images/Autographs/Gideon_Var2.png"
- ],
- "otherbulk": [
-  "images/36.jpg",
-  "images/067fedaed1b41edeed21ee9c23395528.jpg",
-  "images/CWixlUHWUAIsg7p.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Gideon.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Pinocchio"
- ]
+  "name": "Gideon",
+  "films": [
+    "Pinocchio"
+  ],
+  "customcolour": "#592063",
+  "picture": "images/E2H3aJcVkAInr6b.jpg",
+  "picturecredit": "MezzoMiki",
+  "picturecreditlink": "https://x.com/MezzoMikiD/status/1396669399281532928",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Gideon.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris, Disney On Ice",
+  "notes": "Gideon is Honest John's silent, bumbling sidekick in Disney's \"Pinocchio\" (1940). He is a mute, anthropomorphic cat who assists Honest John in his schemes to deceive and manipulate others, including Pinocchio. While Gideon is clumsy and not particularly bright, he is loyal to Honest John and provides comic relief with his physical humor and mishaps. Despite his villainous role, Gideon’s incompetence makes him less threatening and more of a comedic figure. His character adds a lighthearted touch to the duo’s otherwise deceitful actions.",
+  "autographbulk": [
+    "images/Autographs/Gideon_Var1.png",
+    "images/Autographs/Gideon_Var3.png",
+    "images/Autographs/Gideon_Var4.png",
+    "images/Autographs/Gideon_Var2.png"
+  ],
+  "otherbulk": [
+    "images/36.jpg",
+    "images/067fedaed1b41edeed21ee9c23395528.jpg",
+    "images/CWixlUHWUAIsg7p.png"
+  ]
 }
