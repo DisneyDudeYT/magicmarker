@@ -4,6 +4,10 @@
     "Phineas and Ferb",
     "Disney Channel"
   ],
+  "colour": "Orange",
+  "picture": "images/5687163930_a51edf25b0_b_(1).jpg",
+  "picturecredit": "Loren Javier",
+  "picturecreditlink": "https://www.flickr.com/photos/lorenjavier/6377030667/",
   "mainautographs": [
     {
       "picture": "images/Autographs/Phineas.png"
@@ -19,9 +23,10 @@
   "notes": "Phineas Flynn is one of the main characters from Disney’s \"Phineas and Ferb.\" He is an optimistic, inventive, and energetic boy with an endless imagination. Along with his stepbrother Ferb, Phineas spends each summer day coming up with elaborate, fun projects and inventions, ranging from roller coasters to time machines. Phineas is always enthusiastic and confident, eager to make the most of each day and spread happiness to those around him. His positive attitude and boundless creativity make him a natural leader among his friends, while his innocence and sense of adventure keep him constantly inspired.",
   "autographbulk": [
     "images/Autographs/Phineas_Var1.png",
-    "images/Autographs/Phineas_Ferb.png",
-    "images/Autographs/Phineas_Ferb_Var1.png",
-    "images/Autographs/Phineas_Ferb_Var2.png"
+    "images/Autographs/Phineas+Ferb_Var1.png",
+    "images/Autographs/Phineas+Ferb_Var2.png",
+    "images/Autographs/Phineas+Ferb_Var3.png",
+    "images/Autographs/Phineas+Ferb.png"
   ],
   "otherbulk": [
     "images/897761705_10165275340075149_4697038875590883522_n.png"
