@@ -1,17 +1,19 @@
 {
- "name": "Dr Doofenshmirtz",
- "handsigns": "Unknown",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort",
- "notes": "Dr. Heinz Doofenshmirtz is the main antagonist in Disney’s \"Phineas and Ferb.\" He is a bumbling, eccentric inventor with a penchant for creating elaborate and often absurdly impractical devices, known as \"Inators,\" designed to take over the Tri-State Area. Despite his villainous goals, Doofenshmirtz is portrayed with a comedic, self-deprecating flair, often revealing his insecurities and troubled past. His rivalry with Perry the Platypus, who regularly foils his plans, adds a humorous dynamic to the series. Doofenshmirtz's schemes are characterized by their grandiosity and lack of success, making him a memorable and endearing villain.",
- "autographbulk": [
-  "images/Autographs/AutoMissing.png"
- ],
- "films": [
-  "Phineas and Ferb"
- ]
+  "name": "Dr Doofenshmirtz",
+  "films": [
+    "Phineas and Ferb",
+    "Disney Channel"
+  ],
+  "customcolour": "#a6a6a6",
+  "picture": "images/548876850_18526992385040885_2821089384523484873_n.jpg",
+  "picturecredit": "coheteboy",
+  "picturecreditlink": "https://www.instagram.com/p/DOjNVYSESEO/?img_index=3",
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort",
+  "notes": "Dr. Heinz Doofenshmirtz is the main antagonist in Disney’s \"Phineas and Ferb.\" He is a bumbling, eccentric inventor with a penchant for creating elaborate and often absurdly impractical devices, known as \"Inators,\" designed to take over the Tri-State Area. Despite his villainous goals, Doofenshmirtz is portrayed with a comedic, self-deprecating flair, often revealing his insecurities and troubled past. His rivalry with Perry the Platypus, who regularly foils his plans, adds a humorous dynamic to the series. Doofenshmirtz's schemes are characterized by their grandiosity and lack of success, making him a memorable and endearing villain."
 }
