@@ -1,5 +1,5 @@
 {
-  "name": "Ms Marvel",
+  "name": "Ms. Marvel",
   "films": [
     "Marvel"
   ],
@@ -7,6 +7,7 @@
   "picture": "images/624195001_18561301729063743_6230832176869693950_n.jpg",
   "picturecredit": "villain_online",
   "picturecreditlink": "https://www.instagram.com/p/DUJscB-EhVG/?img_index=8",
+  "focus": "50% 1%",
   "mainautographs": [
     {
       "picture": "images/Autographs/MsMarvel.png"
