@@ -23,8 +23,7 @@ content:
       - { name: picturecaption, label: Picture caption, type: string }
       - { name: picturecredit, label: Photo credit (name), type: string }
       - { name: picturecreditlink, label: Photo credit link, type: string }
-      - { name: cropx, label: "Photo crop: left or right", type: select, options: { values: [Left, Centre, Right] } }
-      - { name: cropy, label: "Photo crop: up or down", type: select, options: { values: [Top, Upper, Centre, Lower, Bottom] } }
+      - { name: focus, label: "Photo focus (drag it on the crop tool page, then paste like 40% 25%)", type: string }
       - name: mainautographs
         label: Main Autographs (add a second for characters with two)
         type: object
@@ -34,12 +33,12 @@ content:
           - { name: label, label: Label (like Olaf summer), type: string }
           - { name: caption, label: Caption, type: string }
           - { name: credit, label: Photo credit, type: string }
-      - { name: handsigns, label: Hand Signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-      - { name: cards, label: Autograph Cards/Other, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-      - { name: help, label: Needs Help to Sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-      - { name: stamp, label: Stamp Autograph, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: cards, label: Signed cards, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: help, label: Needs help to sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: stamp, label: Stamp autograph, type: select, options: { values: ["Yes", "No", "Unknown"] } }
       - { name: photopass, label: On PhotoPass, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-      - { name: merch, label: On Merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+      - { name: merch, label: On merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
       - { name: places, label: Appeared at, type: string }
       - { name: notes, label: Notes, type: text }
       - name: autographs
@@ -75,8 +74,7 @@ content:
           - { name: picturecaption, label: Picture caption, type: string }
           - { name: picturecredit, label: Photo credit (name), type: string }
           - { name: picturecreditlink, label: Photo credit link, type: string }
-          - { name: cropx, label: "Photo crop: left or right", type: select, options: { values: [Left, Centre, Right] } }
-          - { name: cropy, label: "Photo crop: up or down", type: select, options: { values: [Top, Upper, Centre, Lower, Bottom] } }
+          - { name: focus, label: "Photo focus (drag it on the crop tool page, then paste like 40% 25%)", type: string }
           - name: mainautographs
             label: Main Autographs (add a second for characters with two)
             type: object
@@ -86,12 +84,12 @@ content:
               - { name: label, label: Label (like Olaf summer), type: string }
               - { name: caption, label: Caption, type: string }
               - { name: credit, label: Photo credit, type: string }
-          - { name: handsigns, label: Hand Signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-          - { name: cards, label: Autograph Cards, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-          - { name: help, label: Needs Help to Sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-          - { name: stamp, label: Stamp Autograph, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: handsigns, label: Hand signs, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: cards, label: Signed cards, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: help, label: Needs help to sign, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: stamp, label: Stamp autograph, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: photopass, label: On PhotoPass, type: select, options: { values: ["Yes", "No", "Unknown"] } }
-          - { name: merch, label: On Merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
+          - { name: merch, label: On merchandise, type: select, options: { values: ["Yes", "No", "Unknown"] } }
           - { name: places, label: Appeared at, type: string }
           - { name: notes, label: Notes, type: text }
           - name: autographs
@@ -131,12 +129,25 @@ content:
       - { name: name, label: Film name, type: string, required: true }
       - { name: description, label: Short description, type: text }
       - { name: banner, label: Banner picture, type: image }
-      - { name: cropx, label: "Banner crop: left or right", type: select, options: { values: [Left, Centre, Right] } }
-      - { name: cropy, label: "Banner crop: up or down", type: select, options: { values: [Top, Upper, Centre, Lower, Bottom] } }
+      - { name: focus, label: "Banner focus (drag it on the crop tool page, then paste like 40% 25%)", type: string }
       - { name: bannercaption, label: Banner caption, type: string }
       - { name: logo, label: Film logo, type: image }
       - { name: colour, label: Tile colour, type: select, options: { values: [Red, Orange, Gold, Green, Teal, Blue, Purple, Pink] } }
       - { name: customcolour, label: "Custom tile colour (like #6f3fbd)", type: string }
+  - name: pages
+    label: Extra pages
+    type: collection
+    path: content/pages
+    filename: '{primary}.json'
+    view: { fields: [title, menulabel, inmenu], primary: title, search: [title], sort: [order], default: { sort: order, order: asc } }
+    fields:
+      - { name: title, label: Page title, type: string, required: true }
+      - { name: menulabel, label: Menu label (short name), type: string }
+      - { name: icon, label: Menu icon, type: image }
+      - { name: inmenu, label: Show in menu, type: select, options: { values: ["Yes", "No"] } }
+      - { name: order, label: Menu order (1 comes first), type: number }
+      - { name: description, label: Short description (for Google), type: string }
+      - { name: body, label: Page content, type: rich-text }
   - name: imagefixes
     label: Image fixes
     type: file
@@ -177,28 +188,28 @@ content:
           - { name: films, type: image }
           - { name: surprise, type: image }
       - name: handsigns
-        label: Hand Signs
+        label: Hand signs
         type: object
         fields:
           - { name: "yes", label: "Yes", type: image }
           - { name: "no", label: "No", type: image }
           - { name: "unknown", label: "Unknown", type: image }
       - name: cards
-        label: Autograph Cards/Other
+        label: Signed cards
         type: object
         fields:
           - { name: "yes", label: "Yes", type: image }
           - { name: "no", label: "No", type: image }
           - { name: "unknown", label: "Unknown", type: image }
       - name: help
-        label: Needs Help to Sign
+        label: Needs help to sign
         type: object
         fields:
           - { name: "yes", label: "Yes", type: image }
           - { name: "no", label: "No", type: image }
           - { name: "unknown", label: "Unknown", type: image }
       - name: stamp
-        label: Stamp Autograph
+        label: Stamp autograph
         type: object
         fields:
           - { name: "yes", label: "Yes", type: image }
@@ -212,7 +223,7 @@ content:
           - { name: "no", label: "No", type: image }
           - { name: "unknown", label: "Unknown", type: image }
       - name: merch
-        label: On Merchandise
+        label: On merchandise
         type: object
         fields:
           - { name: "yes", label: "Yes", type: image }
