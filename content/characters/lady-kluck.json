@@ -1,0 +1,24 @@
+{
+  "name": "Lady Kluck",
+  "films": [
+    "Robin Hood"
+  ],
+  "customcolour": "#5a7499",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/LadyCluck.png",
+      "caption": "(Possible Spelling Mistake)"
+    }
+  ],
+  "handsigns": "Unknown",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Yes",
+  "places": "Unknown",
+  "notes": "Lady Kluck is Maid Marian’s loyal companion and trusted friend in Disney’s Robin Hood. A kind-hearted and spirited hen, she serves as Marian’s attendant and is always ready to offer support and encouragement. Despite her gentle nature, Lady Kluck is courageous, strong-willed, and more than capable of standing up for herself and those she cares about. She is especially protective of Marian and proves her bravery when danger threatens Nottingham. Her warmth, humour, and fierce loyalty make her a memorable member of Robin Hood’s story.",
+  "otherbulk": [
+    "images/Screenshot_2024-04-18_164446.png"
+  ]
+}
