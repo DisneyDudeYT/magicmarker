@@ -1,23 +1,26 @@
 {
- "name": "Emile",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
- "notes": "Emile is Remy’s easygoing and lovable older brother in Disney-Pixar's \"Ratatouille\" (2007). Unlike Remy, who dreams of becoming a chef, Emile is content with the simple pleasures in life, especially his love for food—regardless of quality or presentation. Though he doesn’t fully understand Remy’s passion for gourmet cuisine, Emile is a loyal and supportive brother, often helping Remy even when it means stepping out of his comfort zone. His laid-back and carefree personality brings a humorous contrast to Remy’s ambition, highlighting the strong bond they share despite their differences. Emile’s character embodies warmth, loyalty, and an appreciation for life’s simpler joys.",
- "autographbulk": [
-  "images/Autographs/Emile_Var1.png"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Emile.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Ratatouille"
- ]
+  "name": "Emile",
+  "films": [
+    "Ratatouille"
+  ],
+  "customcolour": "#5e3c28",
+  "picture": "images/778159083_18619188799060935_2194319305972996158_n.jpg",
+  "picturecredit": "the.dis",
+  "picturecreditlink": "https://www.instagram.com/p/DcOaw1AG9RF/?img_index=9",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Emile.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Disney Cruise Line",
+  "notes": "Emile is Remy’s easygoing and lovable older brother in Disney-Pixar's \"Ratatouille\" (2007). Unlike Remy, who dreams of becoming a chef, Emile is content with the simple pleasures in life, especially his love for food—regardless of quality or presentation. Though he doesn’t fully understand Remy’s passion for gourmet cuisine, Emile is a loyal and supportive brother, often helping Remy even when it means stepping out of his comfort zone. His laid-back and carefree personality brings a humorous contrast to Remy’s ambition, highlighting the strong bond they share despite their differences. Emile’s character embodies warmth, loyalty, and an appreciation for life’s simpler joys.",
+  "autographbulk": [
+    "images/Autographs/Emile_Var1.png"
+  ]
 }
