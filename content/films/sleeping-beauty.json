@@ -2,6 +2,7 @@
   "name": "Sleeping Beauty",
   "description": "Sleeping Beauty is a Disney animated film released in 1959, based on the classic fairy tale. The story follows Princess Aurora, who is cursed by the evil fairy Maleficent to fall into a death-like sleep on her sixteenth birthday, a spell that can only be broken by true love's kiss. Protected by three good fairies—Flora, Fauna, and Merryweather—Aurora is hidden in the forest, unaware of her royal heritage. Meanwhile, Prince Phillip battles Maleficent, who transforms into a fearsome dragon, to rescue Aurora and save the kingdom. Known for its stunning animation inspired by medieval art, Sleeping Beauty is a timeless tale of love, bravery, and the triumph of good over evil.",
   "banner": "images/sleeping-beauty-aurora-prince-closeup-1024x683.webp",
+  "focus": "50% 0%",
   "logo": "images/Logos/Sleeping_Beauty_2008.png",
   "customcolour": "#ab55a5"
 }
