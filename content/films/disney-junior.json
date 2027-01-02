@@ -1,6 +1,7 @@
 {
- "name": "Disney Junior",
- "banner": "images/one-of-these-people-with-die-on-february-14-2013-v0-4f05a4y1ae0h1.webp",
- "logo": "images/Logos/Disney_Junior_Logo.webp",
- "colour": "Red"
+  "name": "Disney Junior",
+  "banner": "images/one-of-these-people-with-die-on-february-14-2013-v0-4f05a4y1ae0h1.webp",
+  "focus": "50% 21%",
+  "logo": "images/Logos/Disney_Junior_Logo.webp",
+  "colour": "Red"
 }
