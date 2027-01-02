@@ -1,35 +1,38 @@
 {
- "name": "Friar Tuck",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
- "notes": "Friar Tuck is a kind and compassionate figure in Disney’s \"Robin Hood\" (1973). As the local clergyman of Nottingham, he is deeply devoted to helping the poor and standing up against the injustices of Prince John’s oppressive rule. Despite his gentle demeanor, Friar Tuck is fiercely protective of his community and willing to risk his safety to aid Robin Hood in his fight for justice. His unwavering faith and moral courage make him a source of hope and inspiration for the townsfolk. With a mix of wisdom, humor, and determination, Friar Tuck exemplifies the heart of Robin Hood’s cause: helping those in need and fighting for a better future.",
- "autographbulk": [
-  "images/Autographs/FriarTuck_Var1.png",
-  "images/Autographs/FriarTuck_Var2.png"
- ],
- "otherbulk": [
-  "images/8ccef7f8aa7f8f40732b84bc8ea39bfb.jpg",
-  "images/60cd1b2b73a4b6fa94592e1435d80274.jpg",
-  "images/CWixlUHWUAIsg7p.png"
- ],
- "autographs": [
-  {
-   "picture": "images/Autographs/FriarTuck_VarFRENCH.png",
-   "caption": "Friar Tuck's FRENCH SIGNATURE"
-  }
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/FriarTuck.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Robin Hood"
- ]
+  "name": "Friar Tuck",
+  "films": [
+    "Robin Hood"
+  ],
+  "customcolour": "#594636",
+  "picture": "images/father-tuck-is-on-everyones-side-j21109.jpg",
+  "picturecredit": "CASTEL",
+  "picturecreditlink": "https://castel.jp/item/21109/",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/FriarTuck.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Tokyo Disney Resort, Disneyland Paris",
+  "notes": "Friar Tuck is a kind and compassionate figure in Disney’s \"Robin Hood\" (1973). As the local clergyman of Nottingham, he is deeply devoted to helping the poor and standing up against the injustices of Prince John’s oppressive rule. Despite his gentle demeanor, Friar Tuck is fiercely protective of his community and willing to risk his safety to aid Robin Hood in his fight for justice. His unwavering faith and moral courage make him a source of hope and inspiration for the townsfolk. With a mix of wisdom, humor, and determination, Friar Tuck exemplifies the heart of Robin Hood’s cause: helping those in need and fighting for a better future.",
+  "autographs": [
+    {
+      "picture": "images/Autographs/FriarTuck_VarFRENCH.png",
+      "caption": "Friar Tuck's FRENCH SIGNATURE"
+    }
+  ],
+  "autographbulk": [
+    "images/Autographs/FriarTuck_Var1.png",
+    "images/Autographs/FriarTuck_Var2.png"
+  ],
+  "otherbulk": [
+    "images/8ccef7f8aa7f8f40732b84bc8ea39bfb.jpg",
+    "images/60cd1b2b73a4b6fa94592e1435d80274.jpg",
+    "images/CWixlUHWUAIsg7p.png"
+  ]
 }
