@@ -2,6 +2,7 @@
   "name": "Tron",
   "description": "The Tron franchise is a sci-fi series that began with the 1982 Disney film Tron. It follows Kevin Flynn, a computer programmer who is transported into a digital world called the Grid, where he must battle programs and the sinister Master Control Program to escape. The franchise expanded with Tron: Legacy (2010), which follows Flynn’s son, Sam, as he enters the Grid to find his missing father. Known for its groundbreaking visual effects, neon-lit cyber aesthetic, and electronic soundtrack, Tron has become a cult favorite, inspiring video games, animated series, and theme park attractions.",
   "banner": "images/electronica_duskstage2012cb.jpg",
+  "focus": "50% 24%",
   "logo": "images/Logos/TRON.webp",
   "customcolour": "#0586a3"
 }
