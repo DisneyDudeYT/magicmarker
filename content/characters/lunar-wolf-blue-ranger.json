@@ -1,20 +1,23 @@
 {
- "name": "Lunar Wolf Blue Ranger",
- "handsigns": "Yes",
- "cards": "Unknown",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Walt Disney World",
- "notes": "The Lunar Wolf Ranger, also known as Merrick Baliton, is a unique and complex character in \"Power Rangers Wild Force.\" As the sixth Ranger to join the team, Merrick is initially mysterious and keeps his distance from the other Rangers, haunted by his past and a curse that once turned him into the powerful and villainous Zen-Aku. He wields the power of the wolf, combined with the alligator and hammerhead zords, granting him strength and agility. Merrick’s journey involves redeeming himself for past mistakes and finding his place within the team. While he is stoic and often prefers to work alone, Merrick is a loyal and courageous ally when his friends need him. His character arc explores themes of redemption, inner strength, and loyalty, showing that even the most solitary heroes can find their way back to the light.",
- "mainautographs": [
-  {
-   "picture": "images/Autographs/LunarWolfRanger.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Power Rangers"
- ]
+  "name": "Lunar Wolf Blue Ranger",
+  "films": [
+    "Power Rangers"
+  ],
+  "customcolour": "#a6a6a6",
+  "picture": "images/12259018753_e5330ccf6a_b.jpg",
+  "picturecredit": "Shouyou",
+  "picturecreditlink": "https://www.flickr.com/photos/shouyou/12259018753",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/LunarWolfRanger.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Unknown",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Walt Disney World",
+  "notes": "The Lunar Wolf Ranger, also known as Merrick Baliton, is a unique and complex character in \"Power Rangers Wild Force.\" As the sixth Ranger to join the team, Merrick is initially mysterious and keeps his distance from the other Rangers, haunted by his past and a curse that once turned him into the powerful and villainous Zen-Aku. He wields the power of the wolf, combined with the alligator and hammerhead zords, granting him strength and agility. Merrick’s journey involves redeeming himself for past mistakes and finding his place within the team. While he is stoic and often prefers to work alone, Merrick is a loyal and courageous ally when his friends need him. His character arc explores themes of redemption, inner strength, and loyalty, showing that even the most solitary heroes can find their way back to the light."
 }
