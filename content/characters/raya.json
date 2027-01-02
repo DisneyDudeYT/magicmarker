@@ -1,26 +1,29 @@
 {
- "name": "Raya",
- "handsigns": "Yes",
- "cards": "Yes",
- "help": "Unknown",
- "stamp": "Unknown",
- "photopass": "Unknown",
- "merch": "Unknown",
- "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney On Ice",
- "notes": "Raya is the brave and determined protagonist of Disney’s \"Raya and the Last Dragon\" (2021). As the daughter of Chief Benja and princess of Kumandra's Heart tribe, Raya grows up learning about unity and responsibility. When the powerful dragon gem protecting her land is shattered, unleashing a dark force called the Druun, Raya embarks on a quest to save her fractured world. Guided by her fierce loyalty, quick wit, and impressive combat skills, she journeys across the divided lands of Kumandra to reunite the gem pieces and restore peace. Along the way, Raya learns the importance of trust, forgiveness, and cooperation, realizing that true strength lies in bringing people together. Her story is one of resilience, courage, and hope for a united future.",
- "autographbulk": [
-  "images/Autographs/Raya_Var1.png"
- ],
- "otherbulk": [
-  "images/Raya-whip-sword-1024x768.webp"
- ],
- "mainautographs": [
-  {
-   "picture": "images/Autographs/Raya.png",
-   "caption": ""
-  }
- ],
- "films": [
-  "Raya and The Last Dragon"
- ]
+  "name": "Raya",
+  "films": [
+    "Raya and The Last Dragon"
+  ],
+  "colour": "Orange",
+  "picture": "images/538550680_18529313365022215_4511311499484149611_n.jpg",
+  "picturecredit": "Character Photos Blog",
+  "picturecreditlink": "https://www.instagram.com/p/DNvU7gb2qX-/?img_index=3",
+  "mainautographs": [
+    {
+      "picture": "images/Autographs/Raya.png"
+    }
+  ],
+  "handsigns": "Yes",
+  "cards": "Yes",
+  "help": "Unknown",
+  "stamp": "Unknown",
+  "photopass": "Unknown",
+  "merch": "Unknown",
+  "places": "Disneyland Resort, Walt Disney World, Disneyland Paris, Hong Kong Disneyland, Shanghai Disneyland, Disney On Ice",
+  "notes": "Raya is the brave and determined protagonist of Disney’s \"Raya and the Last Dragon\" (2021). As the daughter of Chief Benja and princess of Kumandra's Heart tribe, Raya grows up learning about unity and responsibility. When the powerful dragon gem protecting her land is shattered, unleashing a dark force called the Druun, Raya embarks on a quest to save her fractured world. Guided by her fierce loyalty, quick wit, and impressive combat skills, she journeys across the divided lands of Kumandra to reunite the gem pieces and restore peace. Along the way, Raya learns the importance of trust, forgiveness, and cooperation, realizing that true strength lies in bringing people together. Her story is one of resilience, courage, and hope for a united future.",
+  "autographbulk": [
+    "images/Autographs/Raya_Var1.png"
+  ],
+  "otherbulk": [
+    "images/Raya-whip-sword-1024x768.webp"
+  ]
 }
